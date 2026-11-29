@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T11:26:30.054908+00:00",
-  "count": 35,
+  "generated_at": "2026-11-29T19:53:08.364448+00:00",
+  "count": 34,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,105 +11,107 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {},
+  "shortages": {
+    "Strange": 1
+  },
   "items": [
     {
-      "title": "کوئٹہ: جماعت اسلامی کا حکومت میں شمولیت کا فیصلہ",
-      "link": "https://www.express.pk/story/2846821/quetta-jamaat-e-islami-decides-to-join-the-government-2846821",
-      "description": "مولانا ہدایت الرحمان کو محکمہ فشریز کا قلمدان ملنے کا امکان ہے",
+      "title": "ایڈمن سوسائٹی حادثہ، ملبے سے 15 افراد زندہ، 16 لاشیں نکالی گئیں، ایک تاحال لاپتا ہے، ریسکیو",
+      "link": "https://www.express.pk/story/2846874/admin-society-incident-15-people-rescued-alive-16-bodies-recovered-from-the-rubble-one-still-missing-says-rescue-2846874",
+      "description": "واقعے کے تقریباً 20 منٹ بعد ریسکیو آپریشن شروع کردیا گیا تھا، ڈی جی ریسکیو 1122 سندھ بریگیڈیئر (ر) واجد صبغت اللہ مہر",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 05:53:41 +0000",
+      "date": "Sun, 29 Nov 26 14:34:12 +0000",
       "photo": ""
     },
     {
-      "title": "جماعت اسلامی کی بلوچستان حکومت میں شمولیت، مولانا ہدایت الرحمان آج صوبائی وزیر کا حلف اٹھائیں گے",
-      "link": "https://www.express.pk/story/2846818/jamaat-e-islami-joins-the-balochistan-government-maulana-hidayat-ur-rehman-to-take-oath-as-a-provincial-minister-today-2846818",
-      "description": "جماعت اسلامی کی بلوچستان حکومت میں شمولیت کو صوبے کی سیاسی صورتحال میں ایک اہم پیش رفت قرار دیا جا رہا ہے",
+      "title": "دنیا پنجاب کے اقدامات کی معترف، نوبل سسٹین ایبلٹی ٹرسٹ ہانگ کانگ سمٹ میں مریم نواز کا کلیدی خطاب",
+      "link": "https://www.express.pk/story/2846867/world-recognises-punjabs-initiatives-maryam-nawaz-delivers-keynote-address-at-nobel-sustainability-trust-hong-kong-summit-2846867",
+      "description": "نوبل سسٹین ایبلٹی ٹرسٹ سمٹ کے چیئرمین پیٹر نوبل نے وزیراعلیٰ مریم نواز کو خصوصی طور پر کلیدی خطاب کے لیے مدعو کیا ہے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 05:28:16 +0000",
+      "date": "Sun, 29 Nov 26 13:13:00 +0000",
       "photo": ""
     },
     {
-      "title": "بلوچستان میں امراضِ قلب کے علاج کے لیے پہلا جدید ترین اسپتال مکمل، دسمبر میں افتتاح ہوگا",
-      "link": "https://www.express.pk/story/2846813/balochistans-first-modern-cardiac-hospital-completed-set-to-open-in-december-2846813",
-      "description": "بلوچستان کے پہلے اسٹیٹ آف دی آرٹ امراضِ قلب اسپتال کی تعمیر مکمل کرلی گئی جو 150 بستروں پر مشتمل ہے",
+      "title": "کراچی؛ مختلف علاقوں میں ٹریفک حادثات، خاتون سمیت 4 افراد جاں بحق",
+      "link": "https://www.express.pk/story/2846866/karachi-traffic-accident-in-different-areas-4-people-including-woman-killed-2846866",
+      "description": "نیو کراچی 2 منٹ چورنگی کے قریب نامعلوم گاڑی کی ٹکر سے خاتون جاں بحق ہوگئیں، ایس ایچ او منظور حسین",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 05:11:04 +0000",
+      "date": "Sun, 29 Nov 26 17:35:34 +0500",
       "photo": ""
     },
     {
-      "title": "قومی پرچم اتار کر سندھو دیش کے نعرے؛ کچھ ہوا تو ذمہ دار بلاول ہوں گے، جماعت اسلامی",
-      "link": "https://www.express.pk/story/2846810/jamaat-e-islami-warns-bilawal-over-raising-of-sindhudesh-slogans-removal-of-national-flag-2846810",
-      "description": "پی پی کرپشن کی بانی ہے، سسٹم کے نام پر شہریوں سے جینے کا حق چھین لیا گیا ہے، منعم ظفر خان",
+      "title": "کراچی؛ سیاسی جماعت کی ریلی، ریڈزون اور اہم شاہراہیں کنٹینرز لگا کر بند",
+      "link": "https://www.express.pk/story/2846865/karachi-political-party-rally-red-zone-and-major-roads-blocked-with-containers-2846865",
+      "description": "لیاری ایکسپریس وے، نیشنل اور سپر ہائی وے، ایئرپورٹ آنے اور جانے والے شہریوں کے لیے شاہراہ فیصل کھلی رہی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 04:24:52 +0000",
+      "date": "Sun, 29 Nov 26 12:20:18 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی؛ لیاری میں زیر تعمیر عمارت کی چھت گرنے سے دو مزدور زخمی",
-      "link": "https://www.express.pk/story/2846809/karachi-two-labourers-injured-as-roof-of-under-construction-building-collapses-in-lyari-2846809",
-      "description": "چھت گرنے کا واقعہ تعمیراتی کام کے دوران پیش آیا، ریسکیو حکام",
+      "title": "مولانا اور حکومت میں بات چیت بند نہ ہوئی تو حالات انارکی کی طرف چلے جائیں گے، ملک احمد خان",
+      "link": "https://www.express.pk/story/2846863/if-the-dialogue-between-the-maulana-and-the-government-does-not-continue-the-situation-will-descend-into-anarchy-says-malik-ahmed-khan-2846863",
+      "description": "بلاول بھٹو کس منطق سے نئے صوبوں کے قیام کی مخالفت کررہے ہیں؟ اسپیکر پنجاب اسمبلی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 04:14:03 +0000",
+      "date": "Sun, 29 Nov 26 11:52:59 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی: گیس لیکج کے باعث گھر میں ہونے والےدھماکے کی سی سی ٹی وی فوٹیج سامنے آگئی",
-      "link": "https://www.express.pk/story/2846805/karachi-cctv-footage-of-the-explosion-in-the-house-due-to-gas-leakage-has-come-to-light-2846805",
-      "description": "سی سی ٹی وی فوٹیج کے مطابق گھر میں گیس لیکج کے باعث دھماکہ 6 بجکر 46 منٹ پر ہوا",
+      "title": "فضل الرحمان کو کارکنوں کی موجودگی میں اسپتال منتقل کیا گیا، ترجمان جے یو آئی",
+      "link": "https://www.express.pk/story/2846861/molana-fazlur-rehman-is-doing-well-spokesperson-provides-update-on-his-health-2846861",
+      "description": "نظربند ہونے کی بنا پر ملتان انتظامیہ نے انہیں اسپتال شفٹ کیا، واپسی میں بھی رہنما و کارکنان موجود تھے، حالت اب بہتر ہے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 04:09:28 +0000",
+      "date": "Sun, 29 Nov 26 11:15:16 +0000",
       "photo": ""
     },
     {
-      "title": "پاکستانی ڈرامے بھارتی ثقافت کیلئے خطرہ بن رہے ہیں، ہندو انتہاپسند پریشان",
-      "link": "https://www.express.pk/story/2846795/pakistani-dramas-threat-for-indin-culture-hindu-extrmist-worries-2846795",
-      "description": "پاکستانی ڈراموں سے ہندو قوم پرستوں کو کیا خطرہ؟ شیری رحمٰن کا سوال",
+      "title": "پاکستانی خلاباز محمد ذیشان علی کی زمین پر واپسی؛ استقبال کی تیاریاں جاری",
+      "link": "https://www.express.pk/story/2846850/pakistani-astronaut-muhammad-zeeshan-ali-returning-to-earth-preparations-underway-to-welcome-2846850",
+      "description": "ذیشان علی اپنا تاریخی خلائی مشن مکمل کرکے چین کے خلائی اسٹیشن ’تیانگونگ‘ سے زمین کی جانب سفر شروع کریں گے، چینی میڈیا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 08:01:25 +0500",
+      "date": "Sun, 29 Nov 26 09:21:58 +0000",
       "photo": ""
     },
     {
-      "title": "سیاسی اختلافات آئنی فورمز اور مذاکرات سے حل کیے جائیں، کوآرڈینیٹر صوبائی پیغامِ امن کمیٹی سندھ",
-      "link": "https://www.express.pk/story/2846791/political-differences-should-be-resolved-through-constitutional-forums-and-dialogue-says-the-coordinator-of-the-provincial-peace-message-committee-sindh-2846791",
-      "description": "موجودہ حالات میں محاذ آرائی کے بجائے سیاسی قیادت، قومی اداروں، عوام کو ملکی مفاد میں متحد ہوکر کردار ادا کرنا چاہیے",
+      "title": "مٹی کی خوشبو اور بچھڑے آنگن کی تڑپ، واہگہ پار سے آئے سکھ یاتریوں کی کہانی",
+      "link": "https://www.express.pk/story/2846844/the-story-of-sikh-pilgrims-arriving-from-across-the-wagah-border-2846844",
+      "description": "پھر اٹھی اک صدا توحید کی پنجاب سے، ہند کو ایک مردِ کامل نے جگایا خواب سے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 02:45:41 +0000",
+      "date": "Sun, 29 Nov 26 13:43:46 +0500",
       "photo": ""
     },
     {
-      "title": "کراچی: سندھ ترقی پسند پارٹی کی’’سندھ میری ماں‘‘ ریلی، سیکیورٹی کے باعث متعدد سڑکیں بند",
-      "link": "https://www.express.pk/story/2846790/karachi-sindh-progress-partys-sindh-meri-maa-rally-several-roads-closed-due-to-security-2846790",
-      "description": "سندھ ترقی پسند پارٹی کے چیئرمین ڈاکٹر قادر مگسی کراچی روانہ ہوگئے، وہ آج ’’سندھ میری ماں‘‘ ریلی کی قیادت کریں گے",
+      "title": "ایشیا کپ رائزنگ اسٹارز فائنل: سری لنکا اے نے پاکستان شاہینز کو شکست دے کر ٹائٹل جیت لیا",
+      "link": "https://www.express.pk/story/2846841/asia-cup-rising-stars-final-pakistan-shaheens-vs-sri-lanka-a-2846841",
+      "description": "سری لنکا اے نے 217 رنز کا ہدف 42 اوورز میں 9 وکٹوں کے نقصان پر حاصل کرلیا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 02:45:40 +0000",
+      "date": "Sun, 29 Nov 26 13:11:17 +0500",
       "photo": ""
     },
     {
-      "title": "ڈی جی آئی ایس پی آر کا انسٹیٹیوٹ آف بزنس ایڈمنسٹریشن کراچی کا دورہ، طلبا و اساتذہ سے خصوصی نشست",
-      "link": "https://www.express.pk/story/2846789/dg-ispr-visits-institute-of-business-administration-karachi-holds-special-session-with-students-and-faculty-2846789",
-      "description": "ڈی جی آئی ایس پی آر نے آئی بی اے کراچی میں طلباء و اساتذہ سے خصوصی نشست میں قومی سلامتی اور یکجہتی پر گفتگو کی",
+      "title": "اپوزیشن لیڈر سندھ اسمبلی علی خورشیدی کا قوم پرست جماعتوں کی ریلی کے حوالے سے اہم مطالبہ",
+      "link": "https://www.express.pk/story/2846838/opposition-leader-in-sindh-assembly-ali-khorshidi-makes-important-demand-regarding-nationalist-parties-rally-2846838",
+      "description": "ریلی کے مقررہ روٹس پر موجود دکانوں، کاروباری مراکز اور شہریوں کی املاک کو کسی بھی قسم کا نقصان ہرگز نہیں پہنچنا چاہیے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 02:45:38 +0000",
+      "date": "Sun, 29 Nov 26 07:47:08 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی، ایڈمن سوسائٹی عمارت حادثہ، ملبے سے مزید ایک لاش برآمد، تعداد 16 ہوگئی",
-      "link": "https://www.express.pk/story/2846825/karachi-admin-society-building-incident-one-more-body-recovered-from-the-debris-bringing-the-death-toll-to-16-2846825",
-      "description": "چھیپا ذرائع نے کہا کہ سولویں (16) لاش کی شناخت عرفان ولد ترین گل کے نام سے کر لی گئی ہے",
-      "source": "Express Urdu",
+      "title": "Pakistan’s Economy Faces Fresh Risks Despite Rising Reserves and Remittances - Pakistan Matters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaXFSeE9iTEhHbnllR3RzSDRKdmJ5OHRQbkRfUk1kZ1ZPNldkdHJNRHhNX3gwS1lNMk84M0pNNnU0SENHX0JiSVpzQ1BHSXh1X3NZQS1TbmtFdUlDSEFyRXRMTTVTaHRhclhwbUFYZmduVnd3VHczVDRfTGE0clFSTGZ4TUtfVmREeWhWcXVuNV8wYlFfb3RkOTdveDlqam9VUWVHQzhrdUh0OERUM3oySDZTMHhRUGVuRFg3Ug?oc=5",
+      "description": "Pakistan’s Economy Faces Fresh Risks Despite Rising Reserves and Remittances Pakistan Matters",
+      "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Sun, 29 Nov 26 06:16:35 +0000",
+      "date": "Sun, 29 Nov 2026 14:19:39 GMT",
       "photo": ""
     },
     {
@@ -118,43 +120,70 @@
       "description": "Pakistan PM links Makkah pact to prosperity, calls for six percent economic growth Arab News PK",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Sun, 29 Nov 2026 10:28:33 GMT",
+      "date": "Sun, 29 Nov 2026 12:52:05 GMT",
       "photo": ""
     },
     {
-      "title": "Pakistan, IFC Agree to Strengthen Cooperation in Key Economic Sectors - Energy Update",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTlBTbi1GNE5qSGVMNDNPZWhOM1lRRC0wX1BRaGV5WmVmQVZUNU4yNXdDUHlNc29CbDhMTXpDd1pvWVpyUFFNWDB3N1FoV3JyMVNjRUFnOXBtamdpVnpTY25jNHNtMUdPS3NQQzNrTzJhbTlySzFCYkNXcHdhbmlDd0FneHdGc0pQekVqMXc0WmtQbWdsQmRmRjVuX3Q3amcwTGNV?oc=5",
-      "description": "Pakistan, IFC Agree to Strengthen Cooperation in Key Economic Sectors Energy Update",
+      "title": "Pakistan pushes economic reforms to cut debt burden and lift growth - Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSFdYN3BWUWM3WV9YU0g2ZTMzcGI1QUYweEtIZVNON0kxcUJoTWhmRzFUbjZiMHFFX2J4bFRpblhKUXdCN3gtUUJWMlRkRUg3eHRwV3lmcEpHdFAzX3UwOWQwdUM5YkV5MU1zY1ZHZjlWTWlWdjdORld6VFhWXzF3b19PSmtHVnFJdllLWUZETzVZdlZveU9HbzlZYw?oc=5",
+      "description": "Pakistan pushes economic reforms to cut debt burden and lift growth Traders Union",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Sat, 28 Nov 2026 10:21:28 GMT",
+      "date": "Sun, 29 Nov 2026 16:11:22 GMT",
       "photo": ""
     },
     {
-      "title": "Key Pakistan Market Stats and Economic Indicators - Investify",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVWZZb1JSb1JvaW4yYUU3RHk2ckd4MG4wWENFUlZibm91R2d3Sk40MnZzY2Q5cUFKcS1HRmVORHc2WXBFMlNOOGhTMHhBOG5TRnpkZmVlSTdDOWVZMlkxWEJ0cXRQdmlObVBpZmtZeUJKUGxZTTRLX2VqLWdncEJNXzVjS0ZnR0JqN1JZbXVjUks4QnBfUTlj?oc=5",
-      "description": "Key Pakistan Market Stats and Economic Indicators Investify",
+      "title": "Pakistan PM Shehbaz Sharif calls for reforms, unity to turn country's diplomatic gains into economic progress - Deccan Herald",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMEg3NmQxcTBqcEJ0Q1hjQ0xPaG9ZYXZPY2YwSEFiQndvVzdkeC1nWHlLS2E3RjJwb1dJdy0xY0tNQVFXam9BQVFJUnFZRzlFSXcxM3V6bF9EZDhHOWRPTHJBZnJPNkRPT2ZJSDdJNUFlQ3doR0VhTUR1UVM2Y0JUZjhjcFZOTTMwWmpzV0xmX2tydTBmcHlyNXFmclVrUXlDNXQ1Rmt5Q2ZXZUlSWTJhY3FwM2cxNElVdDZMeVNQX1B1Mmg3bmgxY2ZmbWFFTTZDcWVMMF9GMUt0MXBDaDhXOW5zNWd0UlFWWDRzV3QtQ1g?oc=5",
+      "description": "Pakistan PM Shehbaz Sharif calls for reforms, unity to turn country's diplomatic gains into economic progress Deccan Herald",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Sat, 28 Nov 2026 09:24:02 GMT",
+      "date": "Sun, 29 Nov 2026 18:48:29 GMT",
       "photo": ""
     },
     {
-      "title": "Pakistan’s short-term inflation eases to single digits as fuel prices fall - Investify",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQejJmOGtjMGoxUmtOQVNnU085UHdzNlNPdUpRcHlobFV5VXNoYUVrYlZRamxHWkhQVjlHWTVaZFpWMTA2bnpxMTRMQmZlTldNTzNhTkV1VXhLd1N1c18wUndFUXRicHJKZFhWc2hJZUNGWDdMVzJOb0kxZnlHNmlxdGlFbk16NF80N2dDS0FVQ1Y2MkZuZE9iTWIzcE9HTE1FUzdrSG9TQy1VY2wxTHRmWDVVb3J1QnZP?oc=5",
-      "description": "Pakistan’s short-term inflation eases to single digits as fuel prices fall Investify",
+      "title": "PM Shehbaz Highlights Diplomatic Success and Pakistan’s Economic Progress - Aaj News - Aaj TV",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KTy1NLXNtcEpaeUZjQUYyQzFRay1FaFpBdXJURDNudzJ4Q2MyREpWcmREWWxsbzd3cy1NcjhNLU1OVW4zRWRzQXVWdWzSAUxBVV95cUxNSk8tTS1zbXBKWnlGY0FGMkMxUWstRWhaQXVyVEQzbncyeENjMkRKVnJkRFlsbG83d3MtTXI4TS1NTlVuM0Vkc0F1VnVs?oc=5",
+      "description": "PM Shehbaz Highlights Diplomatic Success and Pakistan’s Economic Progress - Aaj News Aaj TV",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Sat, 28 Nov 2026 02:18:29 GMT",
+      "date": "Sun, 29 Nov 2026 11:17:08 GMT",
       "photo": ""
     },
     {
-      "title": "ریلوے راوی پل کی سکیورٹی کے لیے پولیس اہلکاروں کی خصوصی تعیناتی کا حکم",
-      "link": "https://www.express.pk/story/2846820/special-deployment-of-railway-police-ordered-to-secure-ravi-railway-bridge-2846820",
-      "description": "لاہور ریلوے اسٹیشن پر پاکستان ریلوے پولیس ہیلپ سینٹر فوری طور پر فعال کرنے کی بھی ہدایت",
+      "title": "خیبرپختونخوا سے ہمارے 800 کارکنوں و رہنماؤں کو گرفتار کرلیا گیا، جے یو آئی",
+      "link": "https://www.express.pk/story/2846859/800-of-our-workers-and-leaders-have-been-arrested-in-khyber-pakhtunkhwa-says-jui-2846859",
+      "description": "شانگلہ سے 58، ڈی آئی خان 46، لوئر کوہستان 21، مردان 125 ، نوشہرہ 80، کوہاٹ 16، بونیر 121، صوابی سے 300 کارکن گرفتار",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Sun, 29 Nov 26 05:47:33 +0000",
+      "date": "Sun, 29 Nov 26 11:02:33 +0000",
+      "photo": ""
+    },
+    {
+      "title": "وردی قانون سے بالاتر نہیں، لاہور میں پتنگ بازی کی ڈور سمیت پولیس اہلکار گرفتار",
+      "link": "https://www.express.pk/story/2846852/police-officer-arrested-in-lahore-for-possessing-a-kite-string-as-uniform-does-not-put-anyone-above-the-law-2846852",
+      "description": "وردی یا عہدہ کسی کو قانون سے بالاتر نہیں کرتا، قانون کی خلاف ورزی پر بلاامتیاز کارروائی ہوگی، ڈی آئی جی آپریشنز",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Sun, 29 Nov 26 14:33:58 +0500",
+      "photo": ""
+    },
+    {
+      "title": "بلوچستان؛ کوہلو میں 11 مزدور اغوا کے بعد قتل",
+      "link": "https://www.express.pk/story/2846842/balochistan-kohlu-11-workers-murdered-after-kidnapping-2846842",
+      "description": "16 مزدوروں کے اغوا کی اطلاعات، وزیراعظم کا ملوث افراد کے خلاف فوری کارروائی کا حکم",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Sun, 29 Nov 26 08:26:38 +0000",
+      "photo": ""
+    },
+    {
+      "title": "11 coal miners killed by armed men in Balochistan's Kohlu: police - Dawn",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnZFRGQUZIa0gtcG42VUxsMnNPREhHUjhOcDhIMWRuU2c5RjdHWktuTjVaNmdmeGlOem1IWEJsQXpXalpYQWNXUg?oc=5",
+      "description": "11 coal miners killed by armed men in Balochistan's Kohlu: police Dawn",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Sun, 29 Nov 2026 15:02:15 GMT",
       "photo": ""
     },
     {
@@ -167,40 +196,22 @@
       "photo": ""
     },
     {
-      "title": "Two ‘street criminals’ arrested in Peshawar action - Dawn",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcW1wR19JelpSYm5sZDJmNmZEWVltbWlIMFFFajRDZGZ4clZ0WjBuM1BKX292ZEF5cDFRenlLbV91Xy1xVTVKSjRVVkpuZ3hEQlhnUmw5dHhaV3AyWExVLXJwbTU1OWhKTkpnTllsRHM2eFlBX25nMG40b3h4SVlTTXNRajFKRkdaNGc?oc=5",
-      "description": "Two ‘street criminals’ arrested in Peshawar action Dawn",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Sat, 28 Nov 2026 00:03:20 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Islamabad crime-related calls fall 32% in first 11 months of 2026, police say - UrduPoint",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeEVCbkJsY2RVTlpRbC1TZlVhWVAyZ3ZTVzN3MGNLMXAzMjlOXzA3bThUUDkzNk5BY1Flcjh3bTZvZWduR3YxYjRuZllFcHR5R1ROZE9wVmw3a2RtSEFrZ3UxRFA3R1NGUE8tb0hRbDdrSExwekljTG9mQVJaQ2V6S3FETF9WWWNsNXZWT1FiRjB1Vm4zOWdWTV9B?oc=5",
-      "description": "Islamabad crime-related calls fall 32% in first 11 months of 2026, police say UrduPoint",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Sun, 29 Nov 2026 07:50:03 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Rangers arrest eight suspects in separate Karachi operations over alleged street crimes - The Nation (Pakistan )",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXotMHJEcG5POTh4TFJFVS1WSzRuelR6MGxlY0YwVlBnd095MXNFTzRiVndQN2tfa1V5YVhKRTVOeTB1MmFYQ0xXWHVOQ1FYNVN5UlBVMmtPU0VRVTR0WXJtWVFucmxlT2V6TnNjNHJJTlhMbllEQUU1UG40OXVCcVYtZVlmeXZINDlaaDB2OGZ3Q2hZVW9rbDcwa3JWUkE1XzZHRkJkelN0SzRGZkhURnNmZFVMblVR?oc=5",
-      "description": "Rangers arrest eight suspects in separate Karachi operations over alleged street crimes The Nation (Pakistan )",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Sun, 29 Nov 2026 09:05:34 GMT",
-      "photo": ""
-    },
-    {
-      "title": "نیشنل باسکٹ بال چیمپئن شپ کا آغاز منگل سے اسلام آباد میں ہوگا",
-      "link": "https://www.express.pk/story/2846816/national-basket-ball-championship-2026-2846816",
-      "description": "چیمپئن شپ کے سیمی فائنل چار دسمبر کو ہوں گے جبکہ فائنل پانچ دسمبر کو کھیلا جائیگا، اوج ظہور",
+      "title": "ایشیا کپ رائزنگ اسٹارز: شکست کے باوجود پاکستان شاہینز کیلیے 5 کروڑ روپے انعام کا اعلان",
+      "link": "https://www.express.pk/story/2846873/asia-cup-rising-stars-rs-50-million-prize-announced-for-pakistan-shaheens-despite-defeat-2846873",
+      "description": "چیئرمین پی سی بی نے کہا کہ اپنی ٹیم پر فخر ہے، کھلاڑیوں نے بہت اچھا کھیل پیش کیا",
       "source": "Express Urdu",
       "cat": "Sports",
-      "date": "Sun, 29 Nov 26 10:14:45 +0500",
+      "date": "Sun, 29 Nov 26 19:27:05 +0500",
       "photo": ""
+    },
+    {
+      "title": "ایشیا کپ رائزنگ سٹار فائنل: سری لنکا اے نے سنسنی خیز مقابلے کے بعد پاکستان شاہینز کو شکست دے دی",
+      "link": "https://www.bbc.com/urdu/articles/cvglrn7npypyo?at_medium=RSS&at_campaign=rss",
+      "description": "ایک وقت میں ہدف کے تعاقب میں سری لنکا اے کی نو وکٹیں 198 رنز پر گر چکی تھیں، لیکن لاہیرو سماراکون نے میچ وننگ اننگز کھیلتے ہوئے سری لنکا اے کو میچ جتوانے میں اہم کردار ادا کیا۔",
+      "source": "BBC Urdu",
+      "cat": "Sports",
+      "date": "Sun, 29 Nov 2026 17:51:48 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/676a/live/3aba4a50-ec1d-11f1-b11d-3991e70125bb.jpg"
     },
     {
       "title": "Cricket Diplomacy: Strengthening Pakistan-Turkey Brotherhood – OpEd - Eurasia Review",
@@ -212,111 +223,93 @@
       "photo": ""
     },
     {
-      "title": "Ex-Pakistan Coach Slammed Babar Azam In Front Of Entire Team Despite Century, Stunning Story Revealed: \"Didn't Talk\" - NDTV Sports",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdUJiektFUnhZZUttamhGS3V2UjE4N19aVDh4UEZadEl0cjJ5ZTZIb1lnM19QakVLb3VxXzRKZWU4MEUtN2VKdE1XaUFPbElSYTlJVXRnYmdSb0lWVUV6QUZlRzIzeUxhZFI1WDVHLVVpV0dGRFlkRWVHamdKOXZzUlZJdHJoQVhGNWpaYUdBcTlDbUdYby0wTnNYNThvZjVHcWpZYkttZm1wZk1IYjY2QmhPMnNkMnBFaWFTSzR4LUtHQV85LTZFOF9hQnFSYzc1NTVYakNkeTBjYXNuTmFiY1lUUUZ5eEU?oc=5",
-      "description": "Ex-Pakistan Coach Slammed Babar Azam In Front Of Entire Team Despite Century, Stunning Story Revealed: \"Didn't Talk\" NDTV Sports",
+      "title": "Rohail Nazir's cameo lifts Pakistan Shaheens to fighting total in final - A Sports",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ3JXS05vOTROb2Z1WDF2dHJMOFJxZ2JrNi1ScHpsQUloMFVybWwtT3RHYlRBdjNVMmdvOVdTNXpGUkNrWnlZZU1OZHpYTlFUSFR0NkZFakc3a18zSGptUXB4aUtUQzZOYUVwaXZBeHdkWVI3SWJ2VTd2VHk0NG9OZGNZUGNJSGNpanhLZg?oc=5",
+      "description": "Rohail Nazir's cameo lifts Pakistan Shaheens to fighting total in final A Sports",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Sat, 28 Nov 2026 01:38:12 GMT",
+      "date": "Sun, 29 Nov 2026 14:14:21 GMT",
       "photo": ""
     },
     {
-      "title": "Pakistan A vs Sri Lanka A Final 2026: Check Match Details, Head-to-Head Record and Live Streaming - Jagran Josh",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQzZ4NkNLYkJNOE9QQ1lBWnpXVEJ1SWZjTElqeXpQS19NOV9oYVR2dEZ5SWExMlVZU3dLT085UEQ2Q2ZqWTYxUkFVWFFwVkNob2ZHRVZma0RkTk9TS29HOVJQcGI2d0FWbWhla0pDY0hrMng2SjUzd3Y3ZFdRSDRxbm9tVlN3WFpzcTdGVnVNaDNxa05iTDB0SUJMSUs2RHFlekxLVnp4R2EtaUdmU1pDVTI3STIxR2JSRkRVTzdaS2jSAcABQVVfeXFMUEM2eDZDS2JCTThPUENZQVp6V1RCdUlmY0xJanl6UEtfTTlfaGFUdnRGeUlhMTJVWVN3S09POVBENkNmalk2MVJBVVhRcFZDaG9mR0VWZmtEZE5PU0tvRzlSUHBiNndBVm1oZWtKQ2NIazJ4Nko1M3d2N2RXUUg0cW5vbVZTd1hac3E3RlZ1TWgzcWtOYkwwdElCTElLNkRxZXpMS1Z6eEdhLWlHZlNaQ1UyN0kyMUdiUkZEVU83Wkto?oc=5",
-      "description": "Pakistan A vs Sri Lanka A Final 2026: Check Match Details, Head-to-Head Record and Live Streaming Jagran Josh",
+      "title": "South Korea defeat Pakistan to get bronze medal in Azlan Shah Hockey Cup - Dunya News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1NhWG1FdVV5QXY2Z04tejdIWTQwTWJxbjh3aGh2NWoybGhHT2xQaDMxcFNtWkNtQjR0eTcwa1Z1VlJZZWtIUFBvcWNXRmNGZndlVk56RVd6eG11VGV3a3hTY0lJcW1JNGlNSlVPY08yUTVfc0RmWWFScWhibUw5djV1Xzc5elZVSmQ2c0pwbElGU09oa1hVVWZ2SFZNbncwRmlwRVdmdXY0Rks2?oc=5",
+      "description": "South Korea defeat Pakistan to get bronze medal in Azlan Shah Hockey Cup Dunya News",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Sun, 29 Nov 2026 06:37:51 GMT",
+      "date": "Sun, 29 Nov 2026 03:02:59 GMT",
       "photo": ""
     },
     {
-      "title": "After water and sports, India takes aim at Pakistani entertainment - The Express Tribune",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMnY3amFZTUp5UmNiT1hpYmV3UmZEOFBSREJtaGpRYlAtQlN3UkF1OEZGbEFqVE4zRGRxQm9RTUNKWHJZb3Y5ZnYteU50VGJmYm9wcXEzME5mTk9STkFmWUNaNkh5U3FGTVB4cms3OFlzWDJOQmNQLTF6akJkdjhSdU82SjlJOVRkODh3VG1IUy14alVKbGp0Si1URDZrcExuWUs2RNIBrAFBVV95cUxNampOODJMUzN1TFAzVm5zUWxlSFRfdllRVy00dWpwY3dpdmhzZlJyRk4yMFFrMjRNT3hCdTB6dnAxb0YycXhJeEgxb1hxTHQxZmJHOF9FQnlQOXBsMVczUmh5R0h4MUQwM2M5UmFSeFZjYWtYYV9QaVFLNUctSXR2Y1Z1TXBrQ1FzVW1pTlNvSGhkMEwwVXdMUzF0Z0pfNXlmaloyeC04VklpRkRw?oc=5",
-      "description": "After water and sports, India takes aim at Pakistani entertainment The Express Tribune",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Fri, 27 Nov 2026 15:58:35 GMT",
-      "photo": ""
-    },
-    {
-      "title": "وزیراعظم آزاد کشمیر نے فسادی جتھے کے عوام کو یرغمال بنانے کے گھناؤنےعمل کو مسترد کردیا",
-      "link": "https://www.express.pk/story/2846824/the-prime-minister-of-azad-kashmir-has-rejected-the-despicable-act-by-a-group-of-rioters-who-held-the-public-hostage-2846824",
-      "description": "وزیراعظم کا سوشل میڈیا پر جھوٹی خبروں اور نازیبا زبان کے استعمال پر بھی افسوس کا اظہار",
+      "title": "ماضی کی مشہور اداکارہ 36 سال بعد دوبارہ منظرِ عام پر، مداح حیران!",
+      "link": "https://www.express.pk/story/2846877/looks-unrecognisable-36-years-2846877",
+      "description": "اداکارہ کی بدلی ہوئی شخصیت نے مداحوں کو حیران کر دیا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 29 Nov 26 06:05:41 +0000",
+      "date": "Sun, 29 Nov 26 19:40:14 +0500",
       "photo": ""
     },
     {
-      "title": "’خوبصورت‘ یادیں تازہ! سونم کپور کا فواد خان کی سالگرہ پر خاص پیغام",
-      "link": "https://www.express.pk/story/2846822/sonam-kapoor-birthday-wish-to-fawad-khan-2846822",
-      "description": "بھارتی اداکارہ کی خصوصی اسٹوری نے مداحوں کے دل جیت لیے",
+      "title": "پیٹرول سبسڈی اسکیم؛ ایک کروڑ 84 لاکھ افراد مستفید، 52 ارب سے زائد رقم تقسیم ہوچکی ہے، وزیراعظم",
+      "link": "https://www.express.pk/story/2846870/prime-minister-petrol-subsidy-scheme-184-million-people-have-benefited-with-over-rs52-billion-distributed-2846870",
+      "description": "اسکیم کے تحت ووزانہ اوسطاً ڈیڑھ لاکھ نئے صارفین کی رجسٹریشن اعتماد اور حکومتی اقدامات کی کامیابی کامظہر ہے، شہباز شریف",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 29 Nov 26 10:54:34 +0500",
+      "date": "Sun, 29 Nov 26 14:07:46 +0000",
       "photo": ""
     },
     {
-      "title": "جوڈیشل مجسٹریٹ کو دھمکانے پر سپرنٹنڈنٹ جیل مانسہرہ کو چھ ماہ قید کا حکم",
-      "link": "https://www.express.pk/story/2846819/mansehra-jail-superintendent-sentenced-to-six-months-in-prison-for-threatening-a-judicial-magistrate-2846819",
-      "description": "عدالت نے ملزم کی غیر مشروط معافی مسترد کرتے ہوئے اسے حراست میں لے کر جوڈیشل لاک اپ کا حکم دیا",
+      "title": "بھارت: چار ریچھوں کا حملہ، چڑیا گھر کا ملازم ہلاک",
+      "link": "https://www.express.pk/story/2846868/zookeeper-mauled-to-death-by-four-bears-2846868",
+      "description": "حکام نے اجازت ملنے کے بعد چاروں ریچھوں کو مار دیا گیا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 29 Nov 26 10:34:24 +0500",
+      "date": "Sun, 29 Nov 26 18:20:24 +0500",
       "photo": ""
     },
     {
-      "title": "برطانیہ میں سرکاری پنشن اور فلاحی نظام پر سائبر حملہ، متعدد آن لائن سروسز بند",
-      "link": "https://www.express.pk/story/2846814/uk-confirms-cyberattack-on-government-pension-and-benefits-systems-2846814",
-      "description": "نیشنل سائبر سیکیورٹی سینٹر کے ماہرین کے ساتھ مل کر واقعے کی تحقیقات جاری ہیں",
+      "title": "نیتن یاہو کا پھر سے وزیراعظم بننے کا خواب چکنا چور؛ اپوزیشن رہنما نے پیشکش ٹھکرادی",
+      "link": "https://www.express.pk/story/2846864/netanyahu-israel-pm-elcetion-coalation-govt-2846864",
+      "description": "نیتن یاہو نے تجویز دی تھی کہ ابتدائی مدت کے لیے آئزن کوٹ وزیراعظم بنیں اور بقیہ مدت کے لیے وہ خود بنیں گے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 29 Nov 26 10:12:17 +0500",
+      "date": "Sun, 29 Nov 26 12:06:45 +0000",
       "photo": ""
     },
     {
-      "title": "لاہور میں چھ دسمبر کو پاکستان اور ایران کے پہلوان آمنے سامنے ہوں گے",
-      "link": "https://www.express.pk/story/2846817/pakistan-vs-iran-dangal-lahore-2846817",
-      "description": "ایرانی پہلوان لاہور میں دیسی کشتی کی تربیت کے لیے پہنچ گئے",
+      "title": "اسپین الیکشن؛ ٹرمپ کے سامنے ڈٹ جانے والے ہسپانوی وزیراعظم کا سیاسی مستقبل خطرے میں",
+      "link": "https://www.express.pk/story/2846871/spain-pm-election-trump-influencer-2846871",
+      "description": "54 سالہ سانچیز کو یوکرین کے مضبوط حامی اور فلسطینی حقوق کے آواز اٹھانے والے رہنما کے طور پر جانا جاتا ہے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 29 Nov 26 10:24:23 +0500",
+      "date": "Sun, 29 Nov 26 14:10:29 +0000",
       "photo": ""
     },
     {
-      "title": "وزیر اطلاعات پنجاب عظمی بخاری کا شرجیل میمن کے بیان پر ردعمل",
-      "link": "https://www.express.pk/story/2846806/punjab-information-minister-azma-bukharis-reaction-to-sharjeel-memons-statement-2846806",
-      "description": "وزیراعظم تمام جماعتوں کو صوبوں کے معاملے میں اعتماد میں لے رہے ہیں،ایک اہم ایشو پر سب کو متفق کرنے کی کوشش کر رہے ہیں",
+      "title": "ایران جنگ اور تیل کی پیداواری صلاحیت؛ اوپیک کی میٹنگ کا بڑا فیصلہ آگیا",
+      "link": "https://www.express.pk/story/2846862/opec-puts-off-applying-baseline-production-levels-statement-2846862",
+      "description": "اوپیک پلس ارکان نے موجودہ مارکیٹ اور غیر یقینی صورتحال پر مشاورت کی",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 29 Nov 26 04:09:31 +0000",
+      "date": "Sun, 29 Nov 26 11:43:17 +0000",
       "photo": ""
     },
     {
-      "title": "غزہ پر اسرائیلی حملے جاری، مزید 2 فلسطینی شہید، متعدد زخمی",
-      "link": "https://www.express.pk/story/2846803/2-palestinians-killed-others-wounded-in-israels-ongoing-attacks-on-gaza-2846803",
-      "description": "فوجی گاڑیوں کی جانب سے مختلف علاقوں میں فائرنگ اور گولہ باری بھی کی گئی",
+      "title": "یمن جنگ کل ختم ہو سکتی ہے اگر حوثی مذاکرات کی میز پر آ جائیں، ترجمان سعودی اتحاد",
+      "link": "https://www.express.pk/story/2846858/yemen-war-end-tomorow-if-houthi-talk-2846858",
+      "description": "بہترین حل سیاسی حل ہے لیکن ہمیں یمنی حکومت کو اس کا مقصد حاصل کرنے میں مدد دینی ہوگی۔",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 29 Nov 26 08:59:32 +0500",
+      "date": "Sun, 29 Nov 26 11:00:50 +0000",
       "photo": ""
     },
     {
-      "title": "پاکستان کی خلا میں تاریخی پیش رفت سے بھارت کے ہاتھ پاؤں پھول گئے",
-      "link": "https://www.express.pk/story/2846796/pakistans-historic-breakthrough-in-space-has-left-india-in-a-state-of-panic-2846796",
-      "description": "بھارتی دفاعی قیادت پاکستان کی بڑھتی خلائی صلاحیتوں کو اپنی دفاعی منصوبہ بندی میں شامل کرنے پر مجبور ہو چکی ہے",
+      "title": "انٹیلیجنس وزیر کیلیے عالم دین ہونے کی شرط ختم؛ ایران میں بڑی تبدیلی کا آغاز",
+      "link": "https://www.express.pk/story/2846848/iran-intelligence-minister-appointment-religious-cleric-not-necessary-2846848",
+      "description": "سابق انٹیلیجنس وزیر اسماعیل خطیب مارچ میں اسرائیل و امریکا کے مشترکہ حملے میں شہید ہوگئے تھے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 29 Nov 26 08:10:25 +0500",
-      "photo": ""
-    },
-    {
-      "title": "فوڈ ایگ پاکستان کی شاندار کامیابی؛ پاکستانی مصنوعات میں دنیا کی بھرپور دلچسپی",
-      "link": "https://www.express.pk/story/2846794/food-egg-pakistans-resounding-success-worlds-keen-interest-in-pakistani-products-2846794",
-      "description": "پاکستان میں زرعی ترقی، جدید ٹیکنالوجی اور عالمی منڈیوں تک رسائی کے لیے تجارتی تعاون کو فروغ دیا جا رہا ہے",
-      "source": "Express Urdu",
-      "cat": "Strange",
-      "date": "Sun, 29 Nov 26 02:59:35 +0000",
+      "date": "Sun, 29 Nov 26 09:16:12 +0000",
       "photo": ""
     },
     {
@@ -352,7 +345,7 @@
     },
     {
       "source": "BBC World",
-      "added": 21,
+      "added": 25,
       "ok": true
     },
     {
@@ -363,12 +356,12 @@
     },
     {
       "source": "CNN",
-      "added": 34,
+      "added": 35,
       "ok": true
     },
     {
       "source": "Sports Pakistan",
-      "added": 35,
+      "added": 26,
       "ok": true
     },
     {
@@ -378,7 +371,7 @@
     },
     {
       "source": "Pakistan Crime",
-      "added": 30,
+      "added": 35,
       "ok": true
     }
   ]
