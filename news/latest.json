@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T02:24:56.504765+00:00",
-  "count": 34,
+  "generated_at": "2026-11-30T12:53:38.327860+00:00",
+  "count": 35,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,107 +11,105 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {
-    "Strange": 1
-  },
+  "shortages": {},
   "items": [
     {
-      "title": "میرا دل ابھی بھی اسپیس اسٹیشن میں ہے، پاکستانی خلاباز ذیشان علی",
-      "link": "https://www.express.pk/story/2846893/my-heart-is-still-in-the-space-station-says-pakistani-astronaut-zeeshan-ali-2846893",
-      "description": "محمد ذیشان علی 25 نومبر کو چینی خلا بازوں کے ہمراہ خلائی مشن پر روانہ ہوئے تھے",
+      "title": "چیف جسٹس یحییٰ آفریدی کا ملک بھر میں مستحق افراد کے لیے مفت قانونی معاونت کے پروگرام کا آغاز",
+      "link": "https://www.express.pk/story/2847004/chief-justice-yahya-afridi-launches-nationwide-free-legal-aid-programme-for-deserving-individuals-2847004",
+      "description": "چیف جسٹس نے بطور چیئرمین لا اینڈ جسٹس کمیشن آف پاکستان لیگل ایڈ ایڈوائزری کمیٹی بھی تشکیل دے دی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 19:41:14 +0000",
+      "date": "Mon, 30 Nov 26 06:50:54 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی، ایم کیو ایم کے رکن قومی اسمبلی ارشد وہرا کا نئے صوبے کے حوالے سے اہم انکشاف سامنے آ گیا",
-      "link": "https://www.express.pk/story/2846890/karachi-mqm-member-of-national-assembly-arshad-vohra-made-an-important-revelation-regarding-the-new-province-2846890",
-      "description": "پیپلز پارٹی کو موت دکھا کر بخار دیا جائے گا",
+      "title": "فضل الرحمان اور اہلخانہ کے ساتھ جو ہوا اس پر بطور پاکستانی شرمندہ ہوں، بلاول بھٹو",
+      "link": "https://www.express.pk/story/2847001/i-am-ashamed-as-a-pakistani-at-what-happened-to-fazl-ur-rehman-and-his-family-says-bilawal-bhutto-2847001",
+      "description": "ہمارے درمیان اختلاف ہو تو بات چیت سے حل نکالا جائے، ہمیں سیاسی برداشت لانی ہوگی، پی پی کے یوم تاسیس پر خطاب",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 18:20:27 +0000",
+      "date": "Mon, 30 Nov 26 06:43:52 +0000",
       "photo": ""
     },
     {
-      "title": "پاکستانی خلا باز ذیشان علی 2 چینی خلابازوں کے ہمراہ زمین پر واپس پہنچ گئے",
-      "link": "https://www.express.pk/story/2846887/shenzhou-23-departs-from-the-space-station-for-the-return-of-the-pakistani-astronaut-2846887",
-      "description": "تینوں خلابازشمالی چین میں واقع ڈونگ فینگ لینڈنگ سائٹ پراترے",
+      "title": "پاکستانی خلا باز ذیشان علی خلا سے کیا چیزیں ساتھ لائے ہیں؟",
+      "link": "https://www.express.pk/story/2846994/pakistani-astronaut-return-2846994",
+      "description": "تین سائنسی تجربات کے نتائج ایک سال میں آئیں گے، کراچی میں سپارکو کے زیر اہتمام ذیشان علی کی واپسی کے حوالے سے تقریب",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 16:18:21 +0000",
+      "date": "Mon, 30 Nov 26 10:56:51 +0500",
       "photo": ""
     },
     {
-      "title": "پنجاب کا رزمیہ",
-      "link": "https://www.express.pk/story/2846883/punjab-ka-razmiya-2846883",
-      "description": "اہل پنجاب کے یہی اوصاف ہیں جن کی وجہ سے انھوں نے تین سو برس تک اس خطے پر حکومت کی اور اس وقت بھی حکومت کر رہے ہیں۔",
+      "title": "ایف سی پی ایس کی صدر پاکستان کے فیصلے کے خلاف اپیل سماعت کیلیے منظور",
+      "link": "https://www.express.pk/story/2846993/appeal-against-the-decision-of-the-fcps-president-pakistan-accepted-for-hearing-2846993",
+      "description": "عدالت نے درخواست کی سماعت 12 دسمبر کو مقرر کردی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 20:56:38 +0500",
+      "date": "Mon, 30 Nov 26 05:50:01 +0000",
       "photo": ""
     },
     {
-      "title": "ستاروں سے آگے سائنسی خودمختاری",
-      "link": "https://www.express.pk/story/2846880/sitaron-se-aagay-scientific-khud-mukhtari-2846880",
-      "description": "محمد ذیشان علی کی کامیابی کو پاکستان اور چین کے دیرینہ تعلقات کے تناظر میں بھی غیر معمولی اہمیت حاصل ہے",
+      "title": "اسپیکر پنجاب اسمبلی کے پی پی رہنماؤں سے صوبوں کے معاملے پر سوال",
+      "link": "https://www.express.pk/story/2846986/speaker-punjab-assembly-questions-ppp-leaders-on-the-issue-of-provinces-2846986",
+      "description": "صوبوں کی تقسیم پر 2012ء میں قومی اسمبلی میں پاس کردہ قراردادوں کا جواب سوائے فرحت اللہ باہر اور فاروق ایچ نائیک کوئی اور نہیں دے سکتا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 20:43:45 +0500",
+      "date": "Mon, 30 Nov 26 05:25:35 +0000",
       "photo": ""
     },
     {
-      "title": "ایڈمن سوسائٹی حادثہ، ملبے سے 15 افراد زندہ، 16 لاشیں نکالی گئیں، ایک تاحال لاپتا ہے، ریسکیو",
-      "link": "https://www.express.pk/story/2846874/admin-society-incident-15-people-rescued-alive-16-bodies-recovered-from-the-rubble-one-still-missing-says-rescue-2846874",
-      "description": "واقعے کے تقریباً 20 منٹ بعد ریسکیو آپریشن شروع کردیا گیا تھا، ڈی جی ریسکیو 1122 سندھ بریگیڈیئر (ر) واجد صبغت اللہ مہر",
+      "title": "مولانا فضل الرحمٰن کے گھر کو سیل کرنے کا معاملہ اسلام آباد ہائیکورٹ پہنچ گیا",
+      "link": "https://www.express.pk/story/2846982/molana-fazlur-rehman-home-seal-order-challenge-in-islamabad-high-court-2846982",
+      "description": "ہماری جدوجہد جعلی حکومت اور جعلی الیکشن کے خلاف ہے، مولانا عبدالغفور حیدری",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 14:34:12 +0000",
+      "date": "Mon, 30 Nov 26 05:19:22 +0000",
       "photo": ""
     },
     {
-      "title": "دنیا پنجاب کے اقدامات کی معترف، نوبل سسٹین ایبلٹی ٹرسٹ ہانگ کانگ سمٹ میں مریم نواز کا کلیدی خطاب",
-      "link": "https://www.express.pk/story/2846867/world-recognises-punjabs-initiatives-maryam-nawaz-delivers-keynote-address-at-nobel-sustainability-trust-hong-kong-summit-2846867",
-      "description": "نوبل سسٹین ایبلٹی ٹرسٹ سمٹ کے چیئرمین پیٹر نوبل نے وزیراعلیٰ مریم نواز کو خصوصی طور پر کلیدی خطاب کے لیے مدعو کیا ہے",
+      "title": "نئے صوبوں کا مطالبہ آئینی ہے، ریفرنڈم سے انکار آئین سے انکار ہے، علی خورشیدی",
+      "link": "https://www.express.pk/story/2846975/demand-for-new-provinces-is-constitutional-rejecting-referendum-means-rejecting-constitution-ali-khurshidi-2846975",
+      "description": "لسانی تصادم کی سازش ناکام بنائی، شہر کے امن کی خاطر جلسہ منسوخ کیا، قائد حزب اختلاف سندھ اسمبلی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 13:13:00 +0000",
+      "date": "Mon, 30 Nov 26 04:54:29 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی؛ مختلف علاقوں میں ٹریفک حادثات، خاتون سمیت 4 افراد جاں بحق",
-      "link": "https://www.express.pk/story/2846866/karachi-traffic-accident-in-different-areas-4-people-including-woman-killed-2846866",
-      "description": "نیو کراچی 2 منٹ چورنگی کے قریب نامعلوم گاڑی کی ٹکر سے خاتون جاں بحق ہوگئیں، ایس ایچ او منظور حسین",
-      "source": "Express Urdu",
+      "title": "شہباز شریف کا دورۂ روس: توانائی، تجارت اور خلائی ٹیکنالوجی میں پاکستان کو کیا مل سکتا ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/c5y4jpyjj01jo?at_medium=RSS&at_campaign=rss",
+      "description": "روس میں تعینات پاکستانی سفیر فیصل نیاز ترمذی نے بتایا کہ شہباز شریف اور ولادیمیر پوتن کی موجودگی میں 15 سے 16 معاہدوں پر دستخط ہو سکتے ہیں۔ یہ معاہدے تجارت، توانائی، اور خلائی ٹیکنالوجی پر مشتمل ہوں گے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 17:35:34 +0500",
-      "photo": ""
+      "date": "Mon, 30 Nov 2026 09:44:04 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9a0d/live/fd511260-ec9f-11f1-b49d-d3d9eece4b14.jpg"
     },
     {
-      "title": "کراچی؛ سیاسی جماعت کی ریلی، ریڈزون اور اہم شاہراہیں کنٹینرز لگا کر بند",
-      "link": "https://www.express.pk/story/2846865/karachi-political-party-rally-red-zone-and-major-roads-blocked-with-containers-2846865",
-      "description": "لیاری ایکسپریس وے، نیشنل اور سپر ہائی وے، ایئرپورٹ آنے اور جانے والے شہریوں کے لیے شاہراہ فیصل کھلی رہی",
-      "source": "Express Urdu",
+      "title": "’یہ میری ذاتی رائے تھی‘: حافظ الدین احمد کی بنگلہ دیش کی جنگِ آزادی میں انڈیا کے کردار سے متعلق بیان کی وضاحت",
+      "link": "https://www.bbc.com/urdu/articles/c6x2wx8g44pvo?at_medium=RSS&at_campaign=rss",
+      "description": "بنگلہ دیش کی پارلیمان کے سپیکر حافظ الدین احمد نے دورہ پاکستان کے دوران بنگلہ دیش کی جنگِ آزادی سے متعلق دیے گئے اپنے ایک بیان پر ہونے والی تنقید اور تنازع کے بعد وضاحت پیش کرتے ہوئے اس بیان کو اپنی ’ذاتی رائے‘ قرار دیا ہے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 17:20:18 +0500",
-      "photo": ""
+      "date": "Mon, 30 Nov 2026 11:05:52 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/521e/live/08d4cd50-ecac-11f1-aefe-a973a49fb758.jpg"
     },
     {
-      "title": "مولانا اور حکومت میں بات چیت بند نہ ہوئی تو حالات انارکی کی طرف چلے جائیں گے، ملک احمد خان",
-      "link": "https://www.express.pk/story/2846863/if-the-dialogue-between-the-maulana-and-the-government-does-not-continue-the-situation-will-descend-into-anarchy-says-malik-ahmed-khan-2846863",
-      "description": "بلاول بھٹو کس منطق سے نئے صوبوں کے قیام کی مخالفت کررہے ہیں؟ اسپیکر پنجاب اسمبلی",
-      "source": "Express Urdu",
+      "title": "مریم نواز کی طبی عمل کے دوران گفتگو اور تنقید: کیا اینجیوگرافی کے دوران مریض سے بات کی جا سکتی ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/c6e9kd22dgzzo?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستان کے صوبہ پنجاب کی وزیراعلیٰ مریم نواز شریف کے حالیہ دورۂ چکوال کے دوران ڈسٹرکٹ ہیڈکوارٹر ہسپتال کی کیتھ لیب میں انجیوگرافی کے عمل کا مشاہدہ کرنے اور مریض سے گفتگو کرنے کی ویڈیوز سامنے آنے کے بعد چند سوشل میڈیا صارفین اسے ’طبی عمل کے دوران مداخلت‘ کہہ کر تنقید کر رہے ہیں۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Sun, 29 Nov 26 11:52:59 +0000",
-      "photo": ""
+      "date": "Mon, 30 Nov 2026 08:08:01 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2832/live/cc4fbd70-ec76-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "title": "Pakistan PM links Makkah pact to prosperity, calls for six percent economic growth - Arab News PK",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEppZnNrLTlXNTluQzBvbjJZUGRDbjBBdlRuSHBuWnpibmMtSVg0RnhqblJyYnNJNDBsMVNXemkxc0I5elVMZmM3b3RXWktFMkY1WWZsZEt1NlNNM1Rwa19TbThWSkhvaE1EVmItLUxzbGNaeDVucFhCSjh3OWFsRDRwZUJjVXIycHhRTzRSQjJoTV9fWG5fZ2ZOTWFfZTUzaTliV2FtYUtKS2FRT3B6WTE4N2E1eF9DbUhqX0MtQQ?oc=5",
-      "description": "Pakistan PM links Makkah pact to prosperity, calls for six percent economic growth Arab News PK",
+      "title": "Pakistan’s inflation likely to be back in double digits in November — report - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZXBHNU04SGFSRFNYVzRTZDZFY2xIX3B6dXpKdjNEUUsxVVF4TG1XM3hjVjRZSzdiMVJtcGZ5N3liOFFXYW9fc05zc0xNUE1OMHZqWmdMeXFuOGlBdkV5Z1luYTRlNnQ5TXFWX1BGZjdjN2hpaUY5bzZrc3pCd3ZLQW40NFlJUVkxemlyQkViOXByUHJlb2M5VHpzMlkyLXVKdGFfT0tSU1VLLUM5RkplR2dDUVA?oc=5",
+      "description": "Pakistan’s inflation likely to be back in double digits in November — report Arab News PK",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Sun, 29 Nov 2026 12:52:05 GMT",
+      "date": "Mon, 30 Nov 2026 10:42:51 GMT",
       "photo": ""
     },
     {
@@ -133,75 +131,75 @@
       "photo": ""
     },
     {
-      "title": "PM Shehbaz Highlights Diplomatic Success and Pakistan’s Economic Progress - Aaj News - Aaj TV",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KTy1NLXNtcEpaeUZjQUYyQzFRay1FaFpBdXJURDNudzJ4Q2MyREpWcmREWWxsbzd3cy1NcjhNLU1OVW4zRWRzQXVWdWzSAUxBVV95cUxNSk8tTS1zbXBKWnlGY0FGMkMxUWstRWhaQXVyVEQzbncyeENjMkRKVnJkRFlsbG83d3MtTXI4TS1NTlVuM0Vkc0F1VnVs?oc=5",
-      "description": "PM Shehbaz Highlights Diplomatic Success and Pakistan’s Economic Progress - Aaj News Aaj TV",
+      "title": "Pakistan PM links Makkah pact to prosperity, calls for six percent economic growth - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaEppZnNrLTlXNTluQzBvbjJZUGRDbjBBdlRuSHBuWnpibmMtSVg0RnhqblJyYnNJNDBsMVNXemkxc0I5elVMZmM3b3RXWktFMkY1WWZsZEt1NlNNM1Rwa19TbThWSkhvaE1EVmItLUxzbGNaeDVucFhCSjh3OWFsRDRwZUJjVXIycHhRTzRSQjJoTV9fWG5fZ2ZOTWFfZTUzaTliV2FtYUtKS2FRT3B6WTE4N2E1eF9DbUhqX0MtQQ?oc=5",
+      "description": "Pakistan PM links Makkah pact to prosperity, calls for six percent economic growth Arab News PK",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Sun, 29 Nov 2026 11:17:08 GMT",
+      "date": "Sun, 29 Nov 2026 12:52:05 GMT",
       "photo": ""
     },
     {
-      "title": "PM calls for national dialogue, structural reforms, youth's empowerment to accelerate economic growth - | Associated Press Of Pakistan",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2w0ajZEVnJoenNwaDdMUlR5RGlPVnhtbXdEYnBwVFZzelZfYWJ2dFVVelEySlpFM2JJN2xHbm5qbEkzQlZ1UzNkaTlWMzNGSGZNQlU2UDdDeXFmZkZBUm5sX3d6V3E5ZjZkdHFpV2QyRC1RdjUzRHZxNzhLaF9zMEVXb3JKamdCbVVEYkRwXzFJT0hHdlk5dEFuLVBJOWhyTVQ1Rm1TamZmWno2c1ZvbzFfT1JKQm9Tenl0YXd3NUxtT1RXMl9hd1NTWQ?oc=5",
-      "description": "PM calls for national dialogue, structural reforms, youth's empowerment to accelerate economic growth | Associated Press Of Pakistan",
+      "title": "Finance minister calls for harnessing Pakistan’s youth and digital talent to drive exports and economic growth - Investify",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNWlsblItbExvWFQ3b2dwUGNmbExmU0VXQlY1NW04S3loN0ZVRWxONlktV3hyeVQyVjgxeThTemNYMUJtZTBVR0RxRE1IWGQ2Y2lGZjcxSUV4Q2R4WDYxR1lybERtMGpQLVAzUlBLb0ZSdWh2LTNfVWMtRHZIcUJqeUVleV9mUDNEdFpEdWhYSThYb3hBcHluVFUwZ3hBRXRBekNUa2ZQZGFuZW5FNkV5OFFoM2tSUUxRUU5MdnhUcjN5RHhZdzJ5NVRSTGdCdw?oc=5",
+      "description": "Finance minister calls for harnessing Pakistan’s youth and digital talent to drive exports and economic growth Investify",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Sun, 29 Nov 2026 10:59:09 GMT",
+      "date": "Mon, 30 Nov 2026 03:29:05 GMT",
       "photo": ""
     },
     {
-      "title": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 2 ملزمان زخمی حالت میں گرفتار",
-      "link": "https://www.express.pk/story/2846896/karachi-police-encounters-in-various-parts-of-the-city-2-suspects-arrested-in-injured-condition-2846896",
-      "description": "ملزمان کے قبضے سے اسلحہ، نقد رقم اور موٹرسائیکلیں برآمد کرلی گئیں، پولیس",
+      "title": "کراچی میں تاجر اور زمیندار کی گلا کٹی لاش برآمد، گاڑی جامشورو سے ملی تھی",
+      "link": "https://www.express.pk/story/2847002/karachi-murder-case-2847002",
+      "description": "مقتول کی شناخت 40 سالہ بشیر احمد کے نام سے ہوئی، پولیس",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Mon, 30 Nov 26 01:52:57 +0500",
+      "date": "Mon, 30 Nov 26 11:47:46 +0500",
       "photo": ""
     },
     {
-      "title": "IEA Condemns Pakistan’s Airstrikes as a Crime Against Humanity - TOLOnews",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82OXIwQXFhV0Z6TGIxUmdaVkVkMGR0QnkxV2lXajBzLU92YU1ZcWlLaFByT3pGYVNhWTkwX2NzWUVWamc1cDY3OWVrUUN2cTFQeTdEcXRB?oc=5",
-      "description": "IEA Condemns Pakistan’s Airstrikes as a Crime Against Humanity TOLOnews",
-      "source": "Pakistan Crime",
+      "title": "لاہور؛ اسکول میں تقریب کے دوران اچانک سیڑھیاں گر گئیں، 4طالبات زخمی",
+      "link": "https://www.express.pk/story/2846996/lahore-staircase-suddenly-collapses-during-school-event-four-students-injured-2846996",
+      "description": "تمام زخمی طالبات کی حالت خطرے سے باہر ہے، پولیس",
+      "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Sat, 28 Nov 2026 10:15:15 GMT",
+      "date": "Mon, 30 Nov 26 06:02:22 +0000",
       "photo": ""
     },
     {
-      "title": "11 coal miners killed by armed men in Balochistan's Kohlu: police - Dawn",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnZFRGQUZIa0gtcG42VUxsMnNPREhHUjhOcDhIMWRuU2c5RjdHWktuTjVaNmdmeGlOem1IWEJsQXpXalpYQWNXUg?oc=5",
-      "description": "11 coal miners killed by armed men in Balochistan's Kohlu: police Dawn",
-      "source": "Pakistan Crime",
+      "title": "کراچی؛ مصطفی عامر قتل کیس میں پیش رفت، عدالت کے اہم ریمارکس",
+      "link": "https://www.express.pk/story/2846988/karachi-progress-in-mustafa-amir-murder-case-courts-important-remarks-2846988",
+      "description": "آئندہ سماعت پر جواب نہیں آیا تو ملزمان کی سائیڈ کلوز کردی جائے گی، عدالت",
+      "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Sun, 29 Nov 2026 15:02:15 GMT",
+      "date": "Mon, 30 Nov 26 05:36:52 +0000",
       "photo": ""
     },
     {
-      "title": "Punjab Police Bust Pakistan-ISI-Backed Khalistan Terror Module, Arrest 2 - Deccan Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaEdkc0pGV3E3NU1xVWpLT3Nlb3lXMWlDTXJZd0pIX0FBald0UXppcEZNSXJGaGlBejFMTmRRTlR1X2NKbU51UEtQZ2tjQVN0UmZBQjE0TUpMSjc2MGpsWi16OG5mWUxKWUpuckl5aUlVTzdqajlrMkV6MGRtalVLVXI5enp2bU5FdklERlpiclB4SWM2YzMxLXRlOWVSWXdHb294dFN0UEJrVDNJUWNIT1ZwMG5DSTdzNW9JVkNMV241UdIBxwFBVV95cUxNQVJvN1M1OXlZMXV5ekctdW8wNXRkcEQzLTZTemJSazZRaUFKNURoOUZMTkNRS29MU19oVWxLMVRRdEhxdmNRYnpNRGFGVWloWU4yN285TFdLMmRGQVdxWmlNVVVjLVBHOGJlY3ZxbHVaaWdOdWRrZDJabTd3a3hidnJVX2N4RS1iSGs0ei1JMVNsUjlkbVI0Y2dsYTFzckhhUHROczItZzJfcjNScGExVjZaalhpWWd5M2xSSTQ4cVZoc21RS1VF?oc=5",
-      "description": "Punjab Police Bust Pakistan-ISI-Backed Khalistan Terror Module, Arrest 2 Deccan Chronicle",
-      "source": "Pakistan Crime",
+      "title": "کراچی: قوم پرست جماعت کی ریلی میں پاکستان مخالف نعروں کا مقدمہ درج",
+      "link": "https://www.express.pk/story/2846970/fir-registered-against-anti-pakistan-slogans-in-sindhi-nationalist-party-rally-2846970",
+      "description": "مقدمہ پولیس کی مدعیت میں 30/40 ناملوم صورت شناس افراد کیخلاف درج کیا گیا",
+      "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Sun, 29 Nov 2026 13:01:21 GMT",
+      "date": "Mon, 30 Nov 26 04:33:37 +0000",
       "photo": ""
     },
     {
-      "title": "Islamabad crime-related calls fall 32% in first 11 months of 2026, police say - UrduPoint",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeEVCbkJsY2RVTlpRbC1TZlVhWVAyZ3ZTVzN3MGNLMXAzMjlOXzA3bThUUDkzNk5BY1Flcjh3bTZvZWduR3YxYjRuZllFcHR5R1ROZE9wVmw3a2RtSEFrZ3UxRFA3R1NGUE8tb0hRbDdrSExwekljTG9mQVJaQ2V6S3FETF9WWWNsNXZWT1FiRjB1Vm4zOWdWTV9B?oc=5",
-      "description": "Islamabad crime-related calls fall 32% in first 11 months of 2026, police say UrduPoint",
-      "source": "Pakistan Crime",
+      "title": "گوجرانوالہ میں شادی کے دوران ’پیسے لوٹنے سے منع کرنے پر‘ 15 سالہ ویٹر قتل",
+      "link": "https://www.bbc.com/urdu/articles/c8qlq9e1n2pxo?at_medium=RSS&at_campaign=rss",
+      "description": "مقامی پولیس کے مطابق پنجاب کے وسطی شہر گوجرانوالہ کے نواحی علاقے ایمن آباد میں شادی کی تقریب میں پیسے لوٹنے سے منع کرنے پر تین ملزمان نے عقیل کو تشدد کر کے ہلاک کر دیا ہے۔",
+      "source": "BBC Urdu",
       "cat": "Crime",
-      "date": "Sun, 29 Nov 2026 07:50:03 GMT",
-      "photo": ""
+      "date": "Mon, 30 Nov 2026 11:39:21 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/da14/live/2be68ee0-ecb2-11f1-8c26-c73f200610dd.jpg"
     },
     {
-      "title": "ایشیا کپ رائزنگ اسٹارز: شکست کے باوجود پاکستان شاہینز کیلیے 5 کروڑ روپے انعام کا اعلان",
-      "link": "https://www.express.pk/story/2846873/asia-cup-rising-stars-rs-50-million-prize-announced-for-pakistan-shaheens-despite-defeat-2846873",
-      "description": "چیئرمین پی سی بی نے کہا کہ اپنی ٹیم پر فخر ہے، کھلاڑیوں نے بہت اچھا کھیل پیش کیا",
+      "title": "آئی پی ایل کی ساکھ بری طرح متاثر، معروف کھلاڑیوں کے کنارہ کشی کا سلسلہ جاری",
+      "link": "https://www.express.pk/story/2846997/marco-jansen-retires-from-ipl-with-immediate-effect-2846997",
+      "description": "مارکو جینسن کو دو ہفتے قبل پنجاب کنگز نے 2027 کے سیزن کے لیے 7 کروڑ بھارتی روپے میں برقرار رکھا تھا",
       "source": "Express Urdu",
       "cat": "Sports",
-      "date": "Sun, 29 Nov 26 19:27:05 +0500",
+      "date": "Mon, 30 Nov 26 11:07:09 +0500",
       "photo": ""
     },
     {
@@ -214,6 +212,15 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/676a/live/3aba4a50-ec1d-11f1-b11d-3991e70125bb.jpg"
     },
     {
+      "title": "Pakistani Astronaut Returns From Historic China Space Mission - FOX Sports Radio",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMlNhUTFnbWxUd1JYUTBBaHRWY0FmRVJBX1JGOThreU5veUg4VnA4c0JNemdBRzlXZjJVWFlSOG1UazZvbVY1Y3gwS0hvY2JubEJqWkkwWGpMSnp1MzVOYXNOVTlfTEtrMDh3U3M1THJlX0hhVGV2enlldzBCOTZxcGhaSS1tRHM4bVBmZEVqUlhTbTctckM0clp1UHZuV19UUW11el9ZcW5sWkQtempPQXFkcXd2Zw?oc=5",
+      "description": "Pakistani Astronaut Returns From Historic China Space Mission FOX Sports Radio",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Mon, 30 Nov 2026 10:23:00 GMT",
+      "photo": ""
+    },
+    {
       "title": "Last-wicket magic! Sri Lanka A stun Pakistan A in thrilling finish to win Asia Cup Rising Stars title - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYS1YSV9Zazk3NVBaR0wwRnNlN3BsZ2pGVTROWmRHQ2dRZ0FwYXVzSmdCNS10WWhqRFFrXzd0OXFnS2dyeFh1X0JlSENXc3lBenhUd2xULVQwSmJ6aTVMd3JLV3BSTzZnTFE4dFp5WHE3OTBMb2JMalFTRVY0bl9FUk9uQXR3MlJ4a2lqdQ?oc=5",
       "description": "Last-wicket magic! Sri Lanka A stun Pakistan A in thrilling finish to win Asia Cup Rising Stars title Yahoo Sports",
@@ -223,103 +230,103 @@
       "photo": ""
     },
     {
-      "title": "Rohail Nazir's cameo lifts Pakistan Shaheens to fighting total in final - A Sports",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ3JXS05vOTROb2Z1WDF2dHJMOFJxZ2JrNi1ScHpsQUloMFVybWwtT3RHYlRBdjNVMmdvOVdTNXpGUkNrWnlZZU1OZHpYTlFUSFR0NkZFakc3a18zSGptUXB4aUtUQzZOYUVwaXZBeHdkWVI3SWJ2VTd2VHk0NG9OZGNZUGNJSGNpanhLZg?oc=5",
-      "description": "Rohail Nazir's cameo lifts Pakistan Shaheens to fighting total in final A Sports",
+      "title": "Pakistan to Host Hockey Tri-Series Featuring Canada and Egypt - ProPakistani",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVWllV0I4eklZNW1rOVkyUnBlTFliZ28wRUpyX3llZWZQbGtpRDQ3U2RKTEVPV1FuSEs3Q2MydHFuQzlaTnQ5TWFzVmowMlduY1g5aFN0TFNYTTBveXJxMVhpb29XdlMxT1F1NnJHZEFRNzFtaW9HVTZFbVp0eEVOTFRSdTZuRngwUlcxUDB0RkU4SEM1c1lHNlNKMVQzQdIBowFBVV95cUxNeTRIMzMzdVFjU3FVWEtteU5qZXhyWnJwX2piZklCU0hjMjNXLUZEdzlRV2dLMU12QTJRUFFodjJXenp4dWNfWXhxM2ZtVm9jSWZHWlk4b2d1TjdaUzZUM0d0R2Q3SWZkQThVSC1IRkVXX1Y1SUphcUtKZ2ZsUzNzOXhjYWV0dnZjVEFFT0hDMXVuRU1udm4teDBQRG1yZ1lpM1JF?oc=5",
+      "description": "Pakistan to Host Hockey Tri-Series Featuring Canada and Egypt ProPakistani",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Sun, 29 Nov 2026 14:14:21 GMT",
+      "date": "Mon, 30 Nov 2026 10:42:46 GMT",
       "photo": ""
     },
     {
-      "title": "Rohail Nazir's cameo lifts Pakistan to fighting total in final - A Sports",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWRxZ2hrR3pVSU90cUFlQks1UHM4d0VZUXlWMW5ER0dxSFNzRkR1T05mRTJWd2dIaW1TTGxNVDJjVjBIRzJ3S0c2Y1VxeE93bjhvVnBmcGJuZUxwaExETHJVUjRnWVpDeVFNVzVxNGFNOHFZcGZnM0FIR1BxQU81bXNvY2lScnNIYTJUaw?oc=5",
-      "description": "Rohail Nazir's cameo lifts Pakistan to fighting total in final A Sports",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Sun, 29 Nov 2026 13:29:52 GMT",
-      "photo": ""
-    },
-    {
-      "title": "ٹرمپ مخالف ہسپانوی وزیر اعظم پیڈرو سانچیز انتخابات میں سادہ اکثریت حاصل کرنے میں ناکام",
-      "link": "https://www.express.pk/story/2846894/anti-trump-spanish-prime-minister-pedro-sanchez-fails-to-secure-a-simple-majority-in-elections-2846894",
-      "description": "سانچیز نے انتخابی نتائج تسلیم کرتے ہوئے مخالف جماعت کے رہنما کو مبارک باد دے دی",
+      "title": "ایڈمن سوسائٹی سانحہ کے بعد سیل کی گئی عمارتوں کو جانچ پڑتال کے بعد کھولنے کا فیصلہ",
+      "link": "https://www.express.pk/story/2847005/sbca-decide-to-review-sealed-building-2847005",
+      "description": "آباد اور ایس بی سی اے حکام کا اہم اجلاس، معاونت کیلیے ڈیسک قائم کرنے کا فیصلہ",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 29 Nov 26 20:16:29 +0000",
+      "date": "Mon, 30 Nov 26 12:35:52 +0500",
       "photo": ""
     },
     {
-      "title": "کورنگی کراسنگ پر تجاوزات، مرکزی شاہراہ اور سروس روڈ پر قبضے",
-      "link": "https://www.express.pk/story/2846889/encroachments-at-korangi-crossing-occupation-of-the-main-highway-and-service-road-2846889",
-      "description": "تجاوزات انڈس اسپتال آنیوالے مریضوں کی بروقت منتقلی میں رکاوٹ،کورنگی کراسنگ سے تجاوزات کاخاتمہ کیاجائے،علاقہ مکین",
+      "title": "نیمار نے کیریئر میں اہم سنگ میل عبور کرلیا",
+      "link": "https://www.express.pk/story/2847000/brazil-legend-neymar-passes-500-career-goals-2847000",
+      "description": "نیمار 130 میچز میں 80 گول کے ساتھ برازیل کے سب سے زیادہ گول کرنے والے کھلاڑی ہیں",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 29 Nov 26 17:29:45 +0000",
+      "date": "Mon, 30 Nov 26 11:39:26 +0500",
       "photo": ""
     },
     {
-      "title": "جون 2015 سے بند اسٹیل ملز قومی خزانے پر بوجھ، 5 سال میں 88 ارب سے زائد نقصان",
-      "link": "https://www.express.pk/story/2846888/steel-mills-closed-since-june-2015-are-a-burden-on-the-national-exchequer-losses-exceed-88-billion-over-5-years-2846888",
-      "description": "ملازمین فارغ یا یومیہ اجرت پر منتقل ہوچکے ہیں، ترجمان اسٹیل ملز",
+      "title": "عالمی و مقامی بازاروں میں سونے کی قیمتوں میں اضافہ",
+      "link": "https://www.express.pk/story/2846999/gold-prices-increase-in-global-and-local-markets-2846999",
+      "description": "فی تولہ سونے کی قیمت 3لاکھ 88 ہزار 836 روپے اور 10 گرام قیمت 3لاکھ 33ہزار 364روپے کی سطح پر آگئی",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 29 Nov 26 17:24:31 +0000",
+      "date": "Mon, 30 Nov 26 06:30:12 +0000",
       "photo": ""
     },
     {
-      "title": "جعلی اپوزیشن",
-      "link": "https://www.express.pk/story/2846886/jaali-opposition-2846886",
-      "description": "کسی بھی حکومت کی ’’ہمارے جیسے ملک ‘‘ میں صرف ایک شدید خواہش ہوتی ہے کہ کسی بھی قیمت پر اقتدار پر کنٹرول رکھا جائے",
+      "title": "گیس کی قیمتوں کے تعین سے متعلق اوگرا میں سوئی ناردرن کی درخواست پر سماعت مکمل",
+      "link": "https://www.express.pk/story/2846998/ogra-completes-hearing-on-sui-northerns-gas-price-revision-request-2846998",
+      "description": "سوئی ناردرن نے مقامی گیس کی اوسط مقررہ قیمت 1712 روپے 40 پیسے فی ایم ایم بی ٹی یو مقرر کرنے کی درخواست کی ہے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 29 Nov 26 21:01:14 +0500",
+      "date": "Mon, 30 Nov 26 06:23:40 +0000",
       "photo": ""
     },
     {
-      "title": "شمالی کوریا کے ہیکرز سائبر حملوں کے ذریعے اربوں ڈالر کمانے لگ گئے",
-      "link": "https://www.express.pk/story/2846895/north-korean-hackers-have-begun-earning-billions-of-dollars-through-cyberattacks-2846895",
-      "description": "حکومتی سرپرستی میں منتخب افراد کو سائبر آپریشنز سے وابستہ اداروں میں شامل کیا جاتا ہے، امریکی میڈیا",
+      "title": "بلوچستان میں مسلم لیگ ق کی سیاسی سرگرمیاں تیز، اہم شخصیات سمیت دیگر افراد پارٹی میں شامل",
+      "link": "https://www.express.pk/story/2846985/pml-q-steps-up-political-activities-in-balochistan-prominent-figures-and-others-join-party-2846985",
+      "description": "چمن میں شاندار حلف برداری تقریب بڑے عوامی اجتماع میں تبدیل ہوگئی",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Mon, 30 Nov 26 01:37:41 +0500",
+      "date": "Mon, 30 Nov 26 05:23:07 +0000",
       "photo": ""
     },
     {
-      "title": "شدید دُھند کے باعث موٹر وے کے مختلف سیکشنز ٹریفک کے لیے بند",
-      "link": "https://www.express.pk/story/2846892/various-sections-of-the-motorway-closed-to-traffic-due-to-heavy-fog-2846892",
-      "description": "صبح 10 بجے سے شام 6 بجے تک سفر نسبتاً محفوظ رہتا ہے، ترجمان موٹر وے",
+      "title": "حوثیوں نے سعودی عرب کے ساتھ جنگ بندی کے لیے شرائط پیش کردیں",
+      "link": "https://www.express.pk/story/2846981/yemens-houthis-set-conditions-for-ceasefire-with-saudi-arabia-2846981",
+      "description": "یہ پیش رفت حوثیوں اور سعودی حمایت یافتہ یمنی حکومتی فورسز کے درمیان جھڑپوں میں اضافے کے دوران سامنے آئی ہے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 29 Nov 26 18:35:55 +0000",
+      "date": "Mon, 30 Nov 26 10:18:50 +0500",
       "photo": ""
     },
     {
-      "title": "بنگلہ دیشی پارلیمانی وفد کا دَورئہ پاکستان",
-      "link": "https://www.express.pk/story/2846884/bangladeshi-parliamentary-wafad-ka-dora-e-pakistan-2846884",
-      "description": "پاکستان کا دَورہ کرنے والے معزز بنگلہ دیشی پارلیمانی وفد میں شامل ایک رکن جناب ہمام قادرچوہدری بھی تھے",
+      "title": "اسرائیل نے غزہ میں بین الاقوامی استحکام فورس کی محدود تعیناتی کی منظوری دے دی",
+      "link": "https://www.express.pk/story/2846973/israel-approves-limited-international-stabilization-force-mission-to-enter-gaza-2846973",
+      "description": "اسرائیلی کابینہ نے اتوار 29 نومبر کو اس فیصلے کی منظوری دی",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 29 Nov 26 21:01:13 +0500",
+      "date": "Mon, 30 Nov 26 09:45:22 +0500",
       "photo": ""
     },
     {
-      "title": "اسرائیل نے غزہ کے حق میں بنایا گیا اشتہار امریکی ٹی وی چینل سے ہٹوادیا؛ ویڈیو وائرل",
-      "link": "https://www.express.pk/story/2846879/israel-us-thanks-giving-add-in-channel-remove-to-support-gaza-2846879",
-      "description": "اس اشتہار میں ایک امریکی بچی اور ایک فلسطینی بچی کی زندگیوں کے درمیان فرق کو دکھایا گیا تھا۔",
+      "title": "غزہ منصوبے پر عمل درآمد نہ کرنے پر بورڈ آف پیس کی اسرائیل کو وارننگ",
+      "link": "https://www.express.pk/story/2846972/board-of-peace-warns-it-may-pull-out-of-gaza-if-israel-blocks-trumps-plan-report-2846972",
+      "description": "بورڈ نے اسرائیل کو مینڈیٹ واپس لینے کے لیے کوئی مخصوص آخری تاریخ نہیں دی",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 29 Nov 26 20:33:32 +0500",
+      "date": "Mon, 30 Nov 26 09:37:32 +0500",
       "photo": ""
     },
     {
-      "title": "دو سروں والے بچھڑے کی پیدائش قدرت کا معجزہ یا جینیاتی خرابی: ایسی نایاب حالت کی ممکنہ سائنسی وجہ کیا ہے؟",
-      "link": "https://www.bbc.com/urdu/articles/cw782nxevm4go?at_medium=RSS&at_campaign=rss",
-      "description": "انڈیا کی ریاست گجرات میں ایک بھینس نے ایسے بچھڑے کو جنم دیا ہے جس کا جسم تو ایک ہے لیکن اس کے دو سر ہیں۔ یہ واقعہ منفرد قرار دیا جا رہا ہے تاہم ماہرین کے مطابق جنین کی ابتدائی نشوونما کے دوران اگر خلیے درست طور پر تقسیم نہ ہوں تو ایک ہی جسم کے ساتھ دو سروں یا دو چہروں والا جانور پیدا ہو سکتا ہے۔",
-      "source": "BBC Urdu",
+      "title": "پھولوں کے بجائے نوٹوں کا گلدستہ، شوہر کا بیوی کو سالگرہ پر انوکھا تحفہ",
+      "link": "https://www.express.pk/story/2846987/a-bouquet-of-banknotes-instead-of-flowers-a-unique-gift-from-a-husband-to-his-wife-on-her-birthday-2846987",
+      "description": "گلدستے کی تصاویر اور ویڈیوز وائرل ہونے کے بعد سوشل میڈیا پر ملا جلا ردعمل سامنے آیا۔",
+      "source": "Express Urdu",
       "cat": "Strange",
-      "date": "Sun, 29 Nov 2026 06:40:20 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/aa45/live/e84a2d30-ea73-11f1-a094-5fdc692f3e33.png"
+      "date": "Mon, 30 Nov 26 10:30:52 +0500",
+      "photo": ""
+    },
+    {
+      "title": "امریکا: فیملی کے ساتھ فضائی سفر میں شوہر کا انوکھا فیصلہ، سوشل میڈیا پر بحث چھڑ گئی",
+      "link": "https://www.express.pk/story/2846984/usa-husbands-unusual-decision-during-a-family-flight-sparks-debate-on-social-media-2846984",
+      "description": "ان کی پوسٹ کو 10 لاکھ سے زائد مرتبہ دیکھا جا چکا ہے",
+      "source": "Express Urdu",
+      "cat": "Strange",
+      "date": "Mon, 30 Nov 26 10:20:56 +0500",
+      "photo": ""
     }
   ],
   "sources": [
@@ -345,7 +352,7 @@
     },
     {
       "source": "BBC World",
-      "added": 28,
+      "added": 24,
       "ok": true
     },
     {
@@ -361,7 +368,7 @@
     },
     {
       "source": "Sports Pakistan",
-      "added": 26,
+      "added": 28,
       "ok": true
     },
     {
@@ -371,7 +378,7 @@
     },
     {
       "source": "Pakistan Crime",
-      "added": 29,
+      "added": 25,
       "ok": true
     }
   ]
