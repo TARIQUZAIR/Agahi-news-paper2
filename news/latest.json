@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:52:04.941467+00:00",
+  "generated_at": "2026-12-04T14:16:07.030276+00:00",
   "count": 33,
   "target": 40,
   "quotas": {
@@ -12,98 +12,117 @@
     "Strange": 2
   },
   "shortages": {
-    "Strange": 2
+    "Crime": 1,
+    "Strange": 1
   },
   "items": [
     {
-      "title": "عالمی سطح پر ایک اور بڑا اعزاز، سال 2027 میں جی 24 اجلاس کی صدارت پاکستان کو مل گئی",
-      "link": "https://www.express.pk/story/2847688/another-major-global-honor-pakistan-has-been-awarded-the-presidency-of-the-g-24-meeting-for-the-year-2027-2847688",
-      "description": "جی 24 اجلاس کے لیے ورکنگ گروپ بنانے کی تجویز سامنے آئی ہے",
+      "title": "سیاست دانوں کو ہر 10 سال بعد لڑوایا جاتا ہے ہمیں اس روایت کو توڑنا ہوگا، بلاول بھٹو",
+      "link": "https://www.express.pk/story/2847794/bilawal-bhutto-address-in-siut-2847794",
+      "description": "کراچی کو دوبارہ پرانے حالات کی طرف جانے نہیں دوں گا، بے نظیر نے شہر کے حالات کی وجہ سے مجھے ایک سال لندن میں چھوڑا تھا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 03 Dec 26 21:17:02 +0000",
+      "date": "Fri, 04 Dec 26 07:33:18 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی، ٹیپو سلطان کے علاقے میں ٹریفک حادثہ، 2 افراد زخمی",
-      "link": "https://www.express.pk/story/2847685/traffic-accident-in-karachis-tipu-sultan-area-2-people-injured-2847685",
-      "description": "زخمی ہونے والے افراد کی شناخت 20سالہ عبدالرحمان اور 20 سالہ عمیر سے ہوئی",
+      "title": "لاہور: کوآپریٹو کورٹ سوڈیوال میں پیشی پر آئے مدعی پر چاقوؤں سے حملہ",
+      "link": "https://www.express.pk/story/2847793/lahore-plaintiff-attacked-with-knives-while-appearing-in-the-cooperative-court-sodival-2847793",
+      "description": "حملے میں زخمی قمرالسلام کو فوری طور پر اسپتال منتقل کر دیا گیا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Fri, 04 Dec 26 00:37:56 +0500",
+      "date": "Fri, 04 Dec 26 07:30:34 +0000",
       "photo": ""
     },
     {
-      "title": "کیا سیاسی تقسیم کا خاتمہ ممکن ہوسکے گا؟",
-      "link": "https://www.express.pk/story/2847675/kya-siyasi-taqseem-ka-khatma-mumkin-ho-sakega-2847675",
-      "description": "پاکستان نے اگر مستقبل میں مثبت طور پر آگے بڑھنا ہے تو اسے ایک بڑے سیاسی استحکام کی ضرورت ہے۔",
+      "title": "ضلع بنوں میں پولیو کے ایک نئے کیس کی تصدیق",
+      "link": "https://www.express.pk/story/2847788/new-polio-case-confirm-in-bannu-2847788",
+      "description": "خیبر پختونخوا میں رواں سال پولیو کیسز کی تعداد 10 ہوگئی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 03 Dec 26 21:07:43 +0500",
+      "date": "Fri, 04 Dec 26 11:45:41 +0500",
       "photo": ""
     },
     {
-      "title": "ملاوٹ مافیا بے لگام، ملک میں 100 فیصد خالص خوراک کی فراہمی خواب بن گئی",
-      "link": "https://www.express.pk/story/2847674/the-adulteration-mafia-runs-unchecked-the-provision-of-100-pure-food-in-the-country-has-become-a-mere-dream-2847674",
-      "description": "پاکستان کوالٹی کنٹرول،صوبائی فوڈ اتھارٹیز کے باوجود اشیا کے غیر معیاری، خالص پن کا قومی سطح پر تناسب معلوم نہ ہوسکا",
+      "title": "واشنگٹن: پاکستانی سفیر کی ڈپٹی چیئرمین سینیٹ اور وفاقی وزیر خزانہ کے اعزاز میں عشائیے کی تقریب",
+      "link": "https://www.express.pk/story/2847784/washington-dinner-hosted-by-the-pakistani-ambassador-in-honor-of-the-deputy-chairman-of-the-senate-and-the-federal-finance-minister-2847784",
+      "description": "عشائیے میں پاکستانی کمیونٹی کی ممتاز شخصیات، کاروباری رہنماؤں، امریکی پاکستانی سیاستدانوں، میڈیا نمائندگان نے شرکت کی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 03 Dec 26 16:05:41 +0000",
+      "date": "Fri, 04 Dec 26 06:15:01 +0000",
       "photo": ""
     },
     {
-      "title": "وزیر اعظم اور فیلڈ مارشل کا دورہ روس",
-      "link": "https://www.express.pk/story/2847671/wazir-e-azam-aur-field-marshal-ka-doura-e-russia-2847671",
-      "description": "وزیر اعظم پاکستان میاں شہباز شریف اور فیلڈ مارشل عاصم منیر کا دورہ روس پاکستان میں کم اور بھارت میں زیادہ زیر بحث ہے۔",
+      "title": "خیبرپختونخوا میں انتظامی امور کو مؤثر اور تیز رفتار بنانے کیلئے اہم اصلاحات متعارف",
+      "link": "https://www.express.pk/story/2847780/reforms-in-kpk-government-2847780",
+      "description": "ضلعی محکموں کے سربراہان کی کارکردگی رپورٹس مرتب کرنے کا اختیار ڈپٹی کمشنرز کے سپرد",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 03 Dec 26 20:56:58 +0500",
+      "date": "Fri, 04 Dec 26 06:09:11 +0000",
       "photo": ""
     },
     {
-      "title": "پاکستانی ٹیلی پلے",
-      "link": "https://www.express.pk/story/2847670/pakistani-teleplay-2847670",
-      "description": "انٹرٹینمنٹ اگر سبق آموز ہو،ایجوکیٹ کرتی ہو تو ایسی انٹرٹینمنٹ کو سراہا جانا چاہیے۔",
+      "title": "پاکستان عالمی بینک کے جنوبی ایشیا گروپ سے نکل گیا، وزارت تخفیف غربت کی قومی اسمبلی میں رپورٹ",
+      "link": "https://www.express.pk/story/2847779/pakistan-exits-world-banks-south-asia-group-poverty-alleviation-ministry-reports-to-national-assembly-2847779",
+      "description": "عالمی بینک سروے کے مطابق پاکستان میں غربت کی شرح 23 فیصد تک پہنچ گئی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 03 Dec 26 20:55:12 +0500",
+      "date": "Fri, 04 Dec 26 06:04:29 +0000",
       "photo": ""
     },
     {
-      "title": "پاکستان روس اقتصادی شراکت داری کا نیا دور",
-      "link": "https://www.express.pk/story/2847667/pakistan-russia-iqtisadi-shirakat-dari-ka-naya-daur-2847667",
-      "description": "پاکستان اور روس کے تعلقات کا صنعتی پس منظر اس نئی پیش رفت کو تاریخی معنویت بھی عطا کرتا ہے۔",
+      "title": "پشاور سمیت خیبر پختونخوا کے مختلف اضلاع میں بارش و برفباری، موسم مزید سرد",
+      "link": "https://www.express.pk/story/2847772/rain-and-snowfall-in-peshawar-and-other-districts-of-khyber-pakhtunkhwa-bringing-colder-weather-2847772",
+      "description": "بارش اور برفباری کا سلسلہ کل تک جاری رہے گا، محکمہ موسمیات",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 03 Dec 26 20:51:11 +0500",
+      "date": "Fri, 04 Dec 26 05:15:55 +0000",
       "photo": ""
     },
     {
-      "title": "ہمارا مقصد قومی زندگی کے مختلف شعبوں میں موجود خرابات کی نشان دہی کرنا ہے، سعد رفیق",
-      "link": "https://www.express.pk/story/2847666/our-aim-is-to-highlight-the-flaws-in-various-sectors-of-national-life-says-saad-rafique-2847666",
-      "description": "باہمی مکالمہ اور ایک دوسرے کو برداشت کرنے کا عمل ہی پاکستان کے آگے بڑھنے کی بنیاد بن سکتا ہے، سابق وفاقی وزیر",
+      "title": "تھر کے نوجوانوں کی چین میں شاندار کامیابی، وزیر اعلیٰ سندھ کا انعام کا اعلان",
+      "link": "https://www.express.pk/story/2847770/thar-student-success-in-china-2847770",
+      "description": "نوجوانوں نے چین میں مائننگ ٹیکنالوجی کے ڈپلومہ میں 100 فیصد کامیابی حاصل کی، وزیر اعلیٰ کو بریفنگ",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 03 Dec 26 15:15:27 +0000",
+      "date": "Fri, 04 Dec 26 10:06:03 +0500",
       "photo": ""
     },
     {
-      "title": "کراچی؛ ہفتےکو مطلع جزوی ابرآلود، پھوار، بونداباندی کا امکان ہے، محکمہ موسمیات",
-      "link": "https://www.express.pk/story/2847664/karachi-partly-cloudy-weather-drizzle-and-light-rain-expected-on-saturday-says-met-office-2847664",
-      "description": "بلوچستان میں مغربی سلسلے کے تحت بارشوں کے بعد سسٹم کے عقب میں موجود سرد ہوائیں کراچی پر اثرانداز ہوسکتی ہیں، ترجمان",
+      "title": "کراچی سمیت سندھ کے تعلیمی اداروں میں موسم سرما کی تعطیلات کا اعلان",
+      "link": "https://www.express.pk/story/2847766/winter-vacations-announced-for-educational-institutions-across-sindh-including-karachi-2847766",
+      "description": "محکمہ اسکول ایجوکیشن سندھ نے اس حوالے سے نوٹیفکیشن بھی جاری کر دیا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 03 Dec 26 14:42:46 +0000",
+      "date": "Fri, 04 Dec 26 09:44:28 +0500",
       "photo": ""
     },
     {
-      "title": "’شاید چین دروازہ کھول چکا ہے‘: انڈیا میں شہباز شریف اور عاصم منیر کے ماسکو دورے کو کیسے دیکھا جا رہا ہے؟",
-      "link": "https://www.bbc.com/urdu/articles/cm2kl9jgdg3do?at_medium=RSS&at_campaign=rss",
-      "description": "انڈین میڈیا اور سٹریٹیجک امور کے مبصرین اس دورے کو محض ایک سفارتی سرگرمی کے بجائے بدلتی ہوئی عالمی سیاست، نئی علاقائی صف بندیوں اور پاکستان کے بڑھتے ہوئے تزویراتی آپشنز کے تناظر میں دیکھ رہے ہیں۔",
+      "title": "’ثقافت کو سیاست کی نذر نہیں کیا جانا چاہیے‘، انڈیا میں ’درِ نجات‘ اور نیٹ فلکس تنازع پر پاکستان کا ردِعمل",
+      "link": "https://www.bbc.com/urdu/articles/cmedq66l1dqvo?at_medium=RSS&at_campaign=rss",
+      "description": "جمعے کو ہفتہ وار بریفنگ کے دوران اس حوالے سے پوچھے گئے سوال کے جواب میں ترجمان دفترِ خارجہ سجاد حیدر خان نے کہا کہ ڈرامہ 'درِ نجات' کی غیر معمولی مقبولیت اس بات کا ثبوت ہے کہ پاکستانی مصنفین اعلیٰ معیار کی کہانیاں تخلیق کرتے ہیں اور اُن کے کہانی سنانے کا انداز عالمی ناظرین میں پذیرائی حاصل کر رہا ہے۔",
       "source": "BBC Urdu",
       "cat": "National",
-      "date": "Thu, 03 Dec 2026 06:24:57 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/395a/live/e59a1610-ef0d-11f1-bd44-5519a705eaf5.jpg"
+      "date": "Fri, 04 Dec 2026 10:49:28 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b948/live/2b2be8d0-efd0-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "title": "سندھ میں گندم کی قلت کا خدشہ، جنوری میں آٹے کی قیمت 250 روپے کلو تک پہنچنے کا امکان",
+      "link": "https://www.express.pk/story/2847789/wheat-shortage-feared-in-sindh-flour-prices-may-reach-rs250-per-kg-in-january-2847789",
+      "description": "سرکاری نرخوں پر بھی عوام کو معیاری آٹا دستیاب نہیں ہے، سابق چیئرمین ہول سیل گروسرز ایسوسی ایشن",
+      "source": "Express Urdu",
+      "cat": "Economy",
+      "date": "Fri, 04 Dec 26 06:56:15 +0000",
+      "photo": ""
+    },
+    {
+      "title": "ماتا ہاسی دیوی: شدانی دربار کی خاتون گدی نشین، جن کے یاد میں پاکستان نے 200 روپے کا سکہ جاری کیا",
+      "link": "https://www.bbc.com/urdu/articles/cjlyd9z4xdy3o?at_medium=RSS&at_campaign=rss",
+      "description": "ماتا ہاسی دیوی سندھ کی معروف ہندو روحانی پیشوا تھیں۔ ان کی 200ویں سالگرہ پر پاکستان اور انڈیا نے یادگاری سکے جاری کرکے خراجِ عقیدت پیش کیا۔",
+      "source": "BBC Urdu",
+      "cat": "Economy",
+      "date": "Fri, 04 Dec 2026 03:58:46 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe9d/live/f752c120-efb9-11f1-a716-1bf9cf1a0445.jpg"
     },
     {
       "title": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights - Al Jazeera",
@@ -112,6 +131,15 @@
       "source": "Pakistan Economy",
       "cat": "Economy",
       "date": "Thu, 03 Dec 2026 09:39:33 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Pakistan discusses economic performance, reform efforts with IMF officials in Washington - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTkUwVmJNbjg1bjVpZHE1cUN1bTE5Nllab3BoZmp3c0Z3VGFMSVpCTmhnX21TYXc0X3RnSlJTV3djalVBQU5qZDJDdUJJenN0a3p0bVhQQnpkRjRSTmNCQ2c3b3R1aGpGRDZ4aS1EY2RqSkF2M1E0a1V2dzVKcnE3dmFZR2RCY09DR2w0UUg3ZzUwaXJuenBENW1ldjJOSkltekxsdmRKbTlKNHdoWlVRWHVZMUg3Ry1LRU1iVEdzVHdpT0tVczBn?oc=5",
+      "description": "Pakistan discusses economic performance, reform efforts with IMF officials in Washington Arab News PK",
+      "source": "Pakistan Economy",
+      "cat": "Economy",
+      "date": "Fri, 04 Dec 2026 05:15:36 GMT",
       "photo": ""
     },
     {
@@ -124,75 +152,57 @@
       "photo": ""
     },
     {
-      "title": "Ruling elite has pushed Pakistan’s economy INTO crisis, says JI Emir Hafiz Naeemur Rehman - sabahnews.net",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONzhWem85QmpCTTFVT09ILUFpaXBDcnFWMzdQX0VVY1JQSXlMUW9TaFpJZ0QtNVE1N1NOZUFmaHVUUXJndFJaRzhJcDFVVlVIQ09uWEhUN09XQ01FZW1acU5NWjFnNklIbGVGaXB1MVNoenplT3hsSlNHVTV1VXd3ZWpQTUExb2JINGNieXZEdE9RMjRIaFQ3bmNoVVI4V25XMGUxX0ZGN0lrMktRU1JQdENjeWJZc3h6eWdsNl9PajU?oc=5",
-      "description": "Ruling elite has pushed Pakistan’s economy INTO crisis, says JI Emir Hafiz Naeemur Rehman sabahnews.net",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Thu, 03 Dec 2026 14:22:45 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Pakistan Economy | $27 Billion Reserves | Russia | AI | Economic Growth - Rubaroo - Aaj TV",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jSjdlRnhEaUpURDdRZUVlcHdTeHM1STNjTWxGd3IybmIxczVZUUxwM1YzbVpMM2hqX09lMjZjMjRkalFFOGplOHIxQ23SAUxBVV95cUxNY0o3ZUZ4RGlKVEQ3UWVFZXB3U3hzNUkzY01sRndyMm5iMXM1WVFMcDNWM21aTDNoal9PZTI2YzI0ZGpRRThqZThyMUNt?oc=5",
-      "description": "Pakistan Economy | $27 Billion Reserves | Russia | AI | Economic Growth - Rubaroo Aaj TV",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Thu, 03 Dec 2026 16:47:07 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Pakistan, Russia, Iran economic cooperation can boost regional trade, connectivity: Assadi - | Associated Press Of Pakistan",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTRMaWNrWWxZMUJZaHRCMS1OaGNFVFk1SHNjU0lQQjloYTl0c2FabWpmckRDYkdNVVg0X3BtRjkyanF1c0dNU1ZNX0M2QlAzOGVDN1QtTXB2NWJwZ2p4NWEyc1doUEtlN1RGYVZVM01veWs1VFRqYnNVYWFWbkRwWjJKVmFNUmlDR1JFODZhbWJYRy1QcmYxRFR0TWhPX0tNV1FSS0xmX3dQdzhtMVRUdmgtV0JjS0luWExv?oc=5",
-      "description": "Pakistan, Russia, Iran economic cooperation can boost regional trade, connectivity: Assadi | Associated Press Of Pakistan",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Thu, 03 Dec 2026 18:19:27 GMT",
-      "photo": ""
-    },
-    {
-      "title": "1971 میں مکتی باہنی کے ہاتھوں بہاری کمیونٹی پر ڈھائے گئے مظالم کی دردناک داستان",
-      "link": "https://www.express.pk/story/2847689/the-harrowing-tale-of-the-atrocities-inflicted-upon-the-bihari-community-by-the-mukti-bahini-in-1971-2847689",
-      "description": "مکتی باہنی کےدہشت گردوں نےپاکستانیوں اوربہاریوں کاقتل عام کیااورلاشوں کوسڑکوں پرپھینک دیا، اختر حسین",
+      "title": "لاہور؛ 6 سالہ بچی سے زیادتی کی کوشش، نازیبا حرکات کرنے کا والا ملزم گرفتار",
+      "link": "https://www.express.pk/story/2847795/lahore-suspect-arrested-for-attempt-to-assault-and-indecent-acts-6-year-old-girl-2847795",
+      "description": "بچوں اور خواتین کے خلاف جرائم میں ملوث عناصر کے ساتھ کسی قسم کی رعایت نہیں برتی جائے گی، ایس پی کینٹ",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Fri, 04 Dec 26 02:48:16 +0500",
+      "date": "Fri, 04 Dec 26 12:37:33 +0500",
       "photo": ""
     },
     {
-      "title": "کراچی، شہر کے مختلف علاقوں میں پولیس آپریشن، 2 ملزمان زخمی حالت میں گرفتار، ایک فرار",
-      "link": "https://www.express.pk/story/2847687/karachi-police-operations-in-different-areas-of-the-city-2-suspects-arrested-in-injured-condition-one-escapes-2847687",
-      "description": "دونوں زخمی ملزمان کو طبی امداد کے لیے اسپتال منتقل کردیا گیا ہے",
+      "title": "بھارتی ماوا گٹکا اسمگل کرنے کے مقدمے میں ملزمان کے درخواست ضمانت واپس لینے پر خارج",
+      "link": "https://www.express.pk/story/2847792/indian-mawa-gutka-smuggling-case-dismissed-after-accused-withdraw-bail-application-2847792",
+      "description": "ہائیکورٹ میں بھارتی ماوا گٹکا اسمگل کر کے پاکستان میں بھیچنے کے مقدمے میں ملزمان کی درخواست ضمانت کی سماعت ہوئی",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Fri, 04 Dec 26 01:13:14 +0500",
+      "date": "Fri, 04 Dec 26 07:18:24 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی، پولیس کا شہر کے مختلف علاقوں میں کومبنگ و سرچ آپریشن",
-      "link": "https://www.express.pk/story/2847684/karachi-police-conduct-combing-and-search-operations-in-different-areas-of-the-city-2847684",
-      "description": "بائیومیٹرک تلاش ڈیوائس کی مدد سے متعدد مشتبہ اشخاص کی تصدیق بھی کی گئی",
+      "title": "کراچی: گلستان جوہر میں مسلح ملزمان نجی کمپنی کے اسٹاف سے 3 کروڑ روپے چھین کر فرار",
+      "link": "https://www.express.pk/story/2847774/gulistan-johar-dacoity-2847774",
+      "description": "واقعہ بدھ کو پیش آیا تھا، شارع فیصل تھانے میں مقدمہ درج",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Fri, 04 Dec 26 00:29:12 +0500",
+      "date": "Fri, 04 Dec 26 10:28:42 +0500",
       "photo": ""
     },
     {
-      "title": "کراچی کے بہادر شہری نے لوٹ مار کرنے والے ڈکیت کو ہلاک کردیا",
-      "link": "https://www.express.pk/story/2847662/a-brave-citizen-of-karachi-killed-a-robber-who-was-committing-a-robbery-2847662",
-      "description": "شہری نے لوٹ مار کرنے والے ایک ڈاکو کو ہلاک، دوسرے کو زخمی کیا جسے پولیس نے گرفتار کرلیا",
-      "source": "Express Urdu",
+      "title": "جب بھٹو کے خلاف نظم کہنے پر اُستاد دامن کے کمرے سے دو پستول اور دستی بم ’برآمد‘ کر کے انھیں گرفتار کیا گیا",
+      "link": "https://www.bbc.com/urdu/articles/cm5y1q7yy4wgo?at_medium=RSS&at_campaign=rss",
+      "description": "آزادی کے کچھ سال بعد استاد دامن ایک مشاعرے میں حصہ لینے دلی گئے جہاں نہرو نے کہا کہ وہ انڈیا ہی میں رہ جائیں۔ لیکن دامن نے انھیں جواب دیا: ’میں پاکستان ہی میں رہوں گا، چاہے میں جیل ہی میں کیوں نہ رہوں۔‘",
+      "source": "BBC Urdu",
       "cat": "Crime",
-      "date": "Thu, 03 Dec 26 14:15:20 +0000",
-      "photo": ""
+      "date": "Thu, 03 Dec 2026 04:19:21 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/53a5/live/60e520a0-ee71-11f1-b90e-97940d1d4fba.jpg"
     },
     {
-      "title": "پشاور؛ افغان شہریوں کیلئے پاکستانی پاسپورٹ بنانے کا انکشاف، پاسپورٹ آفس کا اسسٹنٹ ڈائریکٹر گرفتار",
-      "link": "https://www.express.pk/story/2847661/peshawar-passport-office-assistant-director-arrested-over-issuance-of-pakistani-passports-to-afghan-citizens-2847661",
-      "description": "ملزم کے خلاف مقدمہ درج کرلیا گیا ہے، ایف آئی اے",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Thu, 03 Dec 26 19:13:54 +0500",
+      "title": "’انڈیا میں ورلڈ کپ نہیں کھیلا تو پھر لیگ کیوں؟‘: بنگلہ دیشی کھلاڑیوں پر آئی پی ایل کے ’بند دروازے‘ اور پاکستان سے موازنہ",
+      "link": "https://www.bbc.com/urdu/articles/cwkgmk3y3zk0o?at_medium=RSS&at_campaign=rss",
+      "description": "جمعرات کے روز انڈیا کی انڈین پریمیئر لیگ (آئی پی ایل) نے رواں ماہ ہونے والی نیلامی میں شامل کھلاڑیوں کی فہرست جاری کی تو اس میں بنگلہ دیش کے ایک بھی کرکٹر کا نام موجود نہیں تھا جس کے بعد لوگ اسے دونوں ہمسایہ ممالک کے درمیان کشیدہ تعلقات کی ایک اور علامت کے طور پر دیکھ رہے ہیں۔",
+      "source": "BBC Urdu",
+      "cat": "Sports",
+      "date": "Fri, 04 Dec 2026 12:27:16 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c84d/live/64f41f40-efdc-11f1-a14b-41252eb5a417.jpg"
+    },
+    {
+      "title": "New Sports Opportunities for Pakistani Girls to Become World Champions-Aaj Pakistan With Sidra Iqbal - Aaj TV",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14SWNtZjRabW1wSE8wRno5T0tiYy1uajhHY1dJTWIzSUQtYU02elpvRUJ6Z0FpTFFTUXJBTTRnLTNFWGk4NGdhOHN5aWLSAUxBVV95cUxNeEljbWY0Wm1tcEhPMEZ6OU9LYmMtbmo4R2NXSU1iM0lELWFNNnpab0VCemdBaUxRU1FyQU00Zy0zRVhpODRnYThzeWli?oc=5",
+      "description": "New Sports Opportunities for Pakistani Girls to Become World Champions-Aaj Pakistan With Sidra Iqbal Aaj TV",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Fri, 04 Dec 2026 06:52:05 GMT",
       "photo": ""
     },
     {
@@ -205,112 +215,103 @@
       "photo": ""
     },
     {
-      "title": "'Where is our hockey going?': Pakistan great Shahbaz Ahmed cites India's progress, slams 75 years of negl - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPNElRakgyczdGRGJ3c0U1V3U3UGFSLUI4ZlA0eDJfV294WlU3NnBqSXh0aW50dHpDN0pNX2VWS09yelNRd2NfdFpJZU5CbzlNMkkxQ1o4ZFY2MFU0QWU2WmJMSDhMZEZnRm9BOGV6T0ZuejlCT3p0cnJHMmRJSFFRUFlGdVVwaV9nMjhNRk5tc1dhc2tuNjR6S25Mbm5rTHZtR0kzMDloaUVETXRoQmlKVGVZaVl2WS1hdk5ldml3cTlTUEhWSVNCdTNKb0lYVTFJbHd1ZkVJWV9reDFWSVcyajVONm8xaV95NXJleTJDVVhZRGs2b3ZrYnhzTThkbkE3ZTJUZ2Vua2pnYm9UdzhjTTExZGd6MjVlUVHSAZ8CQVVfeXFMT0VNRDRHelktczRCZzFkSmlBdUlXNE4yN3FfcFVFakVFamZZY1lqTjg2aG5KVVpMdkZfWHYyV0hTOThkQ1V2dmFTeGJHaHZadEFneHZhbFpEWXBFRnhUa1VPcXgzaU4wTkVNalhkemhBeHZ1dENSNm1kTjJnTVpEUC1NS1R0T1RnS3I1VjBXNVgtWnptdkZSenVrdkI1MjhONU1RYlZyamh5WWtuc3VJVXdkbnpBQ3Zmbmk0UWZqUU12Rl9KQjRDLWJVZFRPZmpjUmp2b1o1cXBUS0xvUDZvZ29JMzRDZUd2MzY5RzFMY3NYb0pNMjBQUXQ3cGZoV0RpOENlT2s1ODdjT0s2bnQyYTB2RGNSczc5LU9KTGJZaHM?oc=5",
-      "description": "'Where is our hockey going?': Pakistan great Shahbaz Ahmed cites India's progress, slams 75 years of negl The Times of India",
+      "title": "Portugal-Pakistan football connection - Business Recorder",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iTHNXMXVUU1ktbXAzZlBhcjVic3RFa2NyWGlFd002VGliX3JtQ2N3UFZFZUtWb2VMR0pUN1U5TmNJU2pWLXMxOGM3OFpINF9FYlFVWEdn0gFWQVVfeXFMT2JMc1cxdVRTWS1tcDNmUGFyNWJzdEVrY3JYaUV3TTZUaWJfcm1DY3dQVkVlS1ZvZUxHSlQ3VTlOY0lTalYtczE4Yzc4Wkg0X0ViUVVYR2c?oc=5",
+      "description": "Portugal-Pakistan football connection Business Recorder",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Wed, 02 Dec 2026 13:02:00 GMT",
+      "date": "Wed, 02 Dec 2026 23:56:26 GMT",
       "photo": ""
     },
     {
-      "title": "Shahbaz Ahmed Sounds Alarm On Pakistan Hockey's Dire State - Rediff.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2dwaEFBVFNweDJIaVlXVVZ5dUdVRnBDNURkX2o2eFJhYWVWVFY3YkhLZjZHR2xrd3RCWnF0MWkxai13eG9zczloM0d4SHcwTGVZZElrcmY0VS1SRlBQRTViOW4tblphRzJ4dTZHdm1pMDZYQ0ItcmRKc0JDajliOUdwcS11bmw5cnh4a2hyck9GOWVTc2xjb2dqbHdjMGQy0gGjAUFVX3lxTFAzaXZNYzVyQllyMlNzOTE3NnRCZ3FqenFCcFhMM0hSSlFvYUdhN1pxdEZHaDlLTk1ybmh5S3dhUmoxcjNtZWdPWDA0QzNVdTVCVnRGTVFNLS11NVZaTVdYd19IZTRRbmtyUmducEt1UHJUQXctekJ2bnBadXpiRFd1VHJuRkJvUGFHbG9OLVdqTGh1U1V6SkQwZDlORXJOc1U5ZWc?oc=5",
-      "description": "Shahbaz Ahmed Sounds Alarm On Pakistan Hockey's Dire State Rediff.com",
+      "title": "Former Pakistan cricketer Sikander Bakht relives his India memories - Mumbai Mirror",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTJwS25MTkV1STUwVzgtYk1FcEltMGJHbld0RERsVXZVWnNqQ1pmS2paVXlEa1locEFnY09LUmhrUmxZampBUXdSbXBKWkxZUktoRHZHRDVHdUFSdzY3MEp4akE1d3lKc1p4bXYtNUFRX0wxUzY2MHBxR01YV2ZMLXJYSzZfV2Y1am05Z3VCWjBiQVhoNmsxM2RVcTZkR214Z2E3c2F6X3YydVA0ZUs4dQ?oc=5",
+      "description": "Former Pakistan cricketer Sikander Bakht relives his India memories Mumbai Mirror",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Wed, 02 Dec 2026 11:32:04 GMT",
+      "date": "Thu, 03 Dec 2026 04:54:35 GMT",
       "photo": ""
     },
     {
-      "title": "Pakistan Association Uganda launches inaugural Badminton tournament to unite communities - Kawowo Sports",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWlphZ053QUxscjhkbjVPaU0wUXkwNlFvNFAyQjBlUnhLUTgyY215VzVkZ2E5UjFaUEJpUlo1VlVhRDJHYUhFNzBSN3BSN3VtUlBqMV9qTXUwLWIzUEtGNnZtRU1Kamc3Y1pYX3JwQ2xSc0laMEtCQUpacXlTWEFQRDZ4QWtaa093UVM5VW9EUURyckVYSlNtdE1la00zeUVabUU5bVlxMHJwVlRQeTFQQVRSVTNOUXdzeGlJ?oc=5",
-      "description": "Pakistan Association Uganda launches inaugural Badminton tournament to unite communities Kawowo Sports",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Wed, 02 Dec 2026 10:46:01 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Pakistan begins nationwide hockey stadium renovation drive - Minute Mirror",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkpEVkMtUDI2X2Q5aldETWhoNV9TQVFveE9Cb0dVa1dJbUxpTG9CLTVWdU5zYkYyUlFCRzhXejdVMWx1S2VnX0RPd0gwMEVST3NwamZPb0gzSHlCc25rbkdsbjhVc1RrNEQ3aGppM1FmTHJnRzJCTE5wWDdadDdDaExjOWwxWFVrUl9lNjRXbEdIWG5UR1FxdGFR?oc=5",
-      "description": "Pakistan begins nationwide hockey stadium renovation drive Minute Mirror",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Thu, 03 Dec 2026 14:17:00 GMT",
-      "photo": ""
-    },
-    {
-      "title": "گھر کی دہلیز پر ماں سے بدسلوکی اور تشدد کرنے والا ناخلف بیٹا گرفتار",
-      "link": "https://www.express.pk/story/2847692/unfilial-son-arrested-for-mistreating-and-assaulting-his-mother-on-the-doorstep-of-their-home-2847692",
-      "description": "رشتوں کا تقدس پامال کرنے اور خواتین پر تشدد کسی صورت برداشت نہیں کیا جائے گا، ایس پی سٹی",
+      "title": "امریکا: درندہ صفت باپ اور بیٹوں پر ریچھوں کو مارنے پیٹنے اور ہلاک کرنے کا الزام",
+      "link": "https://www.express.pk/story/2847803/dad-sons-tied-up-impaled-2847803",
+      "description": "نارتھ کیرولائنا کے باپ، بیٹوں پر 35 سیاہ ریچھوں کو پھانسنے اور بدترین تشدد کا نشانہ بنانے کے سنگین الزامات عائد کیے گئے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Fri, 04 Dec 26 03:48:37 +0500",
+      "date": "Fri, 04 Dec 26 13:39:55 +0500",
       "photo": ""
     },
     {
-      "title": "افغان طالبان رجیم میں انسانی بحران سنگین، اقوامِ متحدہ کی چشم کشا رپورٹ جاری",
-      "link": "https://www.express.pk/story/2847691/humanitarian-crisis-severe-under-afghan-taliban-regime-un-releases-eye-opening-report-2847691",
-      "description": "افغانستان 2020ء کے مقابلے میں انسانی ترقی کی عالمی درجہ بندی میں آٹھ درجے نیچے چلا گیا ہے، رپورٹ",
+      "title": "رابرٹ پیٹنسن نے جیمز بانڈ کے خفیہ آڈیشن اور انتخاب کی کہانی سنا دی",
+      "link": "https://www.express.pk/story/2847802/robert-pattinson-has-shared-the-story-behind-his-secret-james-bond-audition-2847802",
+      "description": "کردار کےلیے انتخاب کا پورا عمل اس قدر رازداری سے مکمل کیا گیا کہ انہیں خود بھی معلوم نہیں تھا کہ وہ نئے 007 بن چکے ہیں",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 03 Dec 26 22:28:54 +0000",
+      "date": "Fri, 04 Dec 26 13:37:19 +0500",
       "photo": ""
     },
     {
-      "title": "امریکہ میں بھارتی جرائم پیشہ عناصر کیخلاف قانونی کاروائی، قتل کی سازش پر’را‘ اہلکار نکھل گپتا کو سزا",
-      "link": "https://www.express.pk/story/2847690/legal-action-against-indian-criminal-elements-in-the-us-raw-official-nikhil-gupta-sentenced-for-conspiracy-to-murder-2847690",
-      "description": "بھارتی را ایجنٹ نے قتل کےعوض رقم دینے اورمنی لانڈرنگ کی سازش سمیت تین الزامات کا اعتراف کیا",
+      "title": "مائیکل جیکسن کی مقبولیت برقرار، وفات کے 17 برس بعد بھی ریکارڈ قائم کردیا",
+      "link": "https://www.express.pk/story/2847801/michael-jackson-popularity-endures-he-sets-a-record-even-17-years-after-his-passing-2847801",
+      "description": "مائیکل جیکسن نے اس سال اسپاٹی فائے کی تین بڑی عالمی درجہ بندیوں میں جگہ بنائی",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Fri, 04 Dec 26 03:00:58 +0500",
+      "date": "Fri, 04 Dec 26 13:24:48 +0500",
       "photo": ""
     },
     {
-      "title": "چین نے میدان جنگ کے لیے انسان نما روبوٹ تیار کرلیا، ویڈیو جاری",
-      "link": "https://www.express.pk/story/2847683/china-has-developed-a-humanoid-robot-for-the-battlefield-video-released-2847683",
-      "description": "اس روبوٹ میں نصب مواصلاتی نظام اسے دوسری خودکار مشینوں کے ساتھ رابطہ اور مشترکہ کام کرنے کے قابل بناتا ہے",
+      "title": "ایف بی آر کی انکم ٹیکس ریٹرنز کے نئے الیکٹرونک فارم متعارف کرانے کی تجویز",
+      "link": "https://www.express.pk/story/2847797/fbr-suggestion-new-electronic-forms-for-income-tax-returns-2847797",
+      "description": "ایف بی آر کی جانب سے انکم ٹیکس رولز 2002 میں مزید ترامیم کا مسودہ جاری کردیا گیا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Fri, 04 Dec 26 00:13:22 +0500",
+      "date": "Fri, 04 Dec 26 07:53:48 +0000",
       "photo": ""
     },
     {
-      "title": "اقوام متحدہ کی قرارداد 181 غیر منصفانہ کیوں تھی؟",
-      "link": "https://www.express.pk/story/2847673/aqwam-e-muttaheda-ki-qarardad-181-ghair-munsifana-kyun-thi-2847673",
-      "description": "29 نومبر 1947 کو اقوام متحدہ کی جنرل اسمبلی میں منظور کی جانے والی قرارداد 181 کو فلسطین کی تقسیم کی قرارداد بھی کہا جاتا ہے۔",
+      "title": "وزیراعظم کی ایران اور امریکا کو مذاکرات کیلئے ایک بار پھر اسلام آباد آنے کی دعوت",
+      "link": "https://www.express.pk/story/2847800/prime-minister-once-again-invites-iranian-and-american-leadership-to-visit-islamabad-2847800",
+      "description": "کشیدگی کم کرنے کیلیے ایرانی و امریکی قیادت اسلام آباد آکر بات چیت کریں، وزیراعظم، ایس سی او سربراہی کانفرنس سے خطاب",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 03 Dec 26 21:04:29 +0500",
+      "date": "Fri, 04 Dec 26 08:16:41 +0000",
       "photo": ""
     },
     {
-      "title": "اسٹیٹ بینک کا بینکاری نظام کے استحکام، شفافیت برقرار رکھنے کے عزم کا اعادہ",
-      "link": "https://www.express.pk/story/2847656/state-bank-reiterates-its-commitment-to-maintaining-the-stability-and-transparency-of-the-banking-system-2847656",
-      "description": "یو بی ایل کی متحدہ عرب امارات میں سرگرمیوں سے متعلق امریکی حکام کے اعلان کی نگرانی کی جا رہی ہے، اسٹیٹ بینک",
+      "title": "تہران؛ وزیراعظم کی ایرانی صدر سے ملاقات، مختلف امور پر بات چیت",
+      "link": "https://www.express.pk/story/2847796/tehran-prime-minister-meets-with-iranian-president-discusses-various-issues-2847796",
+      "description": "ایرانی صدر نے خطے میں امن و استحکام کے لیے پاکستان کی مسلسل اور انتھک سفارتی کوششوں کو سراہا",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 03 Dec 26 13:21:49 +0000",
+      "date": "Fri, 04 Dec 26 07:39:25 +0000",
       "photo": ""
     },
     {
-      "title": "ایران کا سلامتی کونسل سے امریکی بحری ناکہ بندی ختم کرنے کا مطالبہ",
-      "link": "https://www.bbc.co.uk/urdu/live/c8y5x9g5kz20t?at_medium=RSS&at_campaign=rss",
-      "description": "اقوام متحدہ میں ایران کے مشن کا کہنا ہے کہ خلیج فارس اور آبنائے ہرمز میں جہاز رانی میں کسی بھی خلل کی ذمہ داری امریکہ اور اس کے معاون ممالک پر ہو گی۔ دوسری جانب شام کے وزیرِ دفاع نے سعودی عرب میں مشترکہ تربیتی مشق کے دوران شامی بحریہ کے کمانڈر میجر جنرل محمد السعود سمیت چار افسران کی ہلاکت کی تصدیق کی ہے۔",
-      "source": "BBC Urdu",
+      "title": "اردن میں دو امریکی فوجی گاڑی حادثے میں ہلاک، امریکی فوج نے حادثے کی تحقیقات شروع کر دیں",
+      "link": "https://www.express.pk/story/2847782/two-american-soldiers-killed-in-jordan-military-launches-investigation-2847782",
+      "description": "حادثے میں کوئی فوجی ٹیکٹیکل گاڑی شامل نہیں تھی",
+      "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "",
-      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e98d/live/2b07fad0-ef88-11f1-a094-5fdc692f3e33.png"
+      "date": "Fri, 04 Dec 26 11:10:40 +0500",
+      "photo": ""
     },
     {
-      "title": "یو بی ایل کی برانچز میں انسدادِ منی لانڈرنگ سے متعلق خلاف ورزیوں کی نشاندہی ہوئی ہے: مرکزی بینک متحدہ عرب امارات",
-      "link": "https://www.bbc.com/urdu/articles/cxvg21m6m49eo?at_medium=RSS&at_campaign=rss",
-      "description": "متحدہ عرب امارات کے مرکزی بینک نے کہا ہے انھوں نے امریکی حکام کی نشاندہی کے بعد یونائیٹڈ بینک لمیٹڈ (یو بی ایل) کی یو اے ای میں واقع برانچز کے حوالے سے گذشتہ چند ہفتوں کے دوران ایک خصوصی معائنہ کیا، جس میں منی لانڈرنگ کی روک تھام اور دہشت گردی کی مالی معاونت کے انسداد سے متعلق طریقہ کار میں بعض خلاف ورزیوں کی نشاندہی ہوئی ہے۔",
-      "source": "BBC Urdu",
+      "title": "سعودی عرب میں پہلا بنفشی سونے کا سکہ مع 300 ریال کا نوٹ جاری کرنے کا فیصلہ",
+      "link": "https://www.express.pk/story/2847771/decision-made-to-issue-the-first-violet-colored-gold-coin-along-with-a-300-riyal-banknote-in-saudi-arabia-2847771",
+      "description": "24 قیراط خالص سونے سے بنایا جائے گا، جس کا وزن بھی 8 گرام ہوگا",
+      "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 03 Dec 2026 16:44:08 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e00c/live/1d1071a0-ef38-11f1-a712-bbf507e7303f.jpg"
+      "date": "Fri, 04 Dec 26 10:06:42 +0500",
+      "photo": ""
+    },
+    {
+      "title": "پاکستان ریلویز کا حادثات سے بچنے کا انوکھا حل، دعا بھی مانگی گئی",
+      "link": "https://www.express.pk/story/2847798/pakistan-railways-unique-solution-to-prevent-accidents-prayers-also-offered-2847798",
+      "description": "آئندہ ریل گاڑیوں کی روانگی سے قبل فضائی سفر کی طرح بآواز بلند سفر کی دعا پڑھی جائے گی، ریلوے ذرائع",
+      "source": "Express Urdu",
+      "cat": "Strange",
+      "date": "Fri, 04 Dec 26 13:08:17 +0500",
+      "photo": ""
     }
   ],
   "sources": [
@@ -327,7 +328,8 @@
     {
       "source": "Dunya Urdu",
       "added": 0,
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "BBC Urdu",
@@ -336,7 +338,7 @@
     },
     {
       "source": "BBC World",
-      "added": 35,
+      "added": 34,
       "ok": true
     },
     {
@@ -347,7 +349,7 @@
     },
     {
       "source": "CNN",
-      "added": 35,
+      "added": 34,
       "ok": true
     },
     {
@@ -362,8 +364,9 @@
     },
     {
       "source": "Pakistan Crime",
-      "added": 30,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     }
   ]
 }
