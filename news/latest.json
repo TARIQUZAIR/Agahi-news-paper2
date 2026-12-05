@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T15:08:32.356406+00:00",
-  "count": 33,
+  "generated_at": "2026-12-05T23:46:44.573239+00:00",
+  "count": 34,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -12,89 +12,80 @@
     "Strange": 2
   },
   "shortages": {
-    "Strange": 2
+    "Strange": 1
   },
   "items": [
     {
-      "title": "کراچی ائیرپورٹ؛ رن وے ایک ماہ کیلئے روازنہ 4 گھنٹے بند رکھنے کا فیصلہ",
-      "link": "https://www.express.pk/story/2847963/karachi-airport-runway-close-for-four-hours-daily-for-one-month-2847963",
-      "description": "پاکستان ایئرپورٹس اتھارٹی نے اس حوالے سے نوٹم بھی جاری کردیا اورپائلٹس کو احتیاطی تدابیر برتنے کی ہدایت کی ہے",
+      "title": "لاہور: بارش کے باعث مکان کی چھت گرنے سے میاں بیوی جاں بحق",
+      "link": "https://www.express.pk/story/2848019/lahore-husband-and-wife-killed-after-house-roof-collapses-due-to-rain-2848019",
+      "description": "جاں بحق افراد کی شناخت شاہد علی اور ان کی اہلیہ ثمینہ بی بی کے نام سے ہوئی ہے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sat, 05 Dec 26 14:01:13 +0500",
+      "date": "Sat, 05 Dec 26 21:11:07 +0500",
       "photo": ""
     },
     {
-      "title": "ریکوڈک حملے میں کچھ غیر ملکی یرغمال ہیں، تمام کی حفاظت اور بازیابی اولین ترجیح ہے، وزیر داخلہ",
-      "link": "https://www.express.pk/story/2847961/reko-diq-attack-mohsin-naqvi-and-cm-balochistan-presser-2847961",
-      "description": "بلوچستان میں ڈیوٹی سے انکار کرنے والے کو نوکری سے برطرف کیا جائے گا، وفاقی حکومت مکمل تعاون کرے گی",
+      "title": "مسلم لیگ (ن) کو شہباز شریف پر اعتماد ہے، وزارت عظمیٰ کا کوئی اور امیدوار نہیں، احسن اقبال",
+      "link": "https://www.express.pk/story/2848012/pml-n-has-confidence-in-shehbaz-sharif-there-is-no-other-candidate-for-the-post-of-prime-minister-says-ahsan-iqbal-2848012",
+      "description": "پوری دنیا میں پاکستانی خلاباز کے خلا میں جانے کے چرچے ہیں، وفاقی وزیر منصوبہ بندی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sat, 05 Dec 26 08:48:43 +0000",
+      "date": "Sat, 05 Dec 26 14:05:28 +0000",
       "photo": ""
     },
     {
-      "title": "سندھ ہائیکورٹ: اسٹیل ملز کے ملازمین کی بحالی اور واجبات کی ادائیگی کا فیصلہ کالعدم قرار",
-      "link": "https://www.express.pk/story/2847943/sindh-high-court-steel-mills-2847943",
-      "description": "دائرہ اختیار کے بغیر دیا گیا فیصلہ قانونی حیثیت نہیں رکھتا، عدالت",
+      "title": "فرمائشی کالم (دوسرا حصہ)",
+      "link": "https://www.express.pk/story/2848010/requested-column-part-two-2848010",
+      "description": "میرے کالمز میں اگر میرا لہجہ سخت اور بے لچک ہے تو یہ پاکستان کے ساتھ والہانہ محبت کی وجہ سے ہے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sat, 05 Dec 26 06:21:52 +0000",
+      "date": "Sat, 05 Dec 26 18:53:57 +0500",
       "photo": ""
     },
     {
-      "title": "عظیم مصوروں کے نقش قدم پر چلنے والی بلوچی نوجوان مصورہ کے شاہکاروں کی دھوم",
-      "link": "https://www.express.pk/story/2847936/masterpieces-by-a-young-balochi-artistwho-follows-in-the-footsteps-of-great-paintersgarner-widespread-acclaim-2847936",
-      "description": "عمارہ کی حاض تصویر مونا لیزا کی ہے جس میں انہوں نے مونا لیزا کو پاکستانی لباس میں پینٹ کیا ہے",
+      "title": "پاک چین دوستی اور دشمن",
+      "link": "https://www.express.pk/story/2848004/pakistan-china-friendship-and-enemies-2848004",
+      "description": "پاکستان کی چین کی مدد سے خلا تک رسائی نہ جانے کیوں ہمارے پڑوسی کو بہت کھٹک رہی ہے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sat, 05 Dec 26 04:40:15 +0000",
+      "date": "Sat, 05 Dec 26 18:36:21 +0500",
       "photo": ""
     },
     {
-      "title": "خیبر پختونخوا؛ فکسڈ پے پر تعینات 20 میڈیکل افسران کے استعفے منظور",
-      "link": "https://www.express.pk/story/2847933/khyber-pakhtunkhwa-resignations-of-20-medical-officers-appointed-on-fixed-pay-accepted-2847933",
-      "description": "محکمہ صحت کی جانب سے باضابطہ نوٹی فکیشن بھی جاری کردیا گیا",
+      "title": "پشاور؛ محکمہ صحت کے دفاتر خالی کرانے کا فیصلہ، 7 دسمبر کی ڈیڈ لائن مقرر",
+      "link": "https://www.express.pk/story/2848001/peshawar-decision-to-vacate-health-department-offices-december-7-deadline-set-2848001",
+      "description": "بار بار مطالبات اور ہدایات کے باوجود دفاتر خالی نہ کیے جانے پر یہ سخت اقدام کرنے کا فیصلہ کیا گیا ہے، انتظامیہ",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sat, 05 Dec 26 04:28:35 +0000",
+      "date": "Sat, 05 Dec 26 13:23:10 +0000",
       "photo": ""
     },
     {
-      "title": "’سندھی تقسیم کی سیاست کو رد کرتے ہیں‘، بلاول بھٹو کا ہر ضلع میں سندھ کا یوم ثقافت منانے کا اعلان",
-      "link": "https://www.express.pk/story/2847930/bilawal-bhutto-announces-to-celebrate-sindh-culture-day-in-every-district-2847930",
-      "description": "اس سال یوم ثقافت پر پاکستان پیپلزپارٹی “ڌرتي ىاء آھي” کی تھیم کے تحت یوم ثقافت منارہی ہے",
+      "title": "ریکوڈک پروجیکٹ پر حملے میں 2 افریقی اور ایک آسٹریلوی شہری جاں بحق ہوا، وزارت خارجہ",
+      "link": "https://www.express.pk/story/2848000/two-africans-and-one-australian-citizen-were-killed-in-an-attack-on-the-reko-diq-project-foreign-ministry-2848000",
+      "description": "پاکستان کا سوگوار خاندانوں اور آسٹریلیا اور جنوبی افریقہ کی حکومتوں اور عوام سے گہری تعزیت کا اظہار",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sat, 05 Dec 26 04:17:26 +0000",
+      "date": "Sat, 05 Dec 26 13:19:37 +0000",
       "photo": ""
     },
     {
-      "title": "وزیر اعلیٰ بلوچستان کا وزیراعظم سے رابطہ، ریکوڈک میں پیش آئے واقعے کی صورتحال سے آگاہ کیا",
-      "link": "https://www.express.pk/story/2847925/chief-minister-of-balochistan-contacts-the-prime-minister-apprises-him-of-the-situation-regarding-the-incident-at-reko-diq-2847925",
-      "description": "وزیراعظم نے ریکوڈک کی صورتحال سے نمٹنے اور تمام متعلقہ امور میں وفاقی حکومت کی جانب سے مکمل معاونت کی یقین دہانی کرائی",
+      "title": "پاکستان اور روس: تعلقات کا نیا اقتصادی افق",
+      "link": "https://www.express.pk/story/2847990/pakistan-and-russia-new-economic-horizon-of-relations-2847990",
+      "description": "روسی وفد کے آیندہ دورہ پاکستان کو اسی عملی مرحلے کے آغاز کے طور پر دیکھا جانا چاہیے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sat, 05 Dec 26 04:10:39 +0000",
+      "date": "Sat, 05 Dec 26 17:43:30 +0500",
       "photo": ""
     },
     {
-      "title": "ریکوڈک حملہ: وزیر داخلہ کا چار عسکریت پسندوں کی ہلاکت کا دعویٰ، غیر ملکیوں سمیت یرغمالیوں کی بازیابی کے لیے آپریشن جاری",
+      "title": "ریکوڈک میں سکیورٹی آپریشن مکمل: تین غیرملکی ملازمین سمیت نو افراد ہلاک، سات حملہ آور بھی مارے گئے",
       "link": "https://www.bbc.com/urdu/articles/cv36g3e16w7yo?at_medium=RSS&at_campaign=rss",
-      "description": "بلوچستان حکومت نے حملے میں ایک سکیورٹی اہلکار سمیت پانچ افراد کی ہلاکت کی تصدیق کی ہے۔ وزیر داخلہ محسن نقوی کے مطابق اولین ترجیح غیر ملکیوں سمیت دیگر یرغمالیوں کی رہائی ہے۔ اُن کا کہنا تھا کہ جن ممالک کے شہری اس واقعے سے متاثر ہوئے ہیں یا یرغمال بنائے گئے ہیں، حکومت ان کے ساتھ مسلسل رابطے میں ہے۔",
+      "description": "پاکستان میں حکام کا کہنا ہے کہ بلوچستان میں واقع ریکوڈک کان کُنی منصوبے کے کیمپ پر عسکریت پسندوں کے حملے کے بعد وہاں یرغمال بنائے گئے ملازمین کی بازیابی کا آپریشن مکمل کر لیا گیا ہے تاہم اس دوران حملہ آوروں نے تین غیرملکی ملازمین اور پانچ پاکستانی شہریوں کو ہلاک کر دیا۔ ادھر بیرک مائننگ کارپوریشن نے ایک بیان میں اس منصوبے پر جاری کام معطل کرنے کا اعلان کر دیا ہے۔",
       "source": "BBC Urdu",
       "cat": "National",
-      "date": "Sat, 05 Dec 2026 14:02:24 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/19e0/live/7f0f9760-f0ae-11f1-bc8d-79584d2d9d2b.jpg"
-    },
-    {
-      "title": "صدر مملکت آصف علی زرداری نے پارلیمان کا مشترکہ اجلاس آٹھ دسمبر کو طلب کر لیا",
-      "link": "https://www.bbc.co.uk/urdu/live/c8y5x9g5kz20t?at_medium=RSS&at_campaign=rss",
-      "description": "صدر آصف علی زرداری نے آٹھ دسمبر کو پارلیمان کا مشترکہ اجلاس طلب کرنے کی سمری کی منظوری دے دی ہے۔ وفاقی وزیر برائے پارلیمانی امور ڈاکٹر طارق فضل چوہدری کے مطابق خیبر پختونخوا میں گورنر راج کو دو ماہ مکمل ہونے والے ہیں اور اس کی توسیع کے لیے پارلیمان کا مشترکہ اجلاس طلب کیا گیا ہے۔ انھوں نے کہا کہ گورنر راج کے خاتمے کے باوجود دہشت گردی کے مکمل خاتمے تک ایمرجنسی نافذ رہے گی۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "",
-      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc76/live/a7d4eee0-f0b6-11f1-99b6-a35a62fa4264.jpg"
+      "date": "Sat, 05 Dec 2026 20:49:27 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a084/live/dd278540-f0ce-11f1-9105-71ad8febac3b.jpg"
     },
     {
       "title": "زین، زوہیب اور ’الفاظ‘: وہ گیت جس کی گونج معروف نارویجین ڈی جے کو بھی پاکستان کھینچ لائی",
@@ -106,12 +97,21 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a321/live/097ff030-f077-11f1-bc5d-dded2efb965f.jpg"
     },
     {
-      "title": "معدنیات کا ’شو کیس‘: بلوچستان میں اربوں ڈالر کا ریکوڈک منصوبہ جو تنازعات کی زد میں بھی رہا",
+      "title": "ملائیشیا کی پوندوک و توراث کونسل کیا ہے اور پاکستان کے مفتی تقی عثمانی اس میں کیا کردار ادا کریں گے؟",
+      "link": "https://www.bbc.com/urdu/articles/cwzd9q6q00gvo?at_medium=RSS&at_campaign=rss",
+      "description": "ملائیشیا کے وزیرِ اعظم انور ابراہیم نے پاکستانی اسلامی سکالر مولانا محمد تقی عثمانی کی پوندوک و توراث ایڈوائزری کونسل میں شمولیت کا خیر مقدم کیا ہے۔ بی بی سی سے گفتگو میں تقی عثمانی نے کونسل کے مقاصد، اپنی ذمہ داریوں اور ملائیشیا کے اسلامی علمی ورثے سے متعلق منصوبوں پر روشنی ڈالی۔",
+      "source": "BBC Urdu",
+      "cat": "National",
+      "date": "Sat, 05 Dec 2026 06:25:44 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a1cd/live/292eed40-f005-11f1-9c9e-5f99ba2fa060.jpg"
+    },
+    {
+      "title": "بلوچستان کے صحرائی قصبے ریکوڈک میں اربوں ڈالر مالیت کے سونے اور تانبے کی کان کُنی کا منصوبہ کیا ہے؟",
       "link": "https://www.bbc.com/urdu/articles/c60rkjvy7wxeo?at_medium=RSS&at_campaign=rss",
       "description": "بلوچستان کو پاکستان کا معدنیاتی مرکز کہا جاتا ہے جہاں سونے، تانبے، کوئلے، کرومائٹ، سیسہ اور زنک سمیت متعدد معدنیات کے ذخائر موجود ہیں۔ ان میں سے کئی معدنیات کو سٹریٹجک اہمیت حاصل ہے۔ جیولوجیکل سروے آف پاکستان نے 1970 کی دہائی میں ضلع چاغی کے ریکوڈک اور سیندک علاقوں میں سونے اور تانبے کے ذخائر کی نشاندہی کی تھی۔",
       "source": "BBC Urdu",
       "cat": "Economy",
-      "date": "Sat, 05 Dec 2026 13:33:40 GMT",
+      "date": "Sat, 05 Dec 2026 16:52:00 GMT",
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e08/live/edc33dc0-f0ad-11f1-bc8d-79584d2d9d2b.jpg"
     },
     {
@@ -124,6 +124,24 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b974/live/8aac32c0-f010-11f1-b798-c3540079c0bd.jpg"
     },
     {
+      "title": "Can a New Trade Route to Russia Transform Pakistan’s Economic and Strategic Future? - The Media Line",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXEwTEh4MjNydy1USk9hZFBrYUZHZ0tRTEVDRnZhQ2FJTGVnbklwQlQ3SlNjYWVrX1dsX1FNMjNkTUpveWZraE1jZFIydmliZzJ3ckJ4dGloUzFwelhLRTdWM2pKQnZvZ2hJMFloSVM2QkJnRnE2ekRZUlgwTzVLNVlzeXRBcldsUjdxOFVSczB5dFBmYWlWNGtDaGhfTjFOUWVHSWhNMnYzUlN5SWc3eF9iVml6bUV5TkdB?oc=5",
+      "description": "Can a New Trade Route to Russia Transform Pakistan’s Economic and Strategic Future? The Media Line",
+      "source": "Pakistan Economy",
+      "cat": "Economy",
+      "date": "Sat, 05 Dec 2026 22:56:07 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Pakistan enlists eight universities to boost skilled labor exports to Saudi Arabia - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekJtRlJXOVFoTTZhcDkweDU3eGVyNENhSVg0a24tbWktRkY5dmt4VUdLMVMxQ3lVbThFTFNQelh0OEZja241RmVsS3JvNUdJaWR2X29JNHp2ZUgtOENyaVB6dWRpWjAyNEtYRTNTaVZHUjJxOUZsOW12b2JuUnRfdHR0a2xhSnFQQmhGeFk5V0I5ZzNmSnN2Qm9NZ0RMWlBtbUpsYUxObTBSNzlyaXF6MGR6cnU5SmJzcmdic1dFcUU?oc=5",
+      "description": "Pakistan enlists eight universities to boost skilled labor exports to Saudi Arabia Arab News PK",
+      "source": "Pakistan Economy",
+      "cat": "Economy",
+      "date": "Sat, 05 Dec 2026 14:29:51 GMT",
+      "photo": ""
+    },
+    {
       "title": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights - Daily Sun",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUmtmRG1WclBRMFRXaFA5bFphTXlXaGg1Ylk0OXpXT09rRzYyU3ZpRmx1bEstbjBBNDRkS0xBZVlxN2ZMVGFCLUp3NWhKNmpRaVZkS2Jacm5idmM0bmVKZjRjQjN5U3hpT3BCQzFQajFRalhrcFZKRlp2eHBmQUQ3STNUaDFfNjdYMlk2TnlSNC1lRWJQMXZVaS1GQjg5TEUySVNmdWJCaTlQeldIVGc?oc=5",
       "description": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights Daily Sun",
@@ -133,48 +151,12 @@
       "photo": ""
     },
     {
-      "title": "Pakistan enlists eight universities to boost skilled labor exports to Saudi Arabia - Arab News PK",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQekJtRlJXOVFoTTZhcDkweDU3eGVyNENhSVg0a24tbWktRkY5dmt4VUdLMVMxQ3lVbThFTFNQelh0OEZja241RmVsS3JvNUdJaWR2X29JNHp2ZUgtOENyaVB6dWRpWjAyNEtYRTNTaVZHUjJxOUZsOW12b2JuUnRfdHR0a2xhSnFQQmhGeFk5V0I5ZzNmSnN2Qm9NZ0RMWlBtbUpsYUxObTBSNzlyaXF6MGR6cnU5SmJzcmdic1dFcUU?oc=5",
-      "description": "Pakistan enlists eight universities to boost skilled labor exports to Saudi Arabia Arab News PK",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Sat, 05 Dec 2026 08:51:23 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Rana Sanaullah warns prolonged US-Iran war could hurt Pakistan’s economy - Minute Mirror",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUXFZU0NHYl9RMFhwVHZBZzJSeGVFT081ZkdsU0ZOa0F6UDhMbFZSNUd1Z3VVY3pHRXViMGQza09pc1N0ZUpEY0lmbHFmbDd1b0x5cnk3MFYwYXM4ZEFFZGEyMDFCLWJjQk5VWnNyal9ONlBRSDlhVXBMX2ZySmdmRTVqRmFmaVkxNlVfWnhaNTNPNHBzbkJwVGpYUkVjUGlNdzBWcXRwSmNQUWs?oc=5",
-      "description": "Rana Sanaullah warns prolonged US-Iran war could hurt Pakistan’s economy Minute Mirror",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Sat, 05 Dec 2026 14:45:23 GMT",
-      "photo": ""
-    },
-    {
-      "title": "راولپنڈی؛ مالیاتی فراڈ میں ملوث دو ملزمان گرفتار",
-      "link": "https://www.express.pk/story/2847958/rawalpindi-financial-fraud-2-suspects-arrested-2847958",
-      "description": "این سی سی آئی اے نے ملزمان کو لاہور سے گرفتار کرلیا، جن سے مزید تحقیقات جاری ہیں، ترجمان",
+      "title": "کراچی؛ اغوا برائے تاوان کی دو وارداتوں میں پولیس موبائل استعمال ہونے کا انکشاف",
+      "link": "https://www.express.pk/story/2848015/karachi-police-mobile-found-to-have-been-used-in-two-kidnapping-for-ransom-incidents-2848015",
+      "description": "تھانہ گبول ٹاؤن میں مقدمہ درج، اینٹی وائلنٹ کرائم سیل پولیس نے پولیس افسر اور اہلکاروں سمیت 6 افراد کوحراست میں لے لیا",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Sat, 05 Dec 26 13:26:33 +0500",
-      "photo": ""
-    },
-    {
-      "title": "لاہور: ریاست مخالف مواد پھیلانے اور بچوں کے استحصال میں ملوث 2 ملزمان گرفتار",
-      "link": "https://www.express.pk/story/2847927/lahore-two-suspects-arrested-for-disseminating-anti-state-material-and-involvement-in-the-exploitation-of-children-2847927",
-      "description": "ہنجر وال سے ملزم متین ریاض گرفتار کرکے کم عمر بچی کی قابل اعتراض ویڈیوز اور ڈیجیٹل شواہد برآمد کرلیے۔",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Sat, 05 Dec 26 04:10:43 +0000",
-      "photo": ""
-    },
-    {
-      "title": "بلوچستان میں جوائننگ نہ دینے والے 46ویں کامن کے پولیس افسران کے خلاف وفاق کا سخت فیصلہ",
-      "link": "https://www.express.pk/story/2847926/federal-government-takes-strict-action-against-police-service-officers-from-the-46th-common-who-failed-to-report-for-duty-in-balochistan-2847926",
-      "description": "وزارت داخلہ اور اسٹیبلشمنٹ ڈویژن نے بلوچستان میں جوائننگ نہ دینے والے افسران کے خلاف سخت ایکشن ہوگا",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Sat, 05 Dec 26 04:10:41 +0000",
+      "date": "Sat, 05 Dec 26 19:42:29 +0500",
       "photo": ""
     },
     {
@@ -196,12 +178,30 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/53a5/live/60e520a0-ee71-11f1-b90e-97940d1d4fba.jpg"
     },
     {
-      "title": "راولپنڈی: بارش کے باعث پاکستان اور انگلینڈ انڈر 19 ٹیموں کا پہلا ون ڈے میچ منسوخ",
-      "link": "https://www.express.pk/story/2847942/pakistan-england-u19-match-2847942",
-      "description": "پاکستان انڈر 19 نے 40 اوورز میں 4 وکٹوں کے نقصان پر 239 رنز بنائے تھے کہ بارش کے باعث کھیل روک دیا گیا",
+      "title": "Islamabad Police Rescue Minor Domestic Worker; Couple Arrested Over Alleged Torture - UrduPoint",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSm42V1FiV1dIeURDT0lsNjdlR1BELW9ldVlJZEhTMC1yeV9XNXUzZEhaRG9aOC0zb3c2eVFRQW9ycjM3V0JmQU1GNi03VDVzQ1h3MkJ4QnBRVjFHandrLWhfWGJWMEplcVRpNmQxeGNOcjNJMzdyeVVzVHlkNzJnaFV2ZGxQLTVQTy0xa2h4UWE5Nmh3MlBWejZCVQ?oc=5",
+      "description": "Islamabad Police Rescue Minor Domestic Worker; Couple Arrested Over Alleged Torture UrduPoint",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Sat, 05 Dec 2026 12:30:35 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Peshawar CCPO Suspends Two SHOs, Orders Stronger Crackdown on Street Crime - UrduPoint",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXowbU1vUGh1TzQzUThwODBOV3h3bUNXakpDQl9ZM3pyV2JnQ3lJdmRQS1ZqYmpnMVF5dWs4TGIxWkFSS056TWYzVGEyY3czdnBOMzZUTlg1emg1NHlGdUxnaV82YU9UblhKVVNNWFBmUlIzWnBpWmdxeEVSUmQtdnVmQnl6QjFQUmFENUM0bmFFR2d5c1pMUUNQVQ?oc=5",
+      "description": "Peshawar CCPO Suspends Two SHOs, Orders Stronger Crackdown on Street Crime UrduPoint",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Fri, 04 Dec 2026 08:45:03 GMT",
+      "photo": ""
+    },
+    {
+      "title": "محبت اورجدوجہد ہے سندھ",
+      "link": "https://www.express.pk/story/2847991/sindh-is-love-and-struggle-2847991",
+      "description": "ہم بس ایک عمر کے دوست ہوتے تھے جو ایک دوسرے کے ساتھ کھیلا بھی کرتے تھے",
       "source": "Express Urdu",
       "cat": "Sports",
-      "date": "Sat, 05 Dec 26 11:02:15 +0500",
+      "date": "Sat, 05 Dec 26 17:47:56 +0500",
       "photo": ""
     },
     {
@@ -223,15 +223,6 @@
       "photo": ""
     },
     {
-      "title": "Pakistan suspends largest cricket event over COVID-19 - Yeni Şafak English",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS283ZHJyMVB0SndqVUs3MTlrb0RfR3U5S29vTTNZOWtKTFZQTWE3U281aTR4WVRMa0ttR180WTJheXNuSk5NUDRIS09UUnpPSGtTNmFCZ0xUc1JqOE1VYWVUNzZmZTVieFUtaDFYcUxmLTBoZ1FQR2RXY3BEV1M3TUhwQVE0NWlhdzZlb2hjeHAzdlRSTDhV?oc=5",
-      "description": "Pakistan suspends largest cricket event over COVID-19 Yeni Şafak English",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Fri, 04 Dec 2026 12:00:53 GMT",
-      "photo": ""
-    },
-    {
       "title": "New Sports Opportunities for Pakistani Girls to Become World Champions-Aaj Pakistan With Sidra Iqbal - Aaj TV",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14SWNtZjRabW1wSE8wRno5T0tiYy1uajhHY1dJTWIzSUQtYU02elpvRUJ6Z0FpTFFTUXJBTTRnLTNFWGk4NGdhOHN5aWLSAUxBVV95cUxNeEljbWY0Wm1tcEhPMEZ6OU9LYmMtbmo4R2NXSU1iM0lELWFNNnpab0VCemdBaUxRU1FyQU00Zy0zRVhpODRnYThzeWli?oc=5",
       "description": "New Sports Opportunities for Pakistani Girls to Become World Champions-Aaj Pakistan With Sidra Iqbal Aaj TV",
@@ -241,76 +232,94 @@
       "photo": ""
     },
     {
-      "title": "سینڈ پیپر اسکینڈل: تنازع پر بین اسٹوکس بھی بول اٹھے",
-      "link": "https://www.express.pk/story/2847968/stokes-warns-sandpaper-saga-2847968",
-      "description": "بین اسٹوکس نے اپنے خیالات کا اظہار مارک ووڈ کے ساتھ ایک پوڈ کاسٹ میں کیا",
+      "title": "Pakistan hockey players received over Rs. 5 million each in allowances and prizes - 懂球帝",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93cWdwQmEwWDFMUjljRTRsSVpFSkhtN0QtVzlKZGwwMjJtSGd3Rmg2T1V0S056dkFyeU5VMEJqTXJjdjdJOXo3bVhGVkZNTWc?oc=5",
+      "description": "Pakistan hockey players received over Rs. 5 million each in allowances and prizes 懂球帝",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Fri, 04 Dec 2026 13:52:00 GMT",
+      "photo": ""
+    },
+    {
+      "title": "حکومت کی نئی آٹو پالیسی پر آئی ایم ایف کے تحفظات",
+      "link": "https://www.express.pk/story/2848021/imfs-reservations-regarding-the-governments-new-auto-policy-2848021",
+      "description": "6 ارب ڈالر کے برآمدی ہدف اور ٹیکس وصولیوں کاعملی روڈمیپ طلب",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sat, 05 Dec 26 14:44:58 +0500",
+      "date": "Sat, 05 Dec 26 23:37:33 +0500",
       "photo": ""
     },
     {
-      "title": "عمران خان کا اڈیالہ جیل میں طبی معائنہ مکمل",
-      "link": "https://www.express.pk/story/2847966/imran-khan-medical-checkup-in-adyala-jail-2847966",
-      "description": "پمز اسپتال کے ڈاکٹر عمر اور ٹیم کو اڈیالہ جیل کے اسپتال کے عملے کی معاونت بھی حاصل رہی، جیل ذرائع",
+      "title": "وفاقی حکومت کا ملک میں معاشی پالیسی سازی کا نظام تبدیل کرنے کا فیصلہ",
+      "link": "https://www.express.pk/story/2848013/federal-govt-decide-to-change-the-countrys-economic-policy-making-system-2848013",
+      "description": "وفاقی وزارتوں کو معاشی پالیسی وفاقی کابینہ میں پیش کرنے سے قبل پلاننگ کمیشن کے پالیسی ونگ سے منظوری لینا ہوگی",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sat, 05 Dec 26 09:18:39 +0000",
+      "date": "Sat, 05 Dec 26 14:12:41 +0000",
       "photo": ""
     },
     {
-      "title": "اگر کبھی میری زندگی پر فلم بنائی گئی تو چاہتا ہوں رنویرسنگھ میرا کردار اداکریں، شعیب اختر",
-      "link": "https://www.express.pk/story/2847965/if-a-film-is-ever-made-about-my-life-i-would-want-ranveer-singh-to-play-my-character-says-shoaib-akhtar-2847965",
-      "description": "مجھے یقین ہے کہ میری زندگی پر بننے والی فلم ’83‘ سے زیادہ کامیاب ہوگی، کیونکہ میری کہانی بہت خطرناک ہے",
+      "title": "مشرق وسطیٰ کی صورتحال اور ای سی او کا اجلاس",
+      "link": "https://www.express.pk/story/2848011/the-situation-in-the-middle-east-and-the-eco-meeting-2848011",
+      "description": "ترک قبرصی ریاست مبصر کی حیثیت سے اجلاس میں شریک ہے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sat, 05 Dec 26 14:15:09 +0500",
+      "date": "Sat, 05 Dec 26 19:00:38 +0500",
       "photo": ""
     },
     {
-      "title": "سسرال پر کروڑوں روپے لُٹانے والی بیوی کو شوہر اور سسرالیوں نے ہی قتل کردیا",
-      "link": "https://www.express.pk/story/2847964/abby-choi-was-just-14-when-she-met-her-former-husband-alex-kwong-2847964",
-      "description": "یہ مقدمہ ہانگ کانگ کی حالیہ تاریخ کے انتہائی لرزہ خیز قتل کے واقعات میں شمار کیا جاتا ہے۔",
+      "title": "سموگ … حل کیا ہے؟",
+      "link": "https://www.express.pk/story/2848009/smog-what-is-the-solution-2848009",
+      "description": "پرانی رہائشی اسکیموں میں بھی ہر دس فٹ کے فاصلے پر درخت لگانے کا لازم قرار دیا جائے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sat, 05 Dec 26 14:11:32 +0500",
+      "date": "Sat, 05 Dec 26 18:48:31 +0500",
       "photo": ""
     },
     {
-      "title": "فلسطینیوں کے حقِ خودارادیت کو تسلیم کیے بغیر مشرق وسطیٰ میں امن ممکن نہیں، اقوام متحدہ",
-      "link": "https://www.express.pk/story/2847960/un-antonio-guteress-palestine-right-middle-east-2847960",
-      "description": "عالمی سطح پر طاقت کے استعمال کے بجائے قانون کی حکمرانی کو بالادستی حاصل ہونی چاہیے, انتونیو گوتریس",
+      "title": "دوحہ میں ایرانی اور سعودی وزرائے خارجہ کی اہم ملاقات، علاقائی کشیدگی پر تبادلہ خیال",
+      "link": "https://www.express.pk/story/2848016/iran-and-saudi-arab-foreign-ministers-meet-in-qatar-2848016",
+      "description": "رہنماؤں نے خطے کی تازہ پیش رفت کا جائزہ لیا اور عدم تحفظ کو روکنے کے لیے تمام وسائل بروئے کار لانے کی ضرورت پر زور دیا",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sat, 05 Dec 26 08:45:23 +0000",
+      "date": "Sat, 05 Dec 26 14:43:28 +0000",
       "photo": ""
     },
     {
-      "title": "حوثیوں کا سعودیہ پر مسلسل تیسری رات حملہ، آبنائے ہرمز میں امریکی جنگی طیارہ گر کر تباہ",
-      "link": "https://www.express.pk/story/2847959/attack-on-saudi-arabia-strait-of-hurmuz-2847959",
-      "description": "ایران کی اعلیٰ فوجی کمان نے دعویٰ کیا کہ امریکی ایف 16 کو غلطی سے دوسرے امریکی ایف 16 نے ہی نشانہ بنایا",
+      "title": "ایران جنگ سے گیس برآمدات متاثر، قطر کا امریکا سے مزید ایل این جی خریدنے کا فیصلہ",
+      "link": "https://www.express.pk/story/2848014/qatar-to-buy-lng-from-us-due-to-iran-war-2848014",
+      "description": "قطر مستقبل میں دنیا کا سب سے بڑا ایل این جی تاجر بننے کا ہدف رکھتا ہے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sat, 05 Dec 26 08:30:30 +0000",
+      "date": "Sat, 05 Dec 26 14:16:58 +0000",
       "photo": ""
     },
     {
-      "title": "حوثیوں کا فرسان بندرگاہ پر میزائل حملہ، سعودی اتحادی فوج کی جوابی کارروائی کی وارننگ",
-      "link": "https://www.express.pk/story/2847937/saudi-led-coalition-reports-houthi-ballistic-missile-attack-on-farasan-port-2847937",
-      "description": "حملے سے متاثر ہونے والے پلیٹ فارم کے نقصان کی مزید تفصیلات فراہم نہیں کی گئیں",
+      "title": "جنگ کے سائے میں بے گھر انسان",
+      "link": "https://www.express.pk/story/2847997/homeless-people-in-the-shadow-of-war-2847997",
+      "description": "غزہ کا بحران عالمی برادری اور بین الاقوامی اداروں کے لیے ایک سنجیدہ امتحان ہے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sat, 05 Dec 26 10:22:35 +0500",
+      "date": "Sat, 05 Dec 26 18:08:36 +0500",
       "photo": ""
     },
     {
-      "title": "متحدہ عرب امارات اور انڈیا کے درمیان ’براہموس میزائل‘ کی خریداری کا ممکنہ معاہدہ اہم کیوں ہے؟",
-      "link": "https://www.bbc.com/urdu/articles/cm36gz608jneo?at_medium=RSS&at_campaign=rss",
-      "description": "اگر یہ معاہدہ طے پا گیا تو یہ انڈیا اور روس کے اشتراک سے بننے والے برہموس میزائل کا اب تک کا سب سے بڑا سودا ہو گا۔",
-      "source": "BBC Urdu",
+      "title": "ایران نے زخمی امریکی پائلٹ کو بچانے کیلیے آنے والی یو ایس نیول ڈرون بوٹ کو پکڑلیا",
+      "link": "https://www.express.pk/story/2847989/iran-capsized-us-drone-boat-on-strait-of-hurmuz-2847989",
+      "description": "امریکی طیارہ گرنے کے بعد پائلٹ نے طیارے سے باہر نکل کر جان بچائی تھی جس کے بعد امریکی ڈرون بوٹ نے اسے ریسکیو کیا",
+      "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 03 Dec 2026 03:21:35 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5e2a/live/12961630-eec5-11f1-8b66-6162ed8745ba.jpg"
+      "date": "Sat, 05 Dec 26 17:42:44 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کراچی کے بڑے سرکاری اسپتال میں مسخ شدہ ، پرانی اور تعفن زدہ لاشوں کے ایکسرے پر مکمل پابندی عائد",
+      "link": "https://www.express.pk/story/2848017/complete-ban-imposed-on-x-rays-of-disfigured-decomposed-and-foul-smelling-corpses-at-a-major-government-hospital-in-karachi-2848017",
+      "description": "دلچسپ بات یہ ہے کہ اسپتال کے مردہ خانے میں ایکسرے کی سہولت تک موجود نہیں ہے، انتظامیہ کا نوٹی فکیشن جاری",
+      "source": "Express Urdu",
+      "cat": "Strange",
+      "date": "Sat, 05 Dec 26 20:04:47 +0500",
+      "photo": ""
     }
   ],
   "sources": [
@@ -336,7 +345,7 @@
     },
     {
       "source": "BBC World",
-      "added": 28,
+      "added": 23,
       "ok": true
     },
     {
@@ -347,12 +356,12 @@
     },
     {
       "source": "CNN",
-      "added": 34,
+      "added": 35,
       "ok": true
     },
     {
       "source": "Sports Pakistan",
-      "added": 33,
+      "added": 34,
       "ok": true
     },
     {
