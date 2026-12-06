@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T23:46:44.573239+00:00",
-  "count": 34,
+  "generated_at": "2026-12-06T05:37:09.012988+00:00",
+  "count": 35,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,10 +11,62 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {
-    "Strange": 1
-  },
+  "shortages": {},
   "items": [
+    {
+      "title": "کینیڈا: بیرک مائننگ کارپوریشن کی پاکستان میں دہشت گردانہ حملے کے دوران ہلاکتوں کی تصدیق",
+      "link": "https://www.express.pk/story/2848041/canada-barrick-mining-corporation-confirms-casualties-during-a-terrorist-attack-in-pakistan-2848041",
+      "description": "زخمی ہونے والے ساتھیوں کو طبی امداد دی جا رہی ہے۔ ریکوڈک پر تمام آپریشنز معطل کر دیے گئے ہیں",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Sun, 06 Dec 26 05:11:54 +0500",
+      "photo": ""
+    },
+    {
+      "title": "دہشتگردوں کے سامنے نہیں جھکیں گے، ہمارا جواب پوری قوم دیکھے گی، وزیراعلیٰ بلوچستان",
+      "link": "https://www.express.pk/story/2848033/we-will-not-bow-before-terrorists-the-entire-nation-will-witness-our-response-says-the-chief-minister-of-balochistan-2848033",
+      "description": "بعض مغربی حلقوں کو دہشتگرد عناصر کے مؤقف کی حمایت پر اپنی پالیسیوں پر نظرثانی کرنی چاہیے، سرفراز بگٹی",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Sat, 05 Dec 26 23:10:46 +0000",
+      "photo": ""
+    },
+    {
+      "title": "پاکستان کا تہذیبی ورثہ ہماری قومی وحدت کا مظہر ہے، وزیراعظم کا سندھ کے یومِ ثقافت پر پیغام",
+      "link": "https://www.express.pk/story/2848031/pakistans-cultural-heritage-is-a-manifestation-of-our-national-unity-prime-ministers-message-on-sindh-culture-day-2848031",
+      "description": "اپنے قومی ثقافتی اساس کی قدر و تحسین یقینی بنائیں تاکہ آئندہ نسلیں اپنے انمول ثقافتی اثاثے پر فخر کریں، شہباز شریف",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Sat, 05 Dec 26 22:51:03 +0000",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، موٹر سائیکل کے حادثے میں ایک شخص جاں بحق، دوسرا زخمی",
+      "link": "https://www.express.pk/story/2848030/karachi-one-person-killed-another-injured-in-a-motorcycle-accident-2848030",
+      "description": "حادثہ مبینہ طور پر موٹرسائیکل سواروں کی تیز رفتاری کے باعث پیش آیا، ریسکیو حکام",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Sun, 06 Dec 26 02:38:38 +0500",
+      "photo": ""
+    },
+    {
+      "title": "لاہور، بارش کے باعث بوسیدہ مکان کی چھت گر گئی، میاں بیوی جاں بحق",
+      "link": "https://www.express.pk/story/2848028/lahore-roof-of-a-dilapidated-house-collapses-due-to-rain-husband-and-wife-killed-2848028",
+      "description": "جاں بحق ہونے والے میاں بیوی کی شناخت شاہد علی اور ثمینہ بی بی کے نام سے ہوئی ہے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Sun, 06 Dec 26 01:48:36 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، شہر میں نامعلوم سمت سے چلنے والی گولیوں کا سلسلہ تھم نہ سکا",
+      "link": "https://www.express.pk/story/2848026/karachi-the-series-of-bullets-fired-from-unknown-directions-in-the-city-could-not-be-stopped-2848026",
+      "description": "خاتون سمیت 3 افراد مختلف علاقوں میں نامعلوم سمت کی گولیوں کا شکار ہو کر زخمی ہوگئے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Sun, 06 Dec 26 01:02:06 +0500",
+      "photo": ""
+    },
     {
       "title": "لاہور: بارش کے باعث مکان کی چھت گرنے سے میاں بیوی جاں بحق",
       "link": "https://www.express.pk/story/2848019/lahore-husband-and-wife-killed-after-house-roof-collapses-due-to-rain-2848019",
@@ -52,58 +104,13 @@
       "photo": ""
     },
     {
-      "title": "پشاور؛ محکمہ صحت کے دفاتر خالی کرانے کا فیصلہ، 7 دسمبر کی ڈیڈ لائن مقرر",
-      "link": "https://www.express.pk/story/2848001/peshawar-decision-to-vacate-health-department-offices-december-7-deadline-set-2848001",
-      "description": "بار بار مطالبات اور ہدایات کے باوجود دفاتر خالی نہ کیے جانے پر یہ سخت اقدام کرنے کا فیصلہ کیا گیا ہے، انتظامیہ",
+      "title": "لاہور ایئرپورٹ پر پرندوں کو جہازوں سے ٹکرانے سے بچانے کےلیے جدید گرین لیزر سسٹم نصب",
+      "link": "https://www.express.pk/story/2848037/modern-green-laser-system-installed-at-lahore-airport-to-prevent-bird-strikes-with-aircraft-2848037",
+      "description": "سسٹم پہلے سے طے شدہ راستوں پر گرین لیزر کی شعاعیں چلائے گا، جس سے پرندے رن وے اور ٹیکسی وے کے قریب نہیں آئیں گے",
       "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sat, 05 Dec 26 13:23:10 +0000",
+      "cat": "Economy",
+      "date": "Sat, 05 Dec 26 23:19:26 +0000",
       "photo": ""
-    },
-    {
-      "title": "ریکوڈک پروجیکٹ پر حملے میں 2 افریقی اور ایک آسٹریلوی شہری جاں بحق ہوا، وزارت خارجہ",
-      "link": "https://www.express.pk/story/2848000/two-africans-and-one-australian-citizen-were-killed-in-an-attack-on-the-reko-diq-project-foreign-ministry-2848000",
-      "description": "پاکستان کا سوگوار خاندانوں اور آسٹریلیا اور جنوبی افریقہ کی حکومتوں اور عوام سے گہری تعزیت کا اظہار",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sat, 05 Dec 26 13:19:37 +0000",
-      "photo": ""
-    },
-    {
-      "title": "پاکستان اور روس: تعلقات کا نیا اقتصادی افق",
-      "link": "https://www.express.pk/story/2847990/pakistan-and-russia-new-economic-horizon-of-relations-2847990",
-      "description": "روسی وفد کے آیندہ دورہ پاکستان کو اسی عملی مرحلے کے آغاز کے طور پر دیکھا جانا چاہیے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sat, 05 Dec 26 17:43:30 +0500",
-      "photo": ""
-    },
-    {
-      "title": "ریکوڈک میں سکیورٹی آپریشن مکمل: تین غیرملکی ملازمین سمیت نو افراد ہلاک، سات حملہ آور بھی مارے گئے",
-      "link": "https://www.bbc.com/urdu/articles/cv36g3e16w7yo?at_medium=RSS&at_campaign=rss",
-      "description": "پاکستان میں حکام کا کہنا ہے کہ بلوچستان میں واقع ریکوڈک کان کُنی منصوبے کے کیمپ پر عسکریت پسندوں کے حملے کے بعد وہاں یرغمال بنائے گئے ملازمین کی بازیابی کا آپریشن مکمل کر لیا گیا ہے تاہم اس دوران حملہ آوروں نے تین غیرملکی ملازمین اور پانچ پاکستانی شہریوں کو ہلاک کر دیا۔ ادھر بیرک مائننگ کارپوریشن نے ایک بیان میں اس منصوبے پر جاری کام معطل کرنے کا اعلان کر دیا ہے۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Sat, 05 Dec 2026 20:49:27 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a084/live/dd278540-f0ce-11f1-9105-71ad8febac3b.jpg"
-    },
-    {
-      "title": "زین، زوہیب اور ’الفاظ‘: وہ گیت جس کی گونج معروف نارویجین ڈی جے کو بھی پاکستان کھینچ لائی",
-      "link": "https://www.bbc.com/urdu/articles/cr4gn31qy53vo?at_medium=RSS&at_campaign=rss",
-      "description": "آخر اس گانے میں ایسا کیا ہے کہ پنجابی نہ سمجھنے والے بھی اسے پسند کر رہے ہیں؟ ایک پاپ گلوکار اور روایتی قوالی سے وابستہ دو بھائیوں کا یہ اشتراک کیسے ممکن ہوا اور موسیقی کی دنیا میں وائرل ہونے کے اس دور میں قوالی کی روایت کو برقرار رکھنا کتنا مشکل ہے؟",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Sat, 05 Dec 2026 07:31:34 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a321/live/097ff030-f077-11f1-bc5d-dded2efb965f.jpg"
-    },
-    {
-      "title": "ملائیشیا کی پوندوک و توراث کونسل کیا ہے اور پاکستان کے مفتی تقی عثمانی اس میں کیا کردار ادا کریں گے؟",
-      "link": "https://www.bbc.com/urdu/articles/cwzd9q6q00gvo?at_medium=RSS&at_campaign=rss",
-      "description": "ملائیشیا کے وزیرِ اعظم انور ابراہیم نے پاکستانی اسلامی سکالر مولانا محمد تقی عثمانی کی پوندوک و توراث ایڈوائزری کونسل میں شمولیت کا خیر مقدم کیا ہے۔ بی بی سی سے گفتگو میں تقی عثمانی نے کونسل کے مقاصد، اپنی ذمہ داریوں اور ملائیشیا کے اسلامی علمی ورثے سے متعلق منصوبوں پر روشنی ڈالی۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Sat, 05 Dec 2026 06:25:44 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a1cd/live/292eed40-f005-11f1-9c9e-5f99ba2fa060.jpg"
     },
     {
       "title": "بلوچستان کے صحرائی قصبے ریکوڈک میں اربوں ڈالر مالیت کے سونے اور تانبے کی کان کُنی کا منصوبہ کیا ہے؟",
@@ -142,12 +149,39 @@
       "photo": ""
     },
     {
-      "title": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights - Daily Sun",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUmtmRG1WclBRMFRXaFA5bFphTXlXaGg1Ylk0OXpXT09rRzYyU3ZpRmx1bEstbjBBNDRkS0xBZVlxN2ZMVGFCLUp3NWhKNmpRaVZkS2Jacm5idmM0bmVKZjRjQjN5U3hpT3BCQzFQajFRalhrcFZKRlp2eHBmQUQ3STNUaDFfNjdYMlk2TnlSNC1lRWJQMXZVaS1GQjg5TEUySVNmdWJCaTlQeldIVGc?oc=5",
-      "description": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights Daily Sun",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Sat, 05 Dec 2026 07:03:56 GMT",
+      "title": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 8 ملزمان زخمی حالت میں گرفتار",
+      "link": "https://www.express.pk/story/2848029/karachi-police-encounters-in-various-parts-of-the-city-5-suspects-arrested-in-injured-condition-2848029",
+      "description": "زخمی ملزمان کو طبی امداد کے لیے اسپتال منتقل کر دیا گیا",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Sun, 06 Dec 26 02:25:19 +0500",
+      "photo": ""
+    },
+    {
+      "title": "شہر قائد میں آج سندھ کلچر ڈے کی ریلیاں، شہریوں کے لیے ٹریفک ایڈوائزری جاری",
+      "link": "https://www.express.pk/story/2848025/sindh-culture-day-rallies-in-quaid-e-azam-today-traffic-advisory-issued-for-citizens-2848025",
+      "description": "شہریوں سے گزارش ہے کہ غیر ضروری سفر سے گریز کریں، ٹریفک پولیس",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Sat, 05 Dec 26 19:16:02 +0000",
+      "photo": ""
+    },
+    {
+      "title": "لاہور، معمولی تلخ کلامی پر گولیاں چل گئیں، فائرنگ کرنے والا ملزم گرفتار",
+      "link": "https://www.express.pk/story/2848024/lahore-shots-fired-following-a-minor-verbal-altercation-the-suspect-arrested-2848024",
+      "description": "واقعہ اس وقت پیش آیا جب ایک موٹرسائیکل سوار کی موٹرسائیکل شوروم کے فرنیچر سے ٹکرا گئی",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Sun, 06 Dec 26 00:05:04 +0500",
+      "photo": ""
+    },
+    {
+      "title": "جرمن وزیر خارجہ پاکستان پہنچ گئے، اسحاق ڈار سے آج اہم مذاکرات ہوں گے",
+      "link": "https://www.express.pk/story/2848022/german-foreign-minister-arrives-in-pakistan-key-talks-with-ishaq-dar-to-be-held-today-2848022",
+      "description": "مذاکرات میں پاکستان اور جرمنی کے درمیان دوطرفہ تعلقات کے تمام پہلوؤں کا جائزہ لیا جائے گا",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Sat, 05 Dec 26 23:49:16 +0500",
       "photo": ""
     },
     {
@@ -160,58 +194,22 @@
       "photo": ""
     },
     {
-      "title": "ہنگو: نیشنل بینک میں 1.5 کروڑ کی ڈکیتی کے کیس میں نامزد کالعدم ٹی ٹی پی کمانڈر کاظم کون ہے؟",
-      "link": "https://www.bbc.com/urdu/articles/crwy48n51npqo?at_medium=RSS&at_campaign=rss",
-      "description": "خیبر پختونخوا کے محکمہ داخلہ کی جانب سے جاری کردہ مطلوب افراد کی فہرست کے مطابق شدت پسند کاظم کے سر کی قیمت تین کروڑ روپے مقرر ہے اور یہ رقم اِس فہرست میں موجود 14 انتہائی مطلوب افراد کے سروں پر رکھی گئی قیمت سے زیادہ ہے۔",
-      "source": "BBC Urdu",
-      "cat": "Crime",
-      "date": "Fri, 04 Dec 2026 14:47:52 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d7d/live/57cdd4e0-eff1-11f1-94e8-f5fc2bd6120d.jpg"
-    },
-    {
-      "title": "جب بھٹو کے خلاف نظم کہنے پر اُستاد دامن کے کمرے سے دو پستول اور دستی بم ’برآمد‘ کر کے انھیں گرفتار کیا گیا",
-      "link": "https://www.bbc.com/urdu/articles/cm5y1q7yy4wgo?at_medium=RSS&at_campaign=rss",
-      "description": "آزادی کے کچھ سال بعد استاد دامن ایک مشاعرے میں حصہ لینے دلی گئے جہاں نہرو نے کہا کہ وہ انڈیا ہی میں رہ جائیں۔ لیکن دامن نے انھیں جواب دیا: ’میں پاکستان ہی میں رہوں گا، چاہے میں جیل ہی میں کیوں نہ رہوں۔‘",
-      "source": "BBC Urdu",
-      "cat": "Crime",
-      "date": "Thu, 03 Dec 2026 04:19:21 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/53a5/live/60e520a0-ee71-11f1-b90e-97940d1d4fba.jpg"
-    },
-    {
-      "title": "Islamabad Police Rescue Minor Domestic Worker; Couple Arrested Over Alleged Torture - UrduPoint",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSm42V1FiV1dIeURDT0lsNjdlR1BELW9ldVlJZEhTMC1yeV9XNXUzZEhaRG9aOC0zb3c2eVFRQW9ycjM3V0JmQU1GNi03VDVzQ1h3MkJ4QnBRVjFHandrLWhfWGJWMEplcVRpNmQxeGNOcjNJMzdyeVVzVHlkNzJnaFV2ZGxQLTVQTy0xa2h4UWE5Nmh3MlBWejZCVQ?oc=5",
-      "description": "Islamabad Police Rescue Minor Domestic Worker; Couple Arrested Over Alleged Torture UrduPoint",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Sat, 05 Dec 2026 12:30:35 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Peshawar CCPO Suspends Two SHOs, Orders Stronger Crackdown on Street Crime - UrduPoint",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOXowbU1vUGh1TzQzUThwODBOV3h3bUNXakpDQl9ZM3pyV2JnQ3lJdmRQS1ZqYmpnMVF5dWs4TGIxWkFSS056TWYzVGEyY3czdnBOMzZUTlg1emg1NHlGdUxnaV82YU9UblhKVVNNWFBmUlIzWnBpWmdxeEVSUmQtdnVmQnl6QjFQUmFENUM0bmFFR2d5c1pMUUNQVQ?oc=5",
-      "description": "Peshawar CCPO Suspends Two SHOs, Orders Stronger Crackdown on Street Crime UrduPoint",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Fri, 04 Dec 2026 08:45:03 GMT",
-      "photo": ""
-    },
-    {
-      "title": "محبت اورجدوجہد ہے سندھ",
-      "link": "https://www.express.pk/story/2847991/sindh-is-love-and-struggle-2847991",
-      "description": "ہم بس ایک عمر کے دوست ہوتے تھے جو ایک دوسرے کے ساتھ کھیلا بھی کرتے تھے",
+      "title": "شاہد آفریدی نے گیانا کے نوجوان کرکٹرز سے کیا گیا وعدہ پورا کردیا",
+      "link": "https://www.express.pk/story/2848038/shahid-afridi-hosts-guyana-young-cricketers-2848038",
+      "description": "سابق کپتان کی جانب سے اسلام آباد میں عشائیے کا اہتمام، نوجوان کھلاڑیوں کو تحائف بھی پیش کیے گئے",
       "source": "Express Urdu",
       "cat": "Sports",
-      "date": "Sat, 05 Dec 26 17:47:56 +0500",
+      "date": "Sun, 06 Dec 26 04:54:08 +0500",
       "photo": ""
     },
     {
-      "title": "’انڈیا میں ورلڈ کپ نہیں کھیلا تو پھر لیگ کیوں؟‘: بنگلہ دیشی کھلاڑیوں پر آئی پی ایل کے ’بند دروازے‘ اور پاکستان سے موازنہ",
-      "link": "https://www.bbc.com/urdu/articles/cwkgmk3y3zk0o?at_medium=RSS&at_campaign=rss",
-      "description": "جمعرات کے روز انڈیا کی انڈین پریمیئر لیگ (آئی پی ایل) نے رواں ماہ ہونے والی نیلامی میں شامل کھلاڑیوں کی فہرست جاری کی تو اس میں بنگلہ دیش کے ایک بھی کرکٹر کا نام موجود نہیں تھا جس کے بعد لوگ اسے دونوں ہمسایہ ممالک کے درمیان کشیدہ تعلقات کی ایک اور علامت کے طور پر دیکھ رہے ہیں۔",
-      "source": "BBC Urdu",
+      "title": "Pakistan U19 and England U19 set to feature in three-match one-day series from Saturday - Pakistan Cricket Board (PCB)",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbmpyTURaZ1ZzQXFWajhIekhOQjBldnR2c082Nlc0M1VsYTVpQUVOajFVam1NOHp1TS1pSXFqS0xBcjRQQThqYWxzeVNVQk11YjZnb1hsa1dMNjVsUlRQZVdqbDU3cVVJWEJQeVR5X2ZhTnp2WEVNSVFscnREMExsakhwdXEzUXQteHFySGtOUlFkSzZtNmhCZEZjWW5FUGdXS3VLUnFfZHhGR0ZvNGRSWDVFaE9FZ1BDQkEtdWZwUkU4eG1SekY1Nzh4Yk14eWNJaWc?oc=5",
+      "description": "Pakistan U19 and England U19 set to feature in three-match one-day series from Saturday Pakistan Cricket Board (PCB)",
+      "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Fri, 04 Dec 2026 12:27:16 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c84d/live/64f41f40-efdc-11f1-a14b-41252eb5a417.jpg"
+      "date": "Fri, 04 Dec 2026 14:48:07 GMT",
+      "photo": ""
     },
     {
       "title": "Despite No Titles, Pakistan Hockey Players Received Over Rs 5 Million Each - Rediff.com",
@@ -241,39 +239,66 @@
       "photo": ""
     },
     {
-      "title": "حکومت کی نئی آٹو پالیسی پر آئی ایم ایف کے تحفظات",
-      "link": "https://www.express.pk/story/2848021/imfs-reservations-regarding-the-governments-new-auto-policy-2848021",
-      "description": "6 ارب ڈالر کے برآمدی ہدف اور ٹیکس وصولیوں کاعملی روڈمیپ طلب",
+      "title": "راحت فتح علی خان نے اپنے خلاف مقدمے کو سازش قرار دے دیا",
+      "link": "https://www.express.pk/story/2848042/rahat-fateh-ali-khan-calls-case-conspiracy-2848042",
+      "description": "میری ٹیم نے مدعی سے کوئی رقم وصول نہیں کی، سچ اور جھوٹ کا فیصلہ عدالت کرے گی، گلوکار",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sat, 05 Dec 26 23:37:33 +0500",
+      "date": "Sun, 06 Dec 26 05:12:24 +0500",
       "photo": ""
     },
     {
-      "title": "وفاقی حکومت کا ملک میں معاشی پالیسی سازی کا نظام تبدیل کرنے کا فیصلہ",
-      "link": "https://www.express.pk/story/2848013/federal-govt-decide-to-change-the-countrys-economic-policy-making-system-2848013",
-      "description": "وفاقی وزارتوں کو معاشی پالیسی وفاقی کابینہ میں پیش کرنے سے قبل پلاننگ کمیشن کے پالیسی ونگ سے منظوری لینا ہوگی",
+      "title": "راولپنڈی؛ فارمیسی پر خواتین کی دیدہ دلیری سے چوری کی واردات، ویڈیو سامنے آگئی",
+      "link": "https://www.express.pk/story/2848040/rawalpindi-women-caught-on-cctv-stealing-from-pharmacy-video-emerges-2848040",
+      "description": "خواتین نے دکاندار کو قیمتی اشیاء سے محروم کیا اور واردات کے بعد باآسانی فرار ہونے میں کامیاب ہوگئیں",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sat, 05 Dec 26 14:12:41 +0000",
+      "date": "Sun, 06 Dec 26 00:01:46 +0000",
       "photo": ""
     },
     {
-      "title": "مشرق وسطیٰ کی صورتحال اور ای سی او کا اجلاس",
-      "link": "https://www.express.pk/story/2848011/the-situation-in-the-middle-east-and-the-eco-meeting-2848011",
-      "description": "ترک قبرصی ریاست مبصر کی حیثیت سے اجلاس میں شریک ہے",
+      "title": "امریکی فوجی اڈے پر حملے کے مجرم کو فائرنگ اسکواڈ کے سامنے سزائے موت دے دی گئی",
+      "link": "https://www.express.pk/story/2848027/the-perpetrator-of-an-attack-on-a-us-military-base-was-executed-by-a-firing-squad-2848027",
+      "description": "امریکی فوج میں 1961 کے بعد کسی مجرم کو پہلی مرتبہ سزائے موت دی گئی ہے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sat, 05 Dec 26 19:00:38 +0500",
+      "date": "Sat, 05 Dec 26 20:16:13 +0000",
       "photo": ""
     },
     {
-      "title": "سموگ … حل کیا ہے؟",
-      "link": "https://www.express.pk/story/2848009/smog-what-is-the-solution-2848009",
-      "description": "پرانی رہائشی اسکیموں میں بھی ہر دس فٹ کے فاصلے پر درخت لگانے کا لازم قرار دیا جائے",
+      "title": "میجر شبیر شریف شہید کی 55 ویں برسی؛ صدر، وزیراعظم اور عسکری قیادات کا خراج عقیدت",
+      "link": "https://www.express.pk/story/2848023/55th-death-anniversary-of-major-shabbir-sharif-field-marshal-asim-munir-and-all-three-services-chiefs-pay-tribute-2848023",
+      "description": "انہوں نے 1965 کی جنگ میں نمایاں جرات پر ستارہ جرات حاصل کیا تھا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sat, 05 Dec 26 18:48:31 +0500",
+      "date": "Sat, 05 Dec 26 18:56:12 +0000",
+      "photo": ""
+    },
+    {
+      "title": "سعودی عرب کی ریکوڈک دہشت گرد حملے کی شدید مذمت",
+      "link": "https://www.express.pk/story/2848036/saudi-arabia-strongly-condemns-the-reko-diq-terrorist-attack-2848036",
+      "description": "مملکت ہر قسم کی دہشت گردی اور تشدد کی مخالفت کرتی ہے",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Sun, 06 Dec 26 04:17:43 +0500",
+      "photo": ""
+    },
+    {
+      "title": "سعودی فوجی اتحاد کا حوثیوں کے خلاف فیصلہ کن کارروائی شروع کرنے کا اعلان",
+      "link": "https://www.express.pk/story/2848032/saudi-led-military-coalition-announces-decisive-action-against-houthi-militia-in-yemen-2848032",
+      "description": "حوثی ملیشیا نے جوابی کارروائی کی دھمکی دیتے ہوئے سعودی فضائی حدود کو غیر محفوظ قرار دیا",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Sun, 06 Dec 26 04:01:00 +0500",
+      "photo": ""
+    },
+    {
+      "title": "ایرانی تاجروں نے عالمی تجارت کے لیے گوادر بندرگاہ استعمال کرنے کی درخواست کر دی",
+      "link": "https://www.express.pk/story/2848020/iranian-traders-have-requested-to-use-the-gwadar-port-for-international-trade-2848020",
+      "description": "سی پیک جائزہ اجلاس میں چینی کمپنی کی طرف سے حکومت پاکستان کو پیش رفت سے آگاہ کیا گیا",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Sat, 05 Dec 26 18:23:30 +0000",
       "photo": ""
     },
     {
@@ -286,33 +311,6 @@
       "photo": ""
     },
     {
-      "title": "ایران جنگ سے گیس برآمدات متاثر، قطر کا امریکا سے مزید ایل این جی خریدنے کا فیصلہ",
-      "link": "https://www.express.pk/story/2848014/qatar-to-buy-lng-from-us-due-to-iran-war-2848014",
-      "description": "قطر مستقبل میں دنیا کا سب سے بڑا ایل این جی تاجر بننے کا ہدف رکھتا ہے",
-      "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Sat, 05 Dec 26 14:16:58 +0000",
-      "photo": ""
-    },
-    {
-      "title": "جنگ کے سائے میں بے گھر انسان",
-      "link": "https://www.express.pk/story/2847997/homeless-people-in-the-shadow-of-war-2847997",
-      "description": "غزہ کا بحران عالمی برادری اور بین الاقوامی اداروں کے لیے ایک سنجیدہ امتحان ہے",
-      "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Sat, 05 Dec 26 18:08:36 +0500",
-      "photo": ""
-    },
-    {
-      "title": "ایران نے زخمی امریکی پائلٹ کو بچانے کیلیے آنے والی یو ایس نیول ڈرون بوٹ کو پکڑلیا",
-      "link": "https://www.express.pk/story/2847989/iran-capsized-us-drone-boat-on-strait-of-hurmuz-2847989",
-      "description": "امریکی طیارہ گرنے کے بعد پائلٹ نے طیارے سے باہر نکل کر جان بچائی تھی جس کے بعد امریکی ڈرون بوٹ نے اسے ریسکیو کیا",
-      "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Sat, 05 Dec 26 17:42:44 +0500",
-      "photo": ""
-    },
-    {
       "title": "کراچی کے بڑے سرکاری اسپتال میں مسخ شدہ ، پرانی اور تعفن زدہ لاشوں کے ایکسرے پر مکمل پابندی عائد",
       "link": "https://www.express.pk/story/2848017/complete-ban-imposed-on-x-rays-of-disfigured-decomposed-and-foul-smelling-corpses-at-a-major-government-hospital-in-karachi-2848017",
       "description": "دلچسپ بات یہ ہے کہ اسپتال کے مردہ خانے میں ایکسرے کی سہولت تک موجود نہیں ہے، انتظامیہ کا نوٹی فکیشن جاری",
@@ -320,6 +318,15 @@
       "cat": "Strange",
       "date": "Sat, 05 Dec 26 20:04:47 +0500",
       "photo": ""
+    },
+    {
+      "title": "فون سے الیکٹرک گاڑی تک: دنیا کو چلانے والی نایاب دھاتوں پر چین کا بڑھتا ہوا کنٹرول",
+      "link": "https://www.bbc.com/urdu/articles/cm3wg75w3x27o?at_medium=RSS&at_campaign=rss",
+      "description": "چین دنیا میں نایاب ارضی معدنیات کی تقریباً 69 فیصد کان کنی پر قابض ہے۔ اس کے ذخائر تقریباً چار کروڑ 40 لاکھ ٹن ہیں، جبکہ سب سے بڑے حریف برازیل کے پاس صرف ایک کروڑ 10 لاکھ ٹن ذخائر ہیں۔ امریکہ کے ذخائر 20 لاکھ ٹن سے بھی کم ہیں۔",
+      "source": "BBC Urdu",
+      "cat": "Strange",
+      "date": "Sun, 06 Dec 2026 04:16:57 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/023b/live/e0f73510-ee14-11f1-ade6-13f6073b2e86.png"
     }
   ],
   "sources": [
@@ -345,7 +352,7 @@
     },
     {
       "source": "BBC World",
-      "added": 23,
+      "added": 24,
       "ok": true
     },
     {
