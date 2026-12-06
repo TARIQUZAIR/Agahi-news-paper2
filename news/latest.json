@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T15:09:19.190333+00:00",
-  "count": 35,
+  "generated_at": "2026-12-06T23:52:26.372245+00:00",
+  "count": 34,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,96 +11,125 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {},
+  "shortages": {
+    "Sports": 1
+  },
   "items": [
     {
-      "title": "ریکوڈک آپریشن پر محسن نقوی کی وزیراعظم شہباز شریف کو بریفنگ",
-      "link": "https://www.express.pk/story/2848113/reko-diq-operation-briefing-mohsin-naqvi-shehbaz-sharif-meeting-2848113",
-      "description": "عظیم شہدا کی قربانیاں رائیگاں نہیں جائیں گی، پاکستان دہشت گردی کے خلاف متحد ہے، وزیراعظم شہباز شریف",
+      "title": "تعمیراتی شعبہ اور قانون",
+      "link": "https://www.express.pk/story/2848152/tameerati-shoba-aur-qanoon-2848152",
+      "description": "راقم نے اپنے گزشتہ کالم میں بھی ترقی یافتہ ممالک کا جائزہ لیتے ہوئے پاکستان سمیت دنیا بھر میں رہائش کے مسائل کی طرف توجہ دلائی تھی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 06 Dec 26 09:44:37 +0000",
+      "date": "Sun, 06 Dec 26 21:05:25 +0500",
       "photo": ""
     },
     {
-      "title": "کورونا وائرس کی نئی قسم پی جے 2.1 کا دنیا میں پھیلاؤ، پاکستان میں بھی کیسز کا خدشہ",
-      "link": "https://www.express.pk/story/2848112/corona-virus-new-variant-pj21-spread-worldwide-cases-feared-in-pakistan-2848112",
-      "description": "کورونا وائرس وقت کے ساتھ اپنی جینیاتی ساخت تبدیلیاں کرتا ہے اور نئی اقسام سامنے آتی رہتی ہیں، پروفیسر ڈاکٹر سعید خان",
+      "title": "رُوسی میڈیا اور شہبازشریف کا دَورئہ رُوس",
+      "link": "https://www.express.pk/story/2848148/roosi-media-aur-shehbaz-sharif-ka-dora-e-roos-2848148",
+      "description": "وزیر اعظم پاکستان ، جناب محمد شہباز شریف، چار روزہ دَورئہ رُوس سے واپس وطن واپس آ چکے ہیں ۔",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 06 Dec 26 09:15:59 +0000",
+      "date": "Sun, 06 Dec 26 20:51:26 +0500",
       "photo": ""
     },
     {
-      "title": "جماعت اسلامی کا بلدیاتی انتخابات میں تمام یوسیز سے امیدوار کھڑے کرنے کا فیصلہ",
-      "link": "https://www.express.pk/story/2848108/jamaat-e-islami-decides-to-field-candidates-from-all-ucs-in-local-government-elections-2848108",
-      "description": "امیر جماعت اسلامی لاہور ضیاء الدین انصاری ایڈووکیٹ کا سیاسی کمیٹی کے اجلاس کی صدارت کرتے ہوئے اعلان",
+      "title": "روس پاکستان گرم جوشی کے اسرار",
+      "link": "https://www.express.pk/story/2848147/roos-pakistan-garam-joshi-ke-asrar-2848147",
+      "description": "وزیر اعظم شہباز شریف کے دورہ ماسکو کے موقع پر صدر پیوٹن نے پاکستان کے ان تین میں سے آخری دو معاملات میں کردار کی فراخ دلی سے تعریف کی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 06 Dec 26 13:49:24 +0500",
+      "date": "Sun, 06 Dec 26 20:51:25 +0500",
       "photo": ""
     },
     {
-      "title": "پنجاب میں بلدیاتی انتخابات؛ امیدواروں کیلئے اخراجات، تعلیم، عمر سے متعلق شرائط سامنے آگئیں",
-      "link": "https://www.express.pk/story/2848106/punjab-local-elction-candidates-expenditure-education-and-age-requirements-revealed-2848106",
-      "description": "امیدواروں کوکاغذات نامزدگی جمع کرانے سے پہلے اپنی اہلیت اور متعلقہ انتخابی قوانین کی مکمل جانچ کہ ہدایت کی گئی ہے",
+      "title": "سیاسی تضادات",
+      "link": "https://www.express.pk/story/2848146/siyasi-tazadaat-2848146",
+      "description": "مسلم لیگ ن ایک بڑی سیاسی جماعت کے طور پر تسلیم کی جاتی ہے بالخصوص پنجاب کی سیاست میں اس کی بالادستی کئی دہائیوں پر مشتمل رہی ہے۔",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 06 Dec 26 08:11:35 +0000",
+      "date": "Sun, 06 Dec 26 20:51:25 +0500",
       "photo": ""
     },
     {
-      "title": "ریکوڈک کی مٹی پر ہمارے مزدوروں کا خون بہایا گیا ہے، وزیر اطلاعات پنجاب",
-      "link": "https://www.express.pk/story/2848098/our-workers-blood-has-been-shed-on-the-soil-of-reko-diq-punjab-information-minister-says-2848098",
-      "description": "یہ صرف بلوچستان پر حملہ نہیں بلکہ یہ پاکستان کے مستقبل پر حملہ ہے، عظمیٰ بخاری",
+      "title": "برطانیہ: کوویڈ ٹیسٹنگ فراڈ میں پاکستانی نژاد سابق کونسلر کو 3 سال 10 ماہ قید",
+      "link": "https://www.express.pk/story/2848140/uk-covid-testing-fraud-pakistani-councel-prisoned-3-years-2848140",
+      "description": "عدالت نے فیصل شوکت کو آئندہ پانچ سال تک کسی بھی کمپنی میں ڈائریکٹر کا عہدہ رکھنے کے لیے بھی نااہل قرار دے دیا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 06 Dec 26 06:23:09 +0000",
+      "date": "Sun, 06 Dec 26 19:54:38 +0500",
       "photo": ""
     },
     {
-      "title": "پاکستانی ڈرامے ’درِ نجات‘ نے یوٹیوب پر 2 ارب ویوز حاصل کرلیے",
-      "link": "https://www.express.pk/story/2848095/dar-e-nijaat-crosses-2-billion-views-2848095",
-      "description": "ڈرامے کی بھارت میں بھی غیر معمولی مقبولیت، تقریباً ایک ارب ویوز بھارتی ناظرین کی جانب سے ملے",
+      "title": "کراچی: جلتی سگریٹ بستر میں رکھ کر سوجانے سے ایک شخص جھلس کر جاں بحق",
+      "link": "https://www.express.pk/story/2848137/karachi-a-man-died-from-burns-after-falling-asleep-with-a-lit-cigarette-in-his-bed-2848137",
+      "description": "واقعے کے بعد زخمی شخص کو ریسکیو ایمبولینس کے ذریعے سول اسپتال کے برنس وارڈ منتقل کیا گیا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 06 Dec 26 10:45:19 +0500",
+      "date": "Sun, 06 Dec 26 19:52:10 +0500",
       "photo": ""
     },
     {
-      "title": "فلائی جناح کا لاہور سے العین کے لیے پروزاوں کا آغاز",
-      "link": "https://www.express.pk/story/2848079/fly-jinnah-launches-flights-from-lahore-to-al-ain-2848079",
-      "description": "افتتاحی پرواز کے ذریعے 42 مسافر لاہور سے العین، یو اے ای روانہ ہوئے",
+      "title": "جامعہ کراچی میں غیر قانونی رہائش کا معاملہ، انتظامیہ کا حکومت سندھ سے معاونت کیلیے رابطہ",
+      "link": "https://www.express.pk/story/2848136/karachi-university-2848136",
+      "description": "اس معاملے پر کمشنر کراچی سے خط لکھ کر باقاعدہ رابطہ کیا گیا ہے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 06 Dec 26 04:18:30 +0000",
+      "date": "Sun, 06 Dec 26 19:48:29 +0500",
       "photo": ""
     },
     {
-      "title": "پی ٹی آئی کا پنجاب کے بلدیاتی انتخابات میں بھرپور حصہ لینے کا فیصلہ",
-      "link": "https://www.express.pk/story/2848067/pti-decides-to-participate-fully-in-punjabs-local-government-elections-on-february-7-2027-2848067",
-      "description": "پاکستان تحریک انصاف کی کور کمیٹی کے اہم اجلاس کا اعلامیہ جاری کردیا گیا",
+      "title": "لاہور؛ ٹرالر، ڈمپرز، دیگر کمرشل ہیوی ٹریفک کی چیکنگ سخت، خصوصی ناکے",
+      "link": "https://www.express.pk/story/2848135/lahore-strict-checking-of-trailers-dumpers-and-other-commercial-heavy-vehicles-special-checkpoints-established-2848135",
+      "description": "رات 11 بجے سے پہلے اور صبح 7 بجے کے بعد ہر قسم کی ہیوی ٹریفک کی شہر میں چلنے پر پابندی عائد ہے، سی ٹی او لاہور",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 06 Dec 26 02:43:51 +0000",
+      "date": "Sun, 06 Dec 26 19:31:02 +0500",
       "photo": ""
     },
     {
-      "title": "سندھ کی 5 سالہ تہذیب امن، محبت اور بھائی چارے کی پہچان ہے، یوم ثقافت جوش و جذبے سے منایا گیا",
-      "link": "https://www.express.pk/story/2848066/sindhs-5000-year-old-civilization-is-a-hallmark-of-peace-love-and-brotherhood-sindh-culture-day-was-celebrated-with-great-enthusiasm-and-fervor-2848066",
-      "description": "جام خان شورو نے کہا کہ سندھ کی پانچ ہزار سالہ قدیم تہذیب و ثقافت دنیا بھر میں امن، محبت اور بھائی چارے کی پہچان ہے",
+      "title": "سندھ اوپن انٹرنیشنل اسکواش چیمپئن شپ کا آغاز، پاکستان کے محمد عاصم خان فتح سے ہمکنار",
+      "link": "https://www.express.pk/story/2848126/sindh-open-international-squash-championship-2848126",
+      "description": "سابق قومی چیمپئن ناصر اقبال مات کھا کر ایونٹ سے باہر ہو گئے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 06 Dec 26 02:43:49 +0000",
+      "date": "Sun, 06 Dec 26 16:32:12 +0500",
       "photo": ""
     },
     {
-      "title": "کراچی: 70 ٹن وزنی تاریخی گلوب کو ٹریک سے منتقل کردیا گیا",
-      "link": "https://www.express.pk/story/2848065/a-70-ton-globe-located-along-the-red-line-route-has-been-moved-from-the-track-2848065",
-      "description": "نیو ایم اے جناح روڈ پر نصب تاریخی گلوب کو آج اسلامیہ کالج کے سامنے منتقل کیا جا رہا ہے",
-      "source": "Express Urdu",
+      "title": "’دو ہزار کلو بارود والی گاڑی کا استعمال‘: ریکوڈک حملے کی ذمے داری قبول کرنے والی بی ایل ایف کتنی منظم ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/cm1ewqppl11zo?at_medium=RSS&at_campaign=rss",
+      "description": "مقامی حکام نے ابتدائی طور پر کہا تھا کہ اس حملے کے پیچھے بلوچستان لبریشن آرمی (بی ایل اے) کا ہاتھ ہے جسے پاکستان کے علاوہ اقوام متحدہ، برطانیہ اور امریکہ سمیت مغربی ممالک کالعدم دہشت گرد گروہ قرار دیتے ہیں۔ لیکن بعد ازاں اس حملے کی ذمہ داری بلوچستان لبریشن فرنٹ (بی ایل ایف) نے قبول کی تھی جو کہ صرف پاکستان میں کالعدم تنظیم ہے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Sun, 06 Dec 26 07:43:47 +0500",
+      "date": "Sun, 06 Dec 2026 16:28:16 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8aa9/live/d0bc2c90-f18a-11f1-9de7-17714087e269.jpg"
+    },
+    {
+      "title": "ریکوڈک پر دہشت گرد حملے کی مذمت کرتے ہیں اور پاکستان کے ساتھ کھڑے ہیں، امریکا",
+      "link": "https://www.express.pk/story/2848157/we-condemn-the-terrorist-attack-at-reko-diq-and-stand-with-pakistan-says-the-us-2848157",
+      "description": "حملہ ناکام بنانے اور متعدد قیمتی جانیں بچانے کے لیے پاک فوج کی بروقت کارروائی کی تعریف",
+      "source": "Express Urdu",
+      "cat": "Economy",
+      "date": "Sun, 06 Dec 26 17:03:19 +0000",
+      "photo": ""
+    },
+    {
+      "title": "دہشت گردوں کا پاکستان کی معیشت پر حملہ",
+      "link": "https://www.express.pk/story/2848144/dehshat-gardon-ka-pakistan-ki-maeeshat-par-hamla-2848144",
+      "description": "حکومت پاکستان نے حملے کے بعد ریسکیو آپریشن کی کامیاب تکمیل کا اعلان کیا۔",
+      "source": "Express Urdu",
+      "cat": "Economy",
+      "date": "Sun, 06 Dec 26 20:51:21 +0500",
+      "photo": ""
+    },
+    {
+      "title": "خیبرپختونخوا حکومت نے پی ٹی آئی دور کے منصوبوں کی چھان بین شروع کردی",
+      "link": "https://www.express.pk/story/2848133/kp-government-launched-inquiry-into-projects-initiated-during-pti-tenure-2848133",
+      "description": "سہیل آفریدی کے دور حکومت میں 200 ارب روپے سے زائد پشاور ری وائیٹلائزیشن پلان کا منصوبہ محدود کردیا گیا ہے، ذرائع",
+      "source": "Express Urdu",
+      "cat": "Economy",
+      "date": "Sun, 06 Dec 26 13:48:00 +0000",
       "photo": ""
     },
     {
@@ -113,39 +142,48 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e08/live/edc33dc0-f0ad-11f1-bc8d-79584d2d9d2b.jpg"
     },
     {
-      "title": "IIOJK: Reko Diq terrorist attack conspiracy to harm Pakistan’s economy, peace: MSF - Kashmir Media Service",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTkh1NmNQaWJpb250ZEk2bDVLd1RzYm4yTHZjQ0k0b0R5SDhVRjdMSUo1aGFSRWJuX2RQR0M2VFN6eUlBZkluSDFJUnFxXzdSS1FDNk9TY3p2ZlNhRGtTUkhmMzRnUUNVWGEyaW00QjY3WExOUGVleVlVTHM5TVhUbU9UWnRDR0xCZU9Va3RxOUNISnpWZzNFbXVGZmxQOWh1cThLLV9QMFhVbUZiZ3BJQXZzdC1ncUQ2dUE?oc=5",
-      "description": "IIOJK: Reko Diq terrorist attack conspiracy to harm Pakistan’s economy, peace: MSF Kashmir Media Service",
+      "title": "TFS is Set to Celebrate a Decade of Leadership, Innovation and Economic Discourse in Pakistan - Biz Today",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS2dRbHlMTUFOQ3VBOXBBYnVncEoyQkp2VWdDRVEwQ0lRcWdxeDJlSnJIcnNyMUo4WnFNN1FhSUozVUF5N2IwcDdLSFBPNUNqTm1WYVZ5Nkp3c1ZWbFFGeDdoWFFHbjhRemE0ZGFPMzZpNGhfMnR3NVFRR3VGbE41ZkdZR2dDMHJ5T3cxdE1Kb2wyOHJRY3JiaHBYSXRNMDB1WGJRcmN3YzVxVUhVWkFmZFMxR3hjVXlXNFFRcXZOSFlwUG1yOE5vX1d3?oc=5",
+      "description": "TFS is Set to Celebrate a Decade of Leadership, Innovation and Economic Discourse in Pakistan Biz Today",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Sun, 06 Dec 2026 14:37:01 GMT",
+      "date": "Sun, 06 Dec 2026 18:56:19 GMT",
       "photo": ""
     },
     {
-      "title": "Can a New Trade Route to Russia Transform Pakistan’s Economic and Strategic Future? - The Media Line",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdXEwTEh4MjNydy1USk9hZFBrYUZHZ0tRTEVDRnZhQ2FJTGVnbklwQlQ3SlNjYWVrX1dsX1FNMjNkTUpveWZraE1jZFIydmliZzJ3ckJ4dGloUzFwelhLRTdWM2pKQnZvZ2hJMFloSVM2QkJnRnE2ekRZUlgwTzVLNVlzeXRBcldsUjdxOFVSczB5dFBmYWlWNGtDaGhfTjFOUWVHSWhNMnYzUlN5SWc3eF9iVml6bUV5TkdB?oc=5",
-      "description": "Can a New Trade Route to Russia Transform Pakistan’s Economic and Strategic Future? The Media Line",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Sat, 05 Dec 2026 22:56:07 GMT",
+      "title": "کراچی، نامعلوم افراد کی فائرنگ سے پولیس اہلکار زخمی، ملزمان فرار",
+      "link": "https://www.express.pk/story/2848158/karachi-police-officer-injured-in-firing-by-unidentified-individuals-suspects-flee-2848158",
+      "description": "زخمی اہلکار کی شناخت 27 سالہ احمر کے نام سے ہوئی ہے",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Sun, 06 Dec 26 23:40:05 +0500",
       "photo": ""
     },
     {
-      "title": "Pakistan’s governance crisis is now threatening its economic future - The Pamphlet",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTERnSlpCTkYyWmVXY25aZGdsMml0WEk2NjVzNDRPV3dWQ1R2UGVuQlR2c01FOUEwWHRfbTZSR09UcjJ2ajJhYzJGazRmelRCMmRqd1I0X1F1ZThEMng3WWRPcTc1WnNRcGc3ZjljVkszSEpwSnRWV3hEa1JNOENXNjhvR1k4YmdSemc?oc=5",
-      "description": "Pakistan’s governance crisis is now threatening its economic future The Pamphlet",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Sun, 06 Dec 2026 06:45:29 GMT",
+      "title": "کراچی؛ حیدری میں پولیس کا ڈاکوؤں سے فائرنگ کا تبادلہ، دو ملزمان ہلاک",
+      "link": "https://www.express.pk/story/2848124/karachi-haidri-police-firing-exchange-two-suspect-killed-2848124",
+      "description": "ملزمان کے قبضے سے اسلحہ، موبائل فون اور موٹر سائیکل برآمد کرلی گئی ہے، ترجمان ایس ایس پی ڈسٹرکٹ سینٹرل",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Sun, 06 Dec 26 16:06:28 +0500",
       "photo": ""
     },
     {
-      "title": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights - Daily Sun",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUmtmRG1WclBRMFRXaFA5bFphTXlXaGg1Ylk0OXpXT09rRzYyU3ZpRmx1bEstbjBBNDRkS0xBZVlxN2ZMVGFCLUp3NWhKNmpRaVZkS2Jacm5idmM0bmVKZjRjQjN5U3hpT3BCQzFQajFRalhrcFZKRlp2eHBmQUQ3STNUaDFfNjdYMlk2TnlSNC1lRWJQMXZVaS1GQjg5TEUySVNmdWJCaTlQeldIVGc?oc=5",
-      "description": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights Daily Sun",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Sat, 05 Dec 2026 07:03:56 GMT",
+      "title": "فیلڈ مارشل سے جرمن وزیرخارجہ کی ملاقات، دو طرفہ دفاعی، سیکیورٹی تعاون مستحکم کرنے کا اعادہ",
+      "link": "https://www.express.pk/story/2848119/field-marshal-meeting-german-foreign-minister-reaffirm-commitment-to-strengthen-bilateral-defence-and-security-cooperation-2848119",
+      "description": "فیلڈ مارشل سید عاصم منیر نے پاکستان اور جرمنی کے درمیان دیرینہ تعلقات پر زور دیا، آئی ایس پی آر",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Sun, 06 Dec 26 10:44:05 +0000",
+      "photo": ""
+    },
+    {
+      "title": "کراچی: انسانی اسمگلنگ نیٹ ورک بے نقاب، دو بنگلا دیشی شہری بازیاب، ملزم گرفتار",
+      "link": "https://www.express.pk/story/2848118/karachi-human-trafficking-network-exposed-two-bangladeshi-nationals-rescued-suspect-arrested-2848118",
+      "description": "مذکورہ نیٹ ورک بنگلا دیش، پاکستان، ایران اور عراق میں سرگرم تھا",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Sun, 06 Dec 26 15:40:28 +0500",
       "photo": ""
     },
     {
@@ -158,53 +196,17 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c317/live/e5376c60-f16d-11f1-b77b-cf755c7e0b43.jpg"
     },
     {
-      "title": "جب بھٹو کے خلاف نظم کہنے پر اُستاد دامن کے کمرے سے دو پستول اور دستی بم ’برآمد‘ کر کے انھیں گرفتار کیا گیا",
-      "link": "https://www.bbc.com/urdu/articles/cm5y1q7yy4wgo?at_medium=RSS&at_campaign=rss",
-      "description": "آزادی کے کچھ سال بعد استاد دامن ایک مشاعرے میں حصہ لینے دلی گئے جہاں نہرو نے کہا کہ وہ انڈیا ہی میں رہ جائیں۔ لیکن دامن نے انھیں جواب دیا: ’میں پاکستان ہی میں رہوں گا، چاہے میں جیل ہی میں کیوں نہ رہوں۔‘",
-      "source": "BBC Urdu",
-      "cat": "Crime",
-      "date": "Thu, 03 Dec 2026 04:19:21 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/53a5/live/60e520a0-ee71-11f1-b90e-97940d1d4fba.jpg"
-    },
-    {
-      "title": "Pakistan Cybercrime Crackdown: 37 Arrested, 2 Call Centres Busted - Times of Islamabad",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQelhEaGMyTVhKT1Q5clNZMHd0NnNDMGROVkJPYXN1aWVCWGJ6MmFyZFl1NDJMbFFhLUFJb2ZLaG9sTU1UQlZSLVVSNzRLNmM5VTJ0R2oxeFZDbGQwSWMwYW1aUDJlVGxuTWdHR2tIQW5HUk5udjVSSnJlSnExOWszVlBjNF9hcDMwS1dHdGdUVzZVTkZhdElKUEZybG9lQUtUMnB2WUFfMA?oc=5",
-      "description": "Pakistan Cybercrime Crackdown: 37 Arrested, 2 Call Centres Busted Times of Islamabad",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Sun, 06 Dec 2026 11:55:34 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Lahore Police Arrest Suspect Wanted in 50 Criminal Cases - UrduPoint",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMG1qMkYteDc4S25aejU4dFdwZHNkTC1yUDFIREJJWFBJQm82OHMwdVV4QmhsZmd2QWtrQkw5R0I0WDNXVUVIMnBTR0ZDRUpLbzB4ZlJTd3JxR3BObEpQTWhTdGc1X1B6VDFaYXY1czRFa1dQMTQ4YlNxRFplV0dKVkJvWQ?oc=5",
-      "description": "Lahore Police Arrest Suspect Wanted in 50 Criminal Cases UrduPoint",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Sun, 06 Dec 2026 12:25:10 GMT",
-      "photo": ""
-    },
-    {
-      "title": "NCCIA Arrests Seven Foreign Nationals in Islamabad Call Centre Fraud Case - UrduPoint",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX1p6U3Z5V0dfYXlDWlhHUnlqV3MyY3lXNTY3SlNxeGktaUQ0UVU0TGZoUGxWUDMzd3VCb1VPaGhBN3NQR2wwZ3JrTXJnb2lHUWEtWldjV2p0YkVBWUgtcnF4VndtNlVTNWhWUmY5NkZOck5RM1pEc0psZTlNLTRyU0trZ0JHZTNMWTFyeGt1cC1DSkI0dFNTMTRB?oc=5",
-      "description": "NCCIA Arrests Seven Foreign Nationals in Islamabad Call Centre Fraud Case UrduPoint",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Sun, 06 Dec 2026 06:10:02 GMT",
-      "photo": ""
-    },
-    {
-      "title": "لاہور میں چار ملکی ماسٹرز ہاکی ٹورنامنٹ کل سے شروع ہوگا",
-      "link": "https://www.express.pk/story/2848076/four-nation-masters-hockey-tournament-lahore-2848076",
-      "description": "50 سال سے زائد عمر کے کھلاڑی ایونٹ میں حصہ لیں گے، بیلجیم اور عمان کی ٹیمیں لاہور پہنچ گئیں",
+      "title": "فیفا کی توجہ سے پاکستان میں فٹبال کو فروغ مل رہا ہے، صدر پاکستان فٹبال فیڈریشن",
+      "link": "https://www.express.pk/story/2848123/fifas-attention-is-promoting-football-in-pakistan-says-pakistan-football-federation-president-2848123",
+      "description": "آئندہ سالوں میں پاکستان عالمی سطح پر بہتر مقام بنانے میں کامیاب ہو جائے گا، صدر محسن گیلانی",
       "source": "Express Urdu",
       "cat": "Sports",
-      "date": "Sun, 06 Dec 26 08:56:28 +0500",
+      "date": "Sun, 06 Dec 26 16:03:18 +0500",
       "photo": ""
     },
     {
       "title": "Despite No Titles, Pakistan Hockey Players Received Over Rs 5 Million Each - Rediff.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZC1BSXdzTWN2TVFtVnV6ejEyUWFOdG1OaWN0OTRNQ2V0cFo3VTI2akxxMk8zZDhud2RhZkVvbzIyTnYwd2YzWnM2RjNydGJHcG5lZmNqOTdZVU80STZkdnJhWFFnaHZVSDhaazJUdGppTkM3U1NGTmt3ckpGcUhNdjA2bF8yNzhNTHJ4Qnp6Y2ZqR2RNZlFKcko5UjhERlZZdXNfNW5pdUQwdFVsN0JvN3JR0gG0AUFVX3lxTE94TjdkZ1NrU2dhWndHcVVJUkhoM1BHV0JGbzF5em1kaHdwM2d0THVzcXgxWVA0UXNVSGMzTHZMQ1VsN0hRc1lWdmxnS2ZQYlh2d1laOERRUDB1Vkc1VkZGQXppYkhYcEhWYkdJVktxWnVCWF8wLXJvTllyRzBIWHJ2TE9NSFJvbTlCN0p5OTFGTWVzRHB5SllxNTBfR0xTU0JQeHVJekVZRGVFMEF0eGNkYk11eQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeE43ZGdTa1NnYVp3R3FVSVJIaDNQR1dCRm8xeXptZGh3cDNndEx1c3F4MVlQNFFzVUhjM0x2TENVbDdIUXNZVnZsZ0tmUGJYdndZWjhEUVAwdVZHNVZGRkF6aWJIWHBIVmJHSVZLcVp1QlhfMC1yb05ZckcwSFhydkxPTUhSb205QjdKeTkxRk1lc0RweUpZcTUwX0dMU1NCUHh1SXpFWURlRTBBdHhjZGJNdXnSAbQBQVVfeXFMT3hON2RnU2tTZ2Fad0dxVUlSSGgzUEdXQkZvMXl6bWRod3AzZ3RMdXNxeDFZUDRRc1VIYzNMdkxDVWw3SFFzWVZ2bGdLZlBiWHZ3WVo4RFFQMHVWRzVWRkZBemliSFhwSFZiR0lWS3FadUJYXzAtcm9OWXJHMEhYcnZMT01IUm9tOUI3Snk5MUZNZXNEcHlKWXE1MF9HTFNTQlB4dUl6RVlEZUUwQXR4Y2RiTXV5?oc=5",
       "description": "Despite No Titles, Pakistan Hockey Players Received Over Rs 5 Million Each Rediff.com",
       "source": "Sports Pakistan",
       "cat": "Sports",
@@ -230,93 +232,75 @@
       "photo": ""
     },
     {
-      "title": "Separating education and sports has badly damaged hockey in Pakistan: Akhtar Rasool - 24 News HD",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbXo0Tk4tOExEY1ZfeGdkQ1ZlMkQzbW5wbW5sN1llckJ6NE9OazM0c3NPQThPdm9zb3ZvTWs4VVJ2OGlyTXZ2ckFJYWpDc0hIWC1ZeDYwZDZxUm82V3otdGctd2FyNWQ0bUp5OXl5VEtoNVNwWGZTMmZxV0tfeklmVUxwcVFFZTJ2MWZDMnZkeWkyRjZySnREU2E1MFJVVGZyNzktdU1yNFNrSUE?oc=5",
-      "description": "Separating education and sports has badly damaged hockey in Pakistan: Akhtar Rasool 24 News HD",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Fri, 04 Dec 2026 16:06:00 GMT",
-      "photo": ""
-    },
-    {
-      "title": "کائنات کے ابتدائی دور کا پراسرار 'سرخ نکتہ' دریافت",
-      "link": "https://www.express.pk/story/2848109/scientists-found-the-universes-2848109",
-      "description": "تحقیق کے مطابق یہ چھوٹا مگر غیر معمولی طور پر سرخ جرم اس وقت موجود ہوسکتا ہےجب کائنات کی عمر محض 40 سے 50 کروڑ سال تھی",
+      "title": "جناح گراؤنڈ واقعے کو سیاسی حملہ قرار دینے والی ویڈیو وائرل کرنے والا شہری گرفتار",
+      "link": "https://www.express.pk/story/2848155/citizen-arrested-for-circulating-a-video-that-labeled-the-jinnah-ground-incident-a-political-attack-2848155",
+      "description": "تنازعے کے دوران ایک شخص چھری کے وار سے زخمی بھی ہوا تھا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 06 Dec 26 13:54:06 +0500",
+      "date": "Sun, 06 Dec 26 16:25:56 +0000",
       "photo": ""
     },
     {
-      "title": "وزیراعظم کا گندم کی ذخیرہ اندوزی کرنے والوں کے خلاف سخت کارروائی کا حکم",
-      "link": "https://www.express.pk/story/2848107/prime-minister-orders-strict-action-against-wheat-hoarders-2848107",
-      "description": "وزیراعظم کی زیر صدارت اجلاس، ملک میں گندم کی دستیابی، طلب، ذخائر اور مجموعی صورتحال کا جائزہ",
+      "title": "چکوال کا مدن موہن",
+      "link": "https://www.express.pk/story/2848154/chakwal-ka-madan-mohan-2848154",
+      "description": "ممبئی میں بہت بڑا موسیقی کا فیسٹیول ہو رہا تھا۔ سیکڑوں بندوں پر مشتمل آرکسٹرا ریہرسل کر رہا تھا۔",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 06 Dec 26 08:21:31 +0000",
+      "date": "Sun, 06 Dec 26 21:14:23 +0500",
       "photo": ""
     },
     {
-      "title": "مصر: ہزاروں سال قدیم 'بُک آف دی ڈیڈ' دریافت",
-      "link": "https://www.express.pk/story/2848103/archaeologists-discover-the-lost-book-of-the-dead-2848103",
-      "description": "مصر کی سپریم کونسل آف اینٹیکویٹیز کے سابق سیکریٹری جنرل کے مطابق یہ قدیم دستاویز اچھی حالت میں محفوظ ہے",
+      "title": "چین دنیا کی سب سے بڑی عسکری طاقت بن گیا",
+      "link": "https://www.express.pk/story/2848151/china-has-become-the-worlds-largest-military-power-2848151",
+      "description": "امریکا کے مقابلے میں چین کے پاس نہ صرف تعداد میں زیادہ اسلحہ ہے بلکہ وہ زیادہ معیاری بھی",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 06 Dec 26 12:56:29 +0500",
+      "date": "Sun, 06 Dec 26 16:03:45 +0000",
       "photo": ""
     },
     {
-      "title": "وسیم اکرم کا تحفہ نووجوت سنگھ سدھو کے لیے یاد بن گیا",
-      "link": "https://www.express.pk/story/2848102/wasim-akrams-gift-became-a-cherished-memory-for-navjot-singh-sidhu-2848102",
-      "description": "میں اسے زندگی بھر اپنے پاس سنبھال کر رکھوں گا اور یہ احسان کبھی نہیں بھولوں گا، سابق بھارتی کرکٹر",
+      "title": "شاہین آفریدی کا ورلڈ کپ 2027 تک لیگ کرکٹ سے دور رہنے کا فیصلہ",
+      "link": "https://www.express.pk/story/2848142/shaheen-afridi-decides-to-stay-away-from-league-cricket-until-the-2027-world-cup-2848142",
+      "description": "بڑے بھائی اور سابق کپتان شاہد آفریدی نے فرسٹ کلاس کرکٹ کھیلنے اور بولنگ پر محنت کرنے کا مشورہ دیا تھا، شاہین",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 06 Dec 26 12:53:39 +0500",
+      "date": "Sun, 06 Dec 26 20:20:34 +0500",
       "photo": ""
     },
     {
-      "title": "مشرق وسطیٰ جنگ؛ دوحہ فورم میں پاکستان، ایران اور قطر کی اہم ملاقات",
-      "link": "https://www.express.pk/story/2848097/doha-forum-pak-iran-qatar-fm-meeting-on-middle-east-situation-2848097",
-      "description": "اجلاس میں علاقائی چیلنجز سے نمٹنے کے لیے مشاورت، مذاکرات اور سفارتی رابطوں کو مؤثر بنانے کی ضرورت پر بھی زور دیا گیا۔",
+      "title": "وزیر اعظم کا دورۂ روس و ایران",
+      "link": "https://www.express.pk/story/2848145/wazir-e-azam-ka-dora-e-roos-o-iran-2848145",
+      "description": "پاکستان اور روس کے درمیان تعلقات 1948 میں قائم ہوئے پاکستان کے اول وزیر اعظم لیاقت علی کو روس کے دورے کی دعوت ملی",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 06 Dec 26 06:22:56 +0000",
+      "date": "Sun, 06 Dec 26 20:51:25 +0500",
       "photo": ""
     },
     {
-      "title": "مشرق وسطیٰ جنگ؛ ایران کا حزب اللہ اور امل سے رابطہ؛ اہم فیصلوں پر اتفاق",
-      "link": "https://www.express.pk/story/2848096/iran-speaker-baqar-qalibaf-talk-lebanon-counter-part-2848096",
-      "description": "یہ رابطہ ایسے وقت ہوا جب لبنان کو سیکیورٹی چیلنجز کا سامنا اور خطے میں ایران، اسرائیل اور امریکا کے درمیان کشیدگی ہے",
+      "title": "حوثیوں نے سعودی عرب کے الفیصلیہ ٹاور پر حملے کی ذمہ داری قبول کرلی، مزید حملوں کی دھمکی",
+      "link": "https://www.express.pk/story/2848138/houthi-accept-responsibility-to-attack-tower-in-riyadh-2848138",
+      "description": "سعودی اتحادی فوج کے ترجمان میجر جنرل ترکی المالکی نے کہا کہ ریاض میں ایک دفتری عمارت کو پروجیکٹائل سے نشانہ بنایا گیا",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 06 Dec 26 06:21:54 +0000",
+      "date": "Sun, 06 Dec 26 14:53:29 +0000",
       "photo": ""
     },
     {
-      "title": "کتنے فیصد امریکی ایران کے ساتھ جنگ کو ناپسند کرتے ہیں؟ سروے رپورٹ",
-      "link": "https://www.express.pk/story/2848094/iran-war-american-publics-confidence-in-their-military-hits-an-8-year-low-2848094",
-      "description": "صرف 39% جواب دہندگان کو فوج کی بیرون ملک جنگ جیتنے کی صلاحیت پر زیادہ اعتماد ہے",
+      "title": "ایران کی جانب سے ریکو ڈک حملے کی شدید مذمت، پاکستان سے اظہار یکجہتی",
+      "link": "https://www.express.pk/story/2848131/iran-strongly-condemns-the-attack-on-reko-diq-and-expresses-solidarity-with-pakistan-2848131",
+      "description": "دہشت گردی میں ملوث عناصر، منصوبہ سازوں، معاونین اور مالی معاونت کرنے والوں کو انصاف کے کٹہرے میں لایا جائے، ایران",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 06 Dec 26 10:34:34 +0500",
+      "date": "Sun, 06 Dec 26 13:04:57 +0000",
       "photo": ""
     },
     {
-      "title": "اسرائیلی فوج نے مغربی کنارے پر چھاپے کے دوران فلسطینی نوجوان شہید کر دیا",
-      "link": "https://www.express.pk/story/2848080/israeli-army-kills-palestinian-teen-during-west-bank-raid-2848080",
-      "description": "متاثرہ احمد محمد عبدالرزاق ابو سل کو تشویشناک حالت میں بیت المقدس لے جایا گیا تھا",
+      "title": "ایران نے امریکا کا ایک اور جاسوس ڈرون پکڑلیا؛ مجموعی تعداد 10 ہوگئی",
+      "link": "https://www.express.pk/story/2848128/iran-capsized-us-spy-drone-in-island-2848128",
+      "description": "ایرانی بحریہ کے متعلقہ یونٹ کے ہاتھوں قبضے میں لیا جانے والا پانچواں جبکہ آبنائے ہرمز میں مجموعی طور پر دسواں امریکی ڈرون ہے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 06 Dec 26 09:18:52 +0500",
-      "photo": ""
-    },
-    {
-      "title": "بالی ووڈ میں آنے سے پہلے 10 لاکھ روپے کمانے کا خواب تھا، سلمان خان",
-      "link": "https://www.express.pk/story/2848077/salman-khan-first-earning-and-dream-2848077",
-      "description": "اداکار نے اپنی پہلی 35 روپے کی کمائی اور فلمی سفر کے ابتدائی دنوں سے متعلق دلچسپ انکشافات کردیے",
-      "source": "Express Urdu",
-      "cat": "Strange",
-      "date": "Sun, 06 Dec 26 09:04:35 +0500",
+      "date": "Sun, 06 Dec 26 12:17:00 +0000",
       "photo": ""
     },
     {
@@ -327,6 +311,15 @@
       "cat": "Strange",
       "date": "Sun, 06 Dec 2026 06:04:24 GMT",
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4af2/live/357e3810-f12e-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "title": "فون سے الیکٹرک گاڑی تک: دنیا کو چلانے والی نایاب دھاتوں پر چین کا بڑھتا ہوا کنٹرول",
+      "link": "https://www.bbc.com/urdu/articles/cm3wg75w3x27o?at_medium=RSS&at_campaign=rss",
+      "description": "چین دنیا میں نایاب ارضی معدنیات کی تقریباً 69 فیصد کان کنی پر قابض ہے۔ اس کے ذخائر تقریباً چار کروڑ 40 لاکھ ٹن ہیں، جبکہ سب سے بڑے حریف برازیل کے پاس صرف ایک کروڑ 10 لاکھ ٹن ذخائر ہیں۔ امریکہ کے ذخائر 20 لاکھ ٹن سے بھی کم ہیں۔",
+      "source": "BBC Urdu",
+      "cat": "Strange",
+      "date": "Sun, 06 Dec 2026 04:16:57 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/023b/live/e0f73510-ee14-11f1-ade6-13f6073b2e86.png"
     }
   ],
   "sources": [
@@ -352,7 +345,7 @@
     },
     {
       "source": "BBC World",
-      "added": 26,
+      "added": 34,
       "ok": true
     },
     {
@@ -378,7 +371,7 @@
     },
     {
       "source": "Pakistan Crime",
-      "added": 35,
+      "added": 34,
       "ok": true
     }
   ]
