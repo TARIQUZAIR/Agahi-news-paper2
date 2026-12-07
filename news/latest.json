@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T23:52:26.372245+00:00",
-  "count": 34,
+  "generated_at": "2026-12-07T05:57:50.323367+00:00",
+  "count": 35,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,10 +11,53 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {
-    "Sports": 1
-  },
+  "shortages": {},
   "items": [
+    {
+      "title": "پاکستانی نیٹ فلکس سیریز کی دیوانگی سرحد پار، بھارتی مداح وی پی این کے ذریعے دیکھنے لگے",
+      "link": "https://www.express.pk/story/2848185/the-craze-for-a-pakistani-netflix-series-crosses-the-border-indian-fans-begin-watching-it-via-vpn-2848185",
+      "description": "بعض بھارتی ناظرین نے سیریز کو 10 میں سے 9.5 نمبر بھی دیے۔",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Mon, 07 Dec 26 05:18:56 +0500",
+      "photo": ""
+    },
+    {
+      "title": "پاکستان کی معدنی دولت اور قومی سلامتی کے بڑے چیلنجز",
+      "link": "https://www.express.pk/story/2848181/pakistans-mineral-wealth-and-major-national-security-challenges-2848181",
+      "description": "قومی یکجہتی اور مؤثر حکمت عملی کے ذریعے پاکستان دہشت گردی کو شکست دے کر ترقی کے امکانات کو حقیقت میں بدل سکتا ہے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Mon, 07 Dec 26 04:55:09 +0500",
+      "photo": ""
+    },
+    {
+      "title": "پنجاب میں تیتر کا شکار مہنگا پڑنے لگا، مقامی آبادیوں نے بینرز لگا دیے",
+      "link": "https://www.express.pk/story/2848168/lahore-a-speeding-motorcycle-went-out-of-control-and-collided-with-an-electricity-pole-resulting-in-the-death-of-a-young-man-2848168",
+      "description": "زمیندار اپنی نجی زمینوں پر شکار کی مخالفت کر رہے ہیں",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Sun, 06 Dec 26 21:47:22 +0000",
+      "photo": ""
+    },
+    {
+      "title": "خیبرپختونخوا، پی ٹی آئی دور کے ترقیاتی منصوبوں کی چھان بین شروع، فنڈز کی تفصیلات طلب",
+      "link": "https://www.express.pk/story/2848161/khyber-pakhtunkhwa-investigation-into-pti-era-development-projects-begins-details-of-funds-sought-2848161",
+      "description": "چارسدہ روڈ پر فقیر آباد فلائی اوور کا منصوبہ بھی روک دیا گیا ہے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Sun, 06 Dec 26 19:58:48 +0000",
+      "photo": ""
+    },
+    {
+      "title": "بوٹ بیسن میں قومی پرچم اتارنے کا واقعہ، وزیر داخلہ سندھ نے سخت نوٹس لے لیا",
+      "link": "https://www.express.pk/story/2848156/incident-involving-the-lowering-of-the-national-flag-at-boat-basin-sindh-home-minister-takes-strict-notice-2848156",
+      "description": "سی سی ٹی وی فوٹیج اور فرانزک رپورٹ کی روشنی میں قانون کے مطابق کارروائی عمل میں لائی جائے، ضیاء الحسن لنجار",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Sun, 06 Dec 26 16:39:18 +0000",
+      "photo": ""
+    },
     {
       "title": "تعمیراتی شعبہ اور قانون",
       "link": "https://www.express.pk/story/2848152/tameerati-shoba-aur-qanoon-2848152",
@@ -52,51 +95,6 @@
       "photo": ""
     },
     {
-      "title": "برطانیہ: کوویڈ ٹیسٹنگ فراڈ میں پاکستانی نژاد سابق کونسلر کو 3 سال 10 ماہ قید",
-      "link": "https://www.express.pk/story/2848140/uk-covid-testing-fraud-pakistani-councel-prisoned-3-years-2848140",
-      "description": "عدالت نے فیصل شوکت کو آئندہ پانچ سال تک کسی بھی کمپنی میں ڈائریکٹر کا عہدہ رکھنے کے لیے بھی نااہل قرار دے دیا",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sun, 06 Dec 26 19:54:38 +0500",
-      "photo": ""
-    },
-    {
-      "title": "کراچی: جلتی سگریٹ بستر میں رکھ کر سوجانے سے ایک شخص جھلس کر جاں بحق",
-      "link": "https://www.express.pk/story/2848137/karachi-a-man-died-from-burns-after-falling-asleep-with-a-lit-cigarette-in-his-bed-2848137",
-      "description": "واقعے کے بعد زخمی شخص کو ریسکیو ایمبولینس کے ذریعے سول اسپتال کے برنس وارڈ منتقل کیا گیا",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sun, 06 Dec 26 19:52:10 +0500",
-      "photo": ""
-    },
-    {
-      "title": "جامعہ کراچی میں غیر قانونی رہائش کا معاملہ، انتظامیہ کا حکومت سندھ سے معاونت کیلیے رابطہ",
-      "link": "https://www.express.pk/story/2848136/karachi-university-2848136",
-      "description": "اس معاملے پر کمشنر کراچی سے خط لکھ کر باقاعدہ رابطہ کیا گیا ہے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sun, 06 Dec 26 19:48:29 +0500",
-      "photo": ""
-    },
-    {
-      "title": "لاہور؛ ٹرالر، ڈمپرز، دیگر کمرشل ہیوی ٹریفک کی چیکنگ سخت، خصوصی ناکے",
-      "link": "https://www.express.pk/story/2848135/lahore-strict-checking-of-trailers-dumpers-and-other-commercial-heavy-vehicles-special-checkpoints-established-2848135",
-      "description": "رات 11 بجے سے پہلے اور صبح 7 بجے کے بعد ہر قسم کی ہیوی ٹریفک کی شہر میں چلنے پر پابندی عائد ہے، سی ٹی او لاہور",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sun, 06 Dec 26 19:31:02 +0500",
-      "photo": ""
-    },
-    {
-      "title": "سندھ اوپن انٹرنیشنل اسکواش چیمپئن شپ کا آغاز، پاکستان کے محمد عاصم خان فتح سے ہمکنار",
-      "link": "https://www.express.pk/story/2848126/sindh-open-international-squash-championship-2848126",
-      "description": "سابق قومی چیمپئن ناصر اقبال مات کھا کر ایونٹ سے باہر ہو گئے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sun, 06 Dec 26 16:32:12 +0500",
-      "photo": ""
-    },
-    {
       "title": "’دو ہزار کلو بارود والی گاڑی کا استعمال‘: ریکوڈک حملے کی ذمے داری قبول کرنے والی بی ایل ایف کتنی منظم ہے؟",
       "link": "https://www.bbc.com/urdu/articles/cm1ewqppl11zo?at_medium=RSS&at_campaign=rss",
       "description": "مقامی حکام نے ابتدائی طور پر کہا تھا کہ اس حملے کے پیچھے بلوچستان لبریشن آرمی (بی ایل اے) کا ہاتھ ہے جسے پاکستان کے علاوہ اقوام متحدہ، برطانیہ اور امریکہ سمیت مغربی ممالک کالعدم دہشت گرد گروہ قرار دیتے ہیں۔ لیکن بعد ازاں اس حملے کی ذمہ داری بلوچستان لبریشن فرنٹ (بی ایل ایف) نے قبول کی تھی جو کہ صرف پاکستان میں کالعدم تنظیم ہے۔",
@@ -104,6 +102,15 @@
       "cat": "National",
       "date": "Sun, 06 Dec 2026 16:28:16 GMT",
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8aa9/live/d0bc2c90-f18a-11f1-9de7-17714087e269.jpg"
+    },
+    {
+      "title": "اسلام آباد ہائیکورٹ نے ملک بھر کے اسٹیل سیکٹر کے ٹیکس تنازع کا معاملہ ایف بی آر کو واپس بھجوادیا",
+      "link": "https://www.express.pk/story/2848184/islamabad-high-court-steel-sector-fraud-case-2848184",
+      "description": "عدالت کا ایف بی آر کو متاثرہ ٹیکس دہندگان کی درخواستوں پر 15 دنوں میں فیصلہ کرنے کا حکم",
+      "source": "Express Urdu",
+      "cat": "Economy",
+      "date": "Mon, 07 Dec 26 05:10:51 +0500",
+      "photo": ""
     },
     {
       "title": "ریکوڈک پر دہشت گرد حملے کی مذمت کرتے ہیں اور پاکستان کے ساتھ کھڑے ہیں، امریکا",
@@ -124,15 +131,6 @@
       "photo": ""
     },
     {
-      "title": "خیبرپختونخوا حکومت نے پی ٹی آئی دور کے منصوبوں کی چھان بین شروع کردی",
-      "link": "https://www.express.pk/story/2848133/kp-government-launched-inquiry-into-projects-initiated-during-pti-tenure-2848133",
-      "description": "سہیل آفریدی کے دور حکومت میں 200 ارب روپے سے زائد پشاور ری وائیٹلائزیشن پلان کا منصوبہ محدود کردیا گیا ہے، ذرائع",
-      "source": "Express Urdu",
-      "cat": "Economy",
-      "date": "Sun, 06 Dec 26 13:48:00 +0000",
-      "photo": ""
-    },
-    {
       "title": "بلوچستان کے صحرائی قصبے ریکوڈک میں اربوں ڈالر مالیت کے سونے اور تانبے کی کان کُنی کا منصوبہ کیا ہے؟",
       "link": "https://www.bbc.com/urdu/articles/c60rkjvy7wxeo?at_medium=RSS&at_campaign=rss",
       "description": "بلوچستان کو پاکستان کا معدنیاتی مرکز کہا جاتا ہے جہاں سونے، تانبے، کوئلے، کرومائٹ، سیسہ اور زنک سمیت متعدد معدنیات کے ذخائر موجود ہیں۔ ان میں سے کئی معدنیات کو سٹریٹجک اہمیت حاصل ہے۔ جیولوجیکل سروے آف پاکستان نے 1970 کی دہائی میں ضلع چاغی کے ریکوڈک اور سیندک علاقوں میں سونے اور تانبے کے ذخائر کی نشاندہی کی تھی۔",
@@ -142,12 +140,21 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4e08/live/edc33dc0-f0ad-11f1-bc8d-79584d2d9d2b.jpg"
     },
     {
-      "title": "TFS is Set to Celebrate a Decade of Leadership, Innovation and Economic Discourse in Pakistan - Biz Today",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS2dRbHlMTUFOQ3VBOXBBYnVncEoyQkp2VWdDRVEwQ0lRcWdxeDJlSnJIcnNyMUo4WnFNN1FhSUozVUF5N2IwcDdLSFBPNUNqTm1WYVZ5Nkp3c1ZWbFFGeDdoWFFHbjhRemE0ZGFPMzZpNGhfMnR3NVFRR3VGbE41ZkdZR2dDMHJ5T3cxdE1Kb2wyOHJRY3JiaHBYSXRNMDB1WGJRcmN3YzVxVUhVWkFmZFMxR3hjVXlXNFFRcXZOSFlwUG1yOE5vX1d3?oc=5",
-      "description": "TFS is Set to Celebrate a Decade of Leadership, Innovation and Economic Discourse in Pakistan Biz Today",
-      "source": "Pakistan Economy",
+      "title": "ڈی ایچ اے کراچی کو ٹیکس استثنیٰ دیے جانے کا عدالتی فیصلہ معطل: یہ ہاؤسنگ سوسائٹی ٹیکس میں چُھوٹ کی مستحق کیوں نہیں ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/cq4gn51mg835o?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستان کی وفاقی آئینی عدالت نے سندھ ہائی کورٹ کی جانب سے ڈیفنس ہاؤسنگ اتھارٹی (ڈی ایچ اے) کراچی کو ٹیکس استثنیٰ کا سرٹیفکیٹ جاری کرنے کے فیصلے کو معطل کرتے ہوئے فریقین کو نوٹس جاری کر دیا ہے۔",
+      "source": "BBC Urdu",
       "cat": "Economy",
-      "date": "Sun, 06 Dec 2026 18:56:19 GMT",
+      "date": "Sat, 05 Dec 2026 03:59:24 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b974/live/8aac32c0-f010-11f1-b798-c3540079c0bd.jpg"
+    },
+    {
+      "title": "کراچی، مختلف علاقوں میں پولیس مقابلے، دو زخمیوں سمیت 4 ملزمان گرفتار",
+      "link": "https://www.express.pk/story/2848164/karachi-police-encounters-in-various-areas-4-suspects-arrested-including-2-who-sustained-injuries-2848164",
+      "description": "گرفتار ملزمان کے قبضے سے اسلحہ، چھینے گئے موبائل فونز، نقدی اور موٹر سائیکلیں برآمد، پولیس",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Mon, 07 Dec 26 01:53:30 +0500",
       "photo": ""
     },
     {
@@ -160,33 +167,6 @@
       "photo": ""
     },
     {
-      "title": "کراچی؛ حیدری میں پولیس کا ڈاکوؤں سے فائرنگ کا تبادلہ، دو ملزمان ہلاک",
-      "link": "https://www.express.pk/story/2848124/karachi-haidri-police-firing-exchange-two-suspect-killed-2848124",
-      "description": "ملزمان کے قبضے سے اسلحہ، موبائل فون اور موٹر سائیکل برآمد کرلی گئی ہے، ترجمان ایس ایس پی ڈسٹرکٹ سینٹرل",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Sun, 06 Dec 26 16:06:28 +0500",
-      "photo": ""
-    },
-    {
-      "title": "فیلڈ مارشل سے جرمن وزیرخارجہ کی ملاقات، دو طرفہ دفاعی، سیکیورٹی تعاون مستحکم کرنے کا اعادہ",
-      "link": "https://www.express.pk/story/2848119/field-marshal-meeting-german-foreign-minister-reaffirm-commitment-to-strengthen-bilateral-defence-and-security-cooperation-2848119",
-      "description": "فیلڈ مارشل سید عاصم منیر نے پاکستان اور جرمنی کے درمیان دیرینہ تعلقات پر زور دیا، آئی ایس پی آر",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Sun, 06 Dec 26 10:44:05 +0000",
-      "photo": ""
-    },
-    {
-      "title": "کراچی: انسانی اسمگلنگ نیٹ ورک بے نقاب، دو بنگلا دیشی شہری بازیاب، ملزم گرفتار",
-      "link": "https://www.express.pk/story/2848118/karachi-human-trafficking-network-exposed-two-bangladeshi-nationals-rescued-suspect-arrested-2848118",
-      "description": "مذکورہ نیٹ ورک بنگلا دیش، پاکستان، ایران اور عراق میں سرگرم تھا",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Sun, 06 Dec 26 15:40:28 +0500",
-      "photo": ""
-    },
-    {
       "title": "پولیس کے بعض افسران بلوچستان کے ’ہارڈ ایریاز‘ میں جانے سے گریزاں کیوں ہیں؟",
       "link": "https://www.bbc.com/urdu/articles/cmy0e30lnekdo?at_medium=RSS&at_campaign=rss",
       "description": "پاکستان کے وزیر داخلہ محسن نقوی نے اِن پولیس افسران کے خلاف تادیبی کارروائی کا اعلان کیا ہے جنھوں نے صوبہ بلوچستان میں تبادلہ کیے جانے کے باوجود وہاں رپورٹ نہیں کیا۔",
@@ -196,12 +176,30 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c317/live/e5376c60-f16d-11f1-b77b-cf755c7e0b43.jpg"
     },
     {
-      "title": "فیفا کی توجہ سے پاکستان میں فٹبال کو فروغ مل رہا ہے، صدر پاکستان فٹبال فیڈریشن",
-      "link": "https://www.express.pk/story/2848123/fifas-attention-is-promoting-football-in-pakistan-says-pakistan-football-federation-president-2848123",
-      "description": "آئندہ سالوں میں پاکستان عالمی سطح پر بہتر مقام بنانے میں کامیاب ہو جائے گا، صدر محسن گیلانی",
-      "source": "Express Urdu",
+      "title": "ہنگو: نیشنل بینک میں 1.5 کروڑ کی ڈکیتی کے کیس میں نامزد کالعدم ٹی ٹی پی کمانڈر کاظم کون ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/crwy48n51npqo?at_medium=RSS&at_campaign=rss",
+      "description": "خیبر پختونخوا کے محکمہ داخلہ کی جانب سے جاری کردہ مطلوب افراد کی فہرست کے مطابق شدت پسند کاظم کے سر کی قیمت تین کروڑ روپے مقرر ہے اور یہ رقم اِس فہرست میں موجود 14 انتہائی مطلوب افراد کے سروں پر رکھی گئی قیمت سے زیادہ ہے۔",
+      "source": "BBC Urdu",
+      "cat": "Crime",
+      "date": "Fri, 04 Dec 2026 14:47:52 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d7d/live/57cdd4e0-eff1-11f1-94e8-f5fc2bd6120d.jpg"
+    },
+    {
+      "title": "Four foreign-made pistols, calls from Pakistani number: Actress arrested in Mumbai, Bishnoi gang link under scanner - The Statesman",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRS1TOW5oQlk0U0dBSHB3anpTZE9iQzdqNW11aWxzNndxeVFOZl9iSXlvaHlHdHZrS0ZuU0luZmRwbVpfN3RpSzRfRHJ4czVUTFZRaXBWUTZMSDVIUUt2RkJMQ3dETkVSTk9WaWFNUHpmS05iVWlxZkZzMkZPRnpMVC1HZng2anI4UHlpcTNwbW5qVW9WVVZvZmpCMEM4ZXBFTFBtRVh0Z1ZWQ2VxMXQ0WGoxNnNhNTVXWVlkOXloLXliWFhyRXfSAcsBQVVfeXFMT3RwUHVKMFotbkE2YUl4WVVqbmtqM3hTMnRtZUpXRTMyUmVWZlhrc3hXMDlyWUVUbTlhZ3BtMW5CcUlOanlrZVJrcG94b29UVzZKOXpXWHpTT1VyZkszY1dvdGR3ODZ6TVhaZ2NoY1ZrRFBWU2dpcVdsaXJGMmRFN0dQbnQ0RnNlb09hMTlXNk5HZE80RXlLSm5PeUI3UFBBUG53STlwZ1h0c0VkdklMVm43STdUVTA0Sk9OcDZ3QWtmbkNCY24xSFQyLVk?oc=5",
+      "description": "Four foreign-made pistols, calls from Pakistani number: Actress arrested in Mumbai, Bishnoi gang link under scanner The Statesman",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Mon, 07 Dec 2026 05:15:00 GMT",
+      "photo": ""
+    },
+    {
+      "title": "\"BCCI Has To Sit Down With Gautam Gambhir\": Legendary Pakistan Captain Sends Strong Message - NDTV Sports",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSVhXcjhmUVpmOWFvc1BWTGNuQzVVSUI5Wkt1UG81NVA0Qkc0WjdxOENmYWs0cHI3VVRsdDl5YURVWmpCX2lLOGZLSkRKS2s4QTB3SnYwWjBUb2c0U3BUMUpZMW5rMEY3dm9NeURSVnlWNW5QTTFWbV9OTTRUSTIwdkY3SFJFNmlmNkwydGNpYk5VUnJBMDQxOU9TSE5hZWJSTW9oa1hCVDloQ1B4NmdOWW12UEE1LVU1VDlkQW1UTE9MdHoyaGt3Uw?oc=5",
+      "description": "\"BCCI Has To Sit Down With Gautam Gambhir\": Legendary Pakistan Captain Sends Strong Message NDTV Sports",
+      "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Sun, 06 Dec 26 16:03:18 +0500",
+      "date": "Mon, 07 Dec 2026 01:11:13 GMT",
       "photo": ""
     },
     {
@@ -214,12 +212,21 @@
       "photo": ""
     },
     {
-      "title": "Govt committed to promote sports activities across country: Aurangzeb - | Associated Press Of Pakistan",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSEJ0MVdUc1RkSHFBNlUxaWVxbXJld1M3RzE3TXF1akJrMWtnWGNnelh0b0tEV0JyX0dFMDFBNW9WODZuMVFHTEltTjRmajZiUzdoRU0yekdSTFdENWZjeWx1MWJrMkJocFN4aTFRbjliLWk2SzY3QnZfUnd5azhBSG5udUxXX0RYaVBvc0N0N2dVSXlxRnVDdjRONVZVMmNmakVn?oc=5",
-      "description": "Govt committed to promote sports activities across country: Aurangzeb | Associated Press Of Pakistan",
+      "title": "Pakistan batter given out despite handkerchief falling from bowler's waist: What do cricket's laws say? - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNTC00ampQZEtEX1QzX1lsQ2lUaEhyaWJXSEFIZ01vSXMwaFpOT3Bnd0J2T05BOElDeFU4bENHRjNlQjJXX0dCanRBNkE0ak50UlNoajBJUWlCMnpQMTlZQzZtd2ZTanc5R0QxbmlaUmR6Qk1pT2hJM3NDbm4ydjZoVnkwakJJVmVuTGVOZEdubkpvQ2FFcjhLOUphcXFzTmpta18xeHk0WmNRVXZPV1NBeDBfaWliVU9SQVFTdGEybEM1X0RBM2xYbndrR1Z2VkZZVHVHZnMxU2VUa2lqeDk5b25ZQmxCRnk0bzRiWjlpVWl2T29SeVRJNGRtMTc2X2VfVjlOMnFtNjlaeV9aY2fSAZMCQVVfeXFMUElqUndkZk1DM1ExNC1SeEpCMTFDbUwwaXVjcHBJWEt2Q1B6alU3OHFvQXp2NGdfVGQ0SnZDQk5DUEl2cUoxTGR1cUZiUy1yTXNTQkNKRmxtdS1KdHVOejRNSTBCLUVjZjBTVzhvOTBjeGVNMzAtNVNOQmtvNkJUOHVFVlJxSDZ5WElwcjNralc1TXhfSU9kVEhrcDFIbF9qQkRBOGp1OHhUZmR0Sjl4MjFOUWNIdjkyeWl0ZjF0ZWJ6RGRWemt4ZHc2QmZJamxDTkdvQnpUUjVfam51ZWFValRYa0loQjI4Q0hZRlhPRW5laG1LajVpTVlmbmJMOTYzOGFHR2d0b2UyT3BzZXNhSUUzc3M?oc=5",
+      "description": "Pakistan batter given out despite handkerchief falling from bowler's waist: What do cricket's laws say? The Times of India",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Sun, 06 Dec 2026 13:56:23 GMT",
+      "date": "Mon, 07 Dec 2026 05:38:00 GMT",
+      "photo": ""
+    },
+    {
+      "title": "'If there's movement': Commentator points out Babar Azam's glaring weakness as Pakistan star gets dismissed cheaply in ILT20 game - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxONktHTk1pRVJQVWswZWtZd0pCTTMtM3pVTUp0X3ZTUjZQRERvMXk4bHc1dlc3NHVlRUNNd1NzRmxGMWxDcVVVWXJ2Nml2UkNISFlmbzNVS0VBUTczaUVCekl2SHdTYUhiYk41UlVVMUJGLVd1Z3FzcU9zZnMzRFdNR01jdjB5b0NIT3ZZakFzNjB2M2RTaWtTTkF6b0x2Zw?oc=5",
+      "description": "'If there's movement': Commentator points out Babar Azam's glaring weakness as Pakistan star gets dismissed cheaply in ILT20 game Yahoo Sports",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Mon, 07 Dec 2026 05:26:00 GMT",
       "photo": ""
     },
     {
@@ -232,39 +239,57 @@
       "photo": ""
     },
     {
-      "title": "جناح گراؤنڈ واقعے کو سیاسی حملہ قرار دینے والی ویڈیو وائرل کرنے والا شہری گرفتار",
-      "link": "https://www.express.pk/story/2848155/citizen-arrested-for-circulating-a-video-that-labeled-the-jinnah-ground-incident-a-political-attack-2848155",
-      "description": "تنازعے کے دوران ایک شخص چھری کے وار سے زخمی بھی ہوا تھا",
+      "title": "پرتھ ٹیسٹ: آسٹریلوی ٹیم کو ہوم گراؤنڈ پر شائقین کی مخالفت کا خدشہ",
+      "link": "https://www.express.pk/story/2848186/i-hope-it-doesnt-happen-head-on-australia-potentially-getting-booed-in-perth-2848186",
+      "description": "ہیڈ نے شائقین سے اپیل کی کہ ٹیم کی حوصلہ افزائی کریں اور ممکنہ ڈیبیو کرنے والے کوری روچولی کیلیے مثبت ماحول فراہم کریں",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 06 Dec 26 16:25:56 +0000",
+      "date": "Mon, 07 Dec 26 05:19:11 +0500",
       "photo": ""
     },
     {
-      "title": "چکوال کا مدن موہن",
-      "link": "https://www.express.pk/story/2848154/chakwal-ka-madan-mohan-2848154",
-      "description": "ممبئی میں بہت بڑا موسیقی کا فیسٹیول ہو رہا تھا۔ سیکڑوں بندوں پر مشتمل آرکسٹرا ریہرسل کر رہا تھا۔",
+      "title": "راولاکوٹ؛ پولیس چیک پوسٹ پر فائرنگ، فیڈرل کانسٹیبلری کا سپاہی زخمی، ایک شرپسند گرفتار",
+      "link": "https://www.express.pk/story/2848183/rawalakot-police-checkpost-attacked-federal-constabulary-soldier-injured-one-suspect-arrested-2848183",
+      "description": "گرفتار شرپسند کے قبضے سے دو دستی بم سمیت ایک خود ساختہ بارودی مواد بھی برآمد کر لیے گئے ہیں",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 06 Dec 26 21:14:23 +0500",
+      "date": "Mon, 07 Dec 26 00:03:29 +0000",
       "photo": ""
     },
     {
-      "title": "چین دنیا کی سب سے بڑی عسکری طاقت بن گیا",
-      "link": "https://www.express.pk/story/2848151/china-has-become-the-worlds-largest-military-power-2848151",
-      "description": "امریکا کے مقابلے میں چین کے پاس نہ صرف تعداد میں زیادہ اسلحہ ہے بلکہ وہ زیادہ معیاری بھی",
+      "title": "نیٹ فلکس سیریز میں ماہرہ خان کا فیشن بھی ہٹ، 12 دلکش روپ دیکھیں",
+      "link": "https://www.express.pk/story/2848182/mahira-khans-fashion-in-the-netflix-series-is-also-a-hit-take-a-look-at-12-stunning-looks-2848182",
+      "description": "سیریز میں راحت کا کردار نبھانے والی ماہرہ خان کے 12 دلکش لکس پر ایک نظر ڈالتے ہیں۔",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 06 Dec 26 16:03:45 +0000",
+      "date": "Mon, 07 Dec 26 05:00:18 +0500",
       "photo": ""
     },
     {
-      "title": "شاہین آفریدی کا ورلڈ کپ 2027 تک لیگ کرکٹ سے دور رہنے کا فیصلہ",
-      "link": "https://www.express.pk/story/2848142/shaheen-afridi-decides-to-stay-away-from-league-cricket-until-the-2027-world-cup-2848142",
-      "description": "بڑے بھائی اور سابق کپتان شاہد آفریدی نے فرسٹ کلاس کرکٹ کھیلنے اور بولنگ پر محنت کرنے کا مشورہ دیا تھا، شاہین",
+      "title": "ای او بی آئی کیس میں ملزمان کی بریت کیخلاف اپیل سننے والا اسلام آباد ہائیکورٹ کا بینچ ٹوٹ گیا",
+      "link": "https://www.express.pk/story/2848179/eobi-case-islamabad-high-court-2848179",
+      "description": "جسٹس شارخ ارجمند نے نیا بنچ تشکیل دینے کے لیے فائل چیف جسٹس کو بھجوا دی",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 06 Dec 26 20:20:34 +0500",
+      "date": "Mon, 07 Dec 26 04:53:19 +0500",
+      "photo": ""
+    },
+    {
+      "title": "امیت شاہ کا بھارتی پارلیمنٹ میں مسلمانوں کی مذہبی شناخت اور شریعت پرحملہ",
+      "link": "https://www.express.pk/story/2848180/amit-shah-attacks-the-religious-identity-of-muslims-and-sharia-law-in-the-indian-parliament-2848180",
+      "description": "بھارتی وزیرداخلہ نے پارلیمنٹ میں مسلم مذہبی رہنماؤں کیخلاف توہین آمیززبان استعمال کرکے مذہبی جذبات کی توہین کی",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Mon, 07 Dec 26 04:54:04 +0500",
+      "photo": ""
+    },
+    {
+      "title": "ایرانی خواتین کو موٹر سائیکل چلانے کے لیے لائسنس دینے کا فیصلہ",
+      "link": "https://www.express.pk/story/2848163/decision-to-grant-motorcycle-licenses-to-iranian-women-2848163",
+      "description": "حالیہ برسوں میں ایرانی خواتین میں موٹر سائیکل چلانے کا رجحان بڑھا ہے",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Mon, 07 Dec 26 01:35:26 +0500",
       "photo": ""
     },
     {
@@ -277,31 +302,13 @@
       "photo": ""
     },
     {
-      "title": "حوثیوں نے سعودی عرب کے الفیصلیہ ٹاور پر حملے کی ذمہ داری قبول کرلی، مزید حملوں کی دھمکی",
-      "link": "https://www.express.pk/story/2848138/houthi-accept-responsibility-to-attack-tower-in-riyadh-2848138",
-      "description": "سعودی اتحادی فوج کے ترجمان میجر جنرل ترکی المالکی نے کہا کہ ریاض میں ایک دفتری عمارت کو پروجیکٹائل سے نشانہ بنایا گیا",
-      "source": "Express Urdu",
+      "title": "ریکوڈک حملے کی آنکھوں دیکھی کہانی، زخمی ہونے والے تین ڈرائیوروں کی زبانی",
+      "link": "https://www.bbc.com/urdu/articles/cm0rkx8kxx5jo?at_medium=RSS&at_campaign=rss",
+      "description": "ریکوڈک کان کنی منصوبے پر ہونے والے حملے میں زخمی ہونے والے تین افراد کو علاج کے لیے کوئٹہ کے ٹراما سینٹر منتقل کیا گیا ہے۔ ان میں دو آئل ٹینکر ڈرائیور اور ایک کرین ڈرائیور شامل ہیں، جنھوں نے حملے کے دوران پیش آنے والے لمحات کو انتہائی خوفناک قرار دیا۔",
+      "source": "BBC Urdu",
       "cat": "Middle East",
-      "date": "Sun, 06 Dec 26 14:53:29 +0000",
-      "photo": ""
-    },
-    {
-      "title": "ایران کی جانب سے ریکو ڈک حملے کی شدید مذمت، پاکستان سے اظہار یکجہتی",
-      "link": "https://www.express.pk/story/2848131/iran-strongly-condemns-the-attack-on-reko-diq-and-expresses-solidarity-with-pakistan-2848131",
-      "description": "دہشت گردی میں ملوث عناصر، منصوبہ سازوں، معاونین اور مالی معاونت کرنے والوں کو انصاف کے کٹہرے میں لایا جائے، ایران",
-      "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Sun, 06 Dec 26 13:04:57 +0000",
-      "photo": ""
-    },
-    {
-      "title": "ایران نے امریکا کا ایک اور جاسوس ڈرون پکڑلیا؛ مجموعی تعداد 10 ہوگئی",
-      "link": "https://www.express.pk/story/2848128/iran-capsized-us-spy-drone-in-island-2848128",
-      "description": "ایرانی بحریہ کے متعلقہ یونٹ کے ہاتھوں قبضے میں لیا جانے والا پانچواں جبکہ آبنائے ہرمز میں مجموعی طور پر دسواں امریکی ڈرون ہے",
-      "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Sun, 06 Dec 26 12:17:00 +0000",
-      "photo": ""
+      "date": "Mon, 07 Dec 2026 02:58:19 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56e4/live/a6cbd280-f196-11f1-b689-afaf8beccd4b.jpg"
     },
     {
       "title": "سات بار آسمانی بجلی کا نشانہ بننے والا شخص، جو ہر بار بچ گیا",
@@ -345,7 +352,7 @@
     },
     {
       "source": "BBC World",
-      "added": 34,
+      "added": 35,
       "ok": true
     },
     {
@@ -371,7 +378,7 @@
     },
     {
       "source": "Pakistan Crime",
-      "added": 34,
+      "added": 33,
       "ok": true
     }
   ]
