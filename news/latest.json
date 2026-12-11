@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T17:39:57.681824+00:00",
-  "count": 33,
+  "generated_at": "2026-12-11T08:50:56.111493+00:00",
+  "count": 35,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,26 +11,60 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {
-    "Strange": 2
-  },
+  "shortages": {},
   "items": [
     {
-      "title": "آغا خان یونیورسٹی اور اسپتال قومی اثاثہ ہیں، سرکاری و نجی اداروں میں تعاون بڑھانا ہوگا، وزیراعظم",
-      "link": "https://www.express.pk/story/2848837/aga-khan-university-and-hospital-are-a-national-asset-cooperation-between-public-and-private-institutions-must-be-enhanced-says-the-prime-minister-2848837",
-      "description": "شہباز شریف کا آغا خان یونیورسٹی کے پاکستان میں معاشی اثرات سے متعلق رپورٹ کے اجرا کی تقریب سے خطاب",
+      "title": "مریم نواز کی کارکردگی سے عوام خوش اور مطمئن ہیں، انکی مقبولیت کا گراف اوپر جارہا ہے، عظمیٰ بخاری",
+      "link": "https://www.express.pk/story/2848953/punjab-info-minister-uzma-bukhari-2848953",
+      "description": "پنجاب میں شفافیت اور عوامی سہولت کے فروغ کے لیے عملی اقدامات کیے گئے ہیں، صوبائی وزیر اطلاعات",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 10 Dec 26 10:31:31 +0000",
+      "date": "Fri, 11 Dec 26 03:14:03 +0000",
       "photo": ""
     },
     {
-      "title": "میر رضا کیس، والدین کا ڈی آئی جی ویسٹ کو خط، تفتیشی افسر کو جے آئی ٹی سے ہٹانے کا مطالبہ",
-      "link": "https://www.express.pk/story/2848813/mir-raza-case-parents-write-to-dig-west-demand-removal-of-the-investigating-officer-from-the-jit-2848813",
-      "description": "خط میں جے آئی ٹی کے اجلاسوں میں پاکستان رینجرز کے نامزد رکن کی مسلسل عدم شرکت پر بھی تشویش کا اظہار کیا گیا",
+      "title": "خیبرپختونخوا میں بارشوں اور برفباری، گھروں کی چھتیں اور دیواریں گرنے سے 2 افراد جاں بحق",
+      "link": "https://www.express.pk/story/2848949/khyber-pakhtunkhwa-two-killed-as-heavy-rains-and-snowfall-cause-roofs-and-walls-to-collapse-2848949",
+      "description": "تیز بارشوں اور فلیش فلڈ کے باعث 2 مکانات کو جزوی جبکہ ایک گھر کو مکمل نقصان پہنچا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 10 Dec 26 07:29:28 +0000",
+      "date": "Fri, 11 Dec 26 02:52:59 +0000",
+      "photo": ""
+    },
+    {
+      "title": "2002 میں نیک لوگوں نے گرین بیلٹ کی غیرقانونی لیز دی، میں قبضہ چھڑانے کی کوشش کررہا ہوں، میئر کراچی",
+      "link": "https://www.express.pk/story/2848948/mayor-karachi-murtaza-wahab-2848948",
+      "description": "اس شہر میں بدقسمتی کیساتھ پچھلے کئی سالوں سے کمال ہوتا رہا جس کی وجہ سے آج مشکلات کا سامنا ہے، مرتضیٰ وہاب",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Fri, 11 Dec 26 02:51:41 +0000",
+      "photo": ""
+    },
+    {
+      "title": "لاہور ہائیکورٹ نے فرح گوگی کی والدہ کی ایف آئی اے طلبی کیخلاف درخواست نمٹادی",
+      "link": "https://www.express.pk/story/2848946/farah-gogi-bushra-khan-fia-summons-petition-2848946",
+      "description": "بیٹی کے مالی لین دین یا مبینہ بدعنوانیوں سے کوئی تعلق نہیں، بشریٰ خان کا موقف",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Fri, 11 Dec 26 02:33:22 +0000",
+      "photo": ""
+    },
+    {
+      "title": "لاہور ہائیکورٹ کا ریٹائرڈ ملازم کو پنشن کی یک مشت رقم کی ادائیگی سے متعلق اہم فیصلہ",
+      "link": "https://www.express.pk/story/2848929/lahore-high-courts-significant-ruling-regarding-the-payment-of-a-lump-sum-pension-amount-to-a-retired-employee-2848929",
+      "description": "عدالت نے 28 جون 2025 کا خط غیر قانونی قرار دے کر بقایا جات کی ادائیگی کا حکم دے دیا",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Fri, 11 Dec 26 01:47:38 +0000",
+      "photo": ""
+    },
+    {
+      "title": "لاہور ہائیکورٹ: پنجاب لوکل گورنمنٹ ایکٹ 2025 کے خلاف درخواست پر حکومت سے جواب طلب",
+      "link": "https://www.express.pk/story/2848928/lhc-local-government-act-2025-2848928",
+      "description": "پنجاب حکومت، الیکشن کمیشن اور سیکرٹری لوکل گورنمنٹ کو نوٹس جاری، تین ہفتوں میں جواب جمع کرانے کا حکم",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Fri, 11 Dec 26 06:41:17 +0500",
       "photo": ""
     },
     {
@@ -43,24 +77,6 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3eaa/live/26acb600-f475-11f1-a84a-317f12e8f123.jpg"
     },
     {
-      "title": "جب جسٹن بیبر نے پاکستانی برانڈ ’راستہ‘ کو قرضوں کے بوجھ سے نکالا",
-      "link": "https://www.bbc.com/urdu/articles/cq70250nw62go?at_medium=RSS&at_campaign=rss",
-      "description": "جب ایک دن زین احمد سو کر اٹھے تو انھیں ای میل سے پتا چلا کہ ان کے فیشن برینڈ کی کلیکشن سے ایک پنک رنگ کی ٹی شرٹ کسی اور نے نہیں بلکہ معروف گلوکار جسٹن بیبر نے پہن رکھی ہے۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Thu, 10 Dec 2026 10:27:44 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2412/live/79dc2640-f483-11f1-aca7-67635249aad1.png"
-    },
-    {
-      "title": "چینی ایئر شو میں ایئر چیف مارشل ظہیر احمد بابر سدھو کی شرکت اور سٹیلتھ جے 35 اے: ’کیا پاکستان کو یہ طیارے ملنے والے ہیں؟‘",
-      "link": "https://www.bbc.com/urdu/articles/crwy82zg9x7no?at_medium=RSS&at_campaign=rss",
-      "description": "فضائیہ کی جانب سے پاکستان ایئر فورس کے سربراہ کی جے 35 اے کے ساتھ تصویر کی تصدیق نہیں کی گئی۔ اس کے باوجود سوشل میڈیا پر وائرل تصویر کے ساتھ کئی مبصرین اس حوالے سے قیاس آرائی کر رہے ہیں کہ آیا یہ جنگی طیارہ پاکستان کو ملنے جا رہا ہے۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Thu, 10 Dec 2026 04:52:52 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3c87/live/2110d720-f40d-11f1-abaf-753369063a0b.jpg"
-    },
-    {
       "title": "’حملہ آوروں نے واٹس ایپ پر ویڈیو بھیجی‘: ریکوڈک میں مارے جانے والے غیر ملکیوں کے اہل خانہ نے کیا بتایا؟",
       "link": "https://www.bbc.com/urdu/articles/c3dx1zegeek0o?at_medium=RSS&at_campaign=rss",
       "description": "جب حملہ آوروں نے بلوچستان کے علاقے ریکوڈک میں کان کُنی کے منصوبے پر حملہ کیا تو جنوبی افریقہ سے تعلق رکھنے والے سپلائی چین مینیجر ہوان اینسلن ایک جگہ چھپ گئے تھے۔ ان کے بھائی برینڈن اینسلن کا کہنا ہے کہ ہوان واٹس ایپ پر اپنے والد سے بات کر رہے تھے اور اسی وقت خاندان کو پہلی بار احساس ہوا کہ کچھ گڑبڑ ہے۔",
@@ -70,67 +86,58 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/549c/live/36d30500-f323-11f1-b94d-ad6c8e568ee6.jpg"
     },
     {
-      "title": "Pakistan, Bangladesh pull out of Track Asia Cup II; Maldives, Philippines join 12-nation field - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOM2ZZSnA2VnQ3VnA0RG1EVDMtZVpkRXpHdHFoYVI5NWtvOENfd0phMDVyWGxXakV1aUxKLVR1b2w3WmQ2ZlZJcGN3WWN1WlZPZm9qemtlZzJOdDAwVnBnVUNjTEFLRnBhZ2N3cUE0b1VCNWxVV01KQTdWZ1ZYQXJaMHVzNlVtU05QRUl5blJoTVhrWEhFc1I4T0NRQTR4dHFORUthOEI1dWtTR2s2VjRCbHlpaFBPaDctR2h5RFY2SHQ0a1V6dnJyaUJWVUZEWlRIbFpYcHd6enZiRTVSZVhzZHV30gHoAUFVX3lxTE1scTV4MzU2MHo1Uko1d3FONWt1UGQwb19Lc0pmZGVpYlZCUzNreWJwZzZkeGdaME9OaWo1Vlg2QUhXM0VLX0oySUZpN05OZ2pObHByV0FJSDQtWENiZ0Q0dVB1TmdBc1d2RDlZaUZuTWdFeEpGeXU5ZDBwUUdNV0FVbW5iSWJiY0lqa3h0M0ROQkRMVTdLWU9lLWRjWWVvX2lFdzVzV182aDRHZTBOX2wzeUdqRXd0dGpsN3dGNFU0UGRqUHQyeVpMeTZ2SURPWnFnYS1UTjFrNWtlSnZEaHV3QS1ZSmxYMVc?oc=5",
-      "description": "Pakistan, Bangladesh pull out of Track Asia Cup II; Maldives, Philippines join 12-nation field ANI News",
+      "title": "Hammad Asif reflects on impressive Pakistan U-19 debut - Business Recorder",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORjNBRjlBcUdabVFkUGNYR3VKZTZrSEhoWjQ3dllBZlhnZHBscU1ndGlnWjlIMHYtOUJEVDlIZ0tjVkhRUHhZd05JQllIWUdWbEJNY0xVSkM3RGh6elVDOVoxMmw2WmlqYk1fTTdHRGYzaHd6WlBXLTQyd0I5cnpvTmVWM2doemxld2c1VjhBeFZUeFByM05VNXBR0gFWQVVfeXFMT010QWFNUDdWZUFIT2tfenAwdnFkU0c3X3IzZGc4LTBBWjFJZ0dBXzdncXFXTzE0VXl5MUVUM0lZMFpMSURCS0E5V3hlSVZGZGtXZUxMSkE?oc=5",
+      "description": "Hammad Asif reflects on impressive Pakistan U-19 debut Business Recorder",
       "source": "Sports Pakistan",
       "cat": "National",
-      "date": "Thu, 10 Dec 2026 07:48:00 GMT",
+      "date": "Fri, 11 Dec 2026 01:56:13 GMT",
       "photo": ""
     },
     {
-      "title": "Pakistan, Bangladesh pull out of Track Asia Cup II cycling event in New Delhi - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQVl1Nnd2dm9OZjg2ZlZyNFNNODUwUTZUWUxPQ1hmNFF4WlVyYkRyOF9yVFctcWo0VkloV3BPa2FILVlXYnN4LXNIWXgtTEQ0RHpsSHM4akloWlVPcnRnRGlOYVYtVVRTblRtTFZDSlY2ZjJFZzJ5STdKRGYyRi1mbTQ3bGY1UDZ3OU1yM3g2YW44MzRaSXg1MTJnanIxakdtRjNkNVRPMDJiNHk4YkV0UXNmLUFtNThRalFvZ3FlcG14bnYtQWlPa2hQSlpiRkFlU0tNbjZ3d2JMeDB2YURjSUFwNTk2TmR1SU9SRFFkVTh2M3d1a09v0gH8AUFVX3lxTFAtYTFqTmIzYUp5VXNocUZtaVpFdUkweGZiTlh3ZFdtWFV1bnUwTC0tQU5YRTNiRzdYaGdaTXdrcnlsZ2FuaEVNYjl3QVN4ME5fY0tpY1BKQnNFNVMwek1nMWk2WXlBMFI3cEFNSWl6WldvNWZxcDlsT3ktOUhfSENpUnBudFUxLWFMQmhEMXBWaVlnbFFwU2FPcFpFQVR0aW1ZX3lWUS1oT2tITlVaN0NiTERyLWxYSEpPVExNSTNBY0NjWThBaUo5RjdOeENvV3VaTW50SG5RME02TEVlUm5uNkJKakFtaFUyT2ZwV3JTajdQSDY3TFljWGVlSg?oc=5",
-      "description": "Pakistan, Bangladesh pull out of Track Asia Cup II cycling event in New Delhi The Times of India",
+      "title": "Pakistan, Bangladesh Withdraw from Track Asia Cup II in Delhi, Maldives and Philippines Join - The Sentinel - of this Land, for its People",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLVpnSXZoaThsNGtsN1ZqNkdQNG8tdC1pOGl0NjlJR05rTml1RGZDVjdwdVNiUzEtSHhFM1B5c3BqTXBsTmx5Ym5RTVdBS3VNX0VKai1scEpXX1FmaUFvYVhYZm5GR2FqZjBQUC1uaHBvZG1HNmhYSW9YWkIyRkVGQ1Rrd0Z6MDVNSXhRNHUySDBMR0k4NHM5ZUtiNHQ5c0RIUm44ckRlcmhBWFNNRmpzUEpDVExDWU1iOWF0Q2pibmgwWUR6RFE5SE1YOTXSAdoBQVVfeXFMTTAwdjZKRkxUOENTdi1rT1lGaXZrbkdHdm1oVW9xOERHdmJlYWwzV3lOQkVKX1RMTWU5blkxb2QtVmJRVDk4aHRGLVNmcXpOLVNGWnFtTDVuN0lyekZSMGhBdlE5TTV3eG1tNFVXTmZ3aWYtSmdfbHBiXzRCVUFrenVwSmhsTk9kTXhQTG9VV2tkVkpIcTBMVVBRZTFhcHBUVXRUR2tEXzRNdExnLU9Nby01XzBaTVFQT05hMFN4MEVWTGpjNG12VHFjUEl1YnF6b2N3VWhQeWdlMVE?oc=5",
+      "description": "Pakistan, Bangladesh Withdraw from Track Asia Cup II in Delhi, Maldives and Philippines Join The Sentinel - of this Land, for its People",
       "source": "Sports Pakistan",
       "cat": "National",
-      "date": "Thu, 10 Dec 2026 08:04:00 GMT",
+      "date": "Fri, 11 Dec 2026 04:58:11 GMT",
       "photo": ""
     },
     {
-      "title": "Claxton credits preparation for victory over Pakistan - Jamaica Gleaner",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenVUNzNhWXNHTC1tcHBvSnpia2o2aEl5Skk1ZzN2UzdfSFRHejdtOGk3Q1BvUWdQNDAyejRQbzZGN0tZaEk0RXdxVTFVLVcxQnpIRlZ0M2tXUHZ0ZkJmM2hoMDRGVW5zOXRHR0NmcFhOYmVFajg0cXJXZ0tiZTBmaXd3cmRtY0VLVWhkTGphTlJMMGRMUGU4SzY1S0JraW9femc?oc=5",
-      "description": "Claxton credits preparation for victory over Pakistan Jamaica Gleaner",
-      "source": "Sports Pakistan",
-      "cat": "National",
-      "date": "Thu, 10 Dec 2026 06:10:06 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Pakistan And Bangladesh Withdraw From Track Asia Cup II In New Delhi; Replacements Announced - News18",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQTRNVUl4cXZJaFN2RVU2STVyZzdNLTNjZXBnenY2Q1kzTlVhaGxxSXU1NTVqeFpPWnBOa0xiWnN4X3JiTFBaclBZQWdQd3dmbHZVTGt0WnpBSEFjb2ZKZGRxUVlQSWt3RjVvWFJRTDFoYkprUWZTaENrNk9LZ25wWlhpUmh2anFMNi01ZC1odGJSdUR5a08zMkFGQnV2VmlTWUlEaGNtbTh1TkVxenlManVyMnMyS0ZxdlllMWJTTzBWSUNrdE1mdlJxSlRYZjI5WHNJZmlvLXBPeWF1VkFJVVVKemFlTTE20gHuAUFVX3lxTFBKLW5MejgwSGZUMFdSWFR0YTBIUmZaVWZoUGdQbWxlenFENmJZMktfai1odTkwMWF6TFlXNWtacktJblRPQjc0cmZEakljXzh1YmN5RU5abkxCMUlvX1IxeWZ5WWpuN2QyWFJCaGFRek44cVJoZlFOS0RpUHRweEh5RU1wemNkTUpmWk5NNXZhX2NRN0NLRlRtU2RwOUxHaEsteDRtNlBHeUdGOFAteDhjNFFQS1ZTa3dLNldHWUhMYlBMSExKeFdienhKOWJGY1BZY2VPQjd3QkRDTDJMTURMdjlsM3NpZEFzMkg0OWc?oc=5",
-      "description": "Pakistan And Bangladesh Withdraw From Track Asia Cup II In New Delhi; Replacements Announced News18",
-      "source": "Sports Pakistan",
-      "cat": "National",
-      "date": "Thu, 10 Dec 2026 08:38:50 GMT",
-      "photo": ""
-    },
-    {
-      "title": "جیٹ فیول کی بڑھتی قیمت؛ پاکستان سمیت دنیا بھر میں فضائی آپریشن محدود، کئی ایئرلائنز دیوالیہ",
-      "link": "https://www.express.pk/story/2848805/rising-jet-fuel-prices-air-operations-restricted-worldwide-including-in-pakistan-many-airlines-bankrupt-2848805",
-      "description": "سب سے زیادہ مشرقی وسطیٰ کا روٹ متاثر ہوا جہاں یومیہ ساڑے چار سو سے پانچ سو تک پروازوں کی آمد و رفت میں کمی ہوئی",
+      "title": "پاک افغان سرحد بندش سے ملکی برآمدات میں ایک ارب 30 کروڑ ڈالر سے زائد کی کمی",
+      "link": "https://www.express.pk/story/2848952/pakistans-exports-decline-by-over-13-billion-due-to-pak-afghan-border-closure-2848952",
+      "description": "سرحد کی بندش سے کے پی کے اور بلوچستان کی برآمدات پر مبنی صنعتیں متاثر ہوئی ہیں، وزارت تجارت کا سینیٹ میں تحریری جواب",
       "source": "Express Urdu",
       "cat": "Economy",
-      "date": "Thu, 10 Dec 26 06:28:04 +0000",
+      "date": "Fri, 11 Dec 26 03:03:05 +0000",
       "photo": ""
     },
     {
-      "title": "Press Release – Islamabad Conclave 2026 – Working Session IV: “Pakistan’s Geoeconomic Strategy: Leveraging Trade, Investment and Economic Partnerships” December 10, 2026 - Institute of Strategic Studies Islamabad (ISSI)",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMUdmQm90SnNkVU82amhyM3lybkVmWThBYnNWb3RSUk9tcWNhMzRtSWE5UWZVdmlMeHhPeVFSbFdTcFJta2NGYmxMSlFYQkJqOEgyN1hjMUQ4eFFVS2M4SG1Rc0xfLXE3YURyNmZxbXZ4SmxIVEtJM0FzeFhIdmNDRENFTGlyRTZpUk9IQVhfVi1FdUVBZVhVeko3Qy1UM1p2WEljc1YtdTZncGtNc2I0TkFpT3NSdzB5NURHRmJJeFFFckItTDlOWWZZWGJ5dDFoaFdwdnUweGNfOVRiN2ZvTDR1cWdseUZVUkxVTFo1OHc3UWhYajdvRFJ0T245UFhSZVp4ZW9YVk9Ddw?oc=5",
-      "description": "Press Release – Islamabad Conclave 2026 – Working Session IV: “Pakistan’s Geoeconomic Strategy: Leveraging Trade, Investment and Economic Partnerships” December 10, 2026 Institute of Strategic Studies Islamabad (ISSI)",
-      "source": "Pakistan Economy",
+      "title": "سندھ حکومت کا گنے کے کاشتکاروں کے لیے بڑا اعلان، فی من قیمت مقرر",
+      "link": "https://www.express.pk/story/2848947/sindh-government-announces-sugarcane-support-price-for-farmers-2848947",
+      "description": "گنے کی نئی قیمت کرشنگ سیزن 2026-27 کے لیے مقرر کی گئی ہے",
+      "source": "Express Urdu",
       "cat": "Economy",
-      "date": "Thu, 10 Dec 2026 09:58:18 GMT",
+      "date": "Fri, 11 Dec 26 02:40:11 +0000",
       "photo": ""
     },
     {
-      "title": "DPM Dar says Pakistan turned global uncertainty into opening for economic strengthening, regional peace - | Associated Press Of Pakistan",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSFlGYWhpR2steTlnYmtIemVFd0JQM2x1Z09YUlMzRlNJSjBVTi1YcndXN3VNOUVqNm9yMW5oOHcxbVlCeUwyWmVsdGpKcGRLZS1nYUFJejlvNjNtQ3NIamJIdTlHY1h5bUlabVNoYnRvSjNzTDRxZ3dUVzJYRXBCTWpnTUdUdGhMSDRhZnl5UWVpWm9zOVFLVUl6MUJ1T2hfNmphMzdfSlJpY2I2NzFSU0FhV3hRRFdVdl9nZDh6THdpTEg5MjBrSmZSOEp0dnBy?oc=5",
-      "description": "DPM Dar says Pakistan turned global uncertainty into opening for economic strengthening, regional peace | Associated Press Of Pakistan",
-      "source": "Pakistan Economy",
+      "title": "پاکستان ریلویز نے 20 کروڑ روپے مالیت کا بلاک انسٹرومنٹ صرف 15 لاکھ میں تیار کر لیا",
+      "link": "https://www.express.pk/story/2848935/pakistan-railways-has-manufactured-a-block-instrument-worth-200-million-rupees-for-just-15-million-rupees-2848935",
+      "description": "بلاک انسٹرومنٹ مقامی طور پر تیار کر لیادرآمد کرنے پر ایک انسٹرومنٹ کی لاگت 20 کروڑ روپے تک آتی تھی",
+      "source": "Express Urdu",
       "cat": "Economy",
-      "date": "Thu, 10 Dec 2026 14:11:48 GMT",
+      "date": "Fri, 11 Dec 26 02:07:03 +0000",
       "photo": ""
+    },
+    {
+      "title": "بینک آف خیبر پر سائبر حملہ اور صارفین کی تشویش: کیا پاکستانی بینک کسی بڑے سائبر حملے سے نمٹنے کے لیے تیار ہیں؟",
+      "link": "https://www.bbc.com/urdu/articles/ckx28184pp7yo?at_medium=RSS&at_campaign=rss",
+      "description": "بینک آف خیبر کے سکیورٹی نظام میں مشکوک سرگرمیوں کی نشاندہی کے بعد ڈیجیٹل بینکنگ سروسز عارضی طور پر معطل کر دی گئی ہیں، جس سے پنشنرز اور دیگر صارفین پریشان ہیں۔ بینک حکام کا کہنا ہے کہ کوئی بڑا نقصان نہیں ہوا، جبکہ 30 کروڑ روپے کے نقصان کی اطلاعات کی بھی تردید کی گئی ہے۔ تاہم ممکنہ مالی نقصان اور واقعے کی نوعیت کا تعین فرانزک آڈٹ کے بعد ہی ہو سکے گا۔",
+      "source": "BBC Urdu",
+      "cat": "Economy",
+      "date": "Fri, 11 Dec 2026 06:43:45 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4cc5/live/0f5c1200-f535-11f1-805c-df6553c0148b.jpg"
     },
     {
       "title": "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK",
@@ -138,43 +145,16 @@
       "description": "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership Arab News PK",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Thu, 10 Dec 2026 12:16:34 GMT",
+      "date": "Fri, 11 Dec 2026 01:05:56 GMT",
       "photo": ""
     },
     {
-      "title": "Pakistan's economic woes deepen as consumer confidence falls further, 83 per cent say country on wrong track - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWXFqVks4VXYydEZvb0Zmc1Q3OUdwQXFmcTVHczdLcG9iS3hfYmU3UUlKWVZLMnBEa1lUdHZKTXZuc2FuVm0tMjhVN2h3VXlLTzNvSExnRWhsWUd2YVBBbzZqUWs2Zk4zYmpVb2ZORzZuaEN1Y01GQjljTV85UDcxa3RSWlBEQi00dy15Y19nXy1yYXgtbGE2WG8xNmhwNjdwQl9GWFNCaF9leVpzSWl3aGlvay1ISVp6NGVhSlp4QTdHR055QnRLblZHbDUzb1ZIYTVzNktHX1dYSzdfX1c1N2hZWWZ2b1RObEFSczZpUGQ3d9IB-AFBVV95cUxPSHJsREdMOVp0MlpTQWtmTURWbXlBalJuNnJ0UWJUckpHblhtSFktZ2lGa2s0Tm9EM0dSajJlN3l3dUhmSGZpSnZXV0RBWS03b0NRZVRHZ0ZKdWJTWkV6VC1XaWVRbEp4YTVVcE1EQjVxS3FkdEE5cnFHdnlRZVU3cUlSVzNoLWtKQV80cGp1a0JYMXh1cV82VGFOV1JJWXh1Y3A3dVdKMDlKUUNRZTdOMGhzWEhsNVNKb0dyRDIxd2JsbnIzTXlvczVDMkpPVE9ZSHMybm9XeExyNzRxVEtDd3I5aEptWUs0Zy1ZbkNHWllWYzhGNW1mcA?oc=5",
-      "description": "Pakistan's economic woes deepen as consumer confidence falls further, 83 per cent say country on wrong track ANI News",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Thu, 10 Dec 2026 08:10:00 GMT",
-      "photo": ""
-    },
-    {
-      "title": "وزیراعلیٰ اور اسپیکر کے پی اسمبلی زیر حراست ہیں، ضرورت پڑنے پر عدالت میں پیش کریں گے، گورنر کے پی",
-      "link": "https://www.express.pk/story/2848819/cm-kp-and-speaker-are-detain-will-produce-in-court-if-indeed-2848819",
-      "description": "مولانا فضل الرحمان اگر گرفتار ہوتے تو اسپیکر پروڈکشن آرڈر جاری کرتے، وہ ملتان میں اپنے گھر پر ہیں، گفتگو",
+      "title": "پشاور؛ 45 ہزار روپے کے تنازع پر شہری کا قتل، ملزم کو سزائے موت سنا دی گئی",
+      "link": "https://www.express.pk/story/2848925/peshawar-man-sentenced-to-death-for-murder-over-rs45000-dispute-2848925",
+      "description": "ملزم کو مقتول کے بھائی عاصم کو قتل کرنے کی کوشش میں پانچ سال قید بامشقت کی سزا بھی سنا دی گئی",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Thu, 10 Dec 26 07:51:45 +0000",
-      "photo": ""
-    },
-    {
-      "title": "کراچی: عمارت گرنے سے16افراد کی ہلاکت کیس: بلڈنگ مالکان 2 روزہ جسمانی ریمانڈ پر پولیس کے حوالے",
-      "link": "https://www.express.pk/story/2848812/karachi-case-of-16-deaths-in-building-collapse-building-owners-handed-over-to-police-on-2-day-physical-remand-2848812",
-      "description": "ملزمان کو ٹیپو سلطان تھانے میں درج مقدمے میں انٹروگیٹ کرنا ہے۔",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Thu, 10 Dec 26 07:29:19 +0000",
-      "photo": ""
-    },
-    {
-      "title": "کراچی؛ اٹلی جانے کے لیے غیر قانونی سفری راستہ اختیار کرنے والا پاکستانی مسافر گرفتار",
-      "link": "https://www.express.pk/story/2848806/karachi-pakistani-passenger-arrested-for-attempting-illegal-travel-to-italy-via-multiple-countries-2848806",
-      "description": "غیر قانونی سفر کا طے شدہ معاوضہ 30 لاکھ روپے تھا، جس میں سے 5 لاکھ روپے پیشگی ادا کیے جا چکے تھے",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Thu, 10 Dec 26 06:45:31 +0000",
+      "date": "Fri, 11 Dec 26 01:23:39 +0000",
       "photo": ""
     },
     {
@@ -196,21 +176,21 @@
       "photo": ""
     },
     {
-      "title": "پی سی بی کے سابق چیئرمین رمیز راجہ نے بابراعظم کی ناقص کارکردگی کی اصل وجہ بتا دی",
-      "link": "https://www.express.pk/story/2848839/former-pcb-chairman-ramiz-raja-has-revealed-the-real-reason-behind-babar-azams-poor-performance-2848839",
-      "description": "پاکستان میں کرکٹ کا نظام بہتر بنانے کی ضرورت ہے، رمیز راجہ",
-      "source": "Express Urdu",
-      "cat": "Sports",
-      "date": "Thu, 10 Dec 26 15:48:24 +0500",
+      "title": "Pakistan arrests suspect in international cybercrime case involving stolen US data - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYkFmMkN6cFNSZVAzWnZtTFBqVi1xMC1qYmtXcmdyU2lEWjRSTjNGTGZ5Sl9PR092bEZpV2tiQzFJSVFkcEhudmwyRXpUZjZZRzdON19mNVMxdnNkWDh6VUNZVG94Sjl3SkdWZ3hqQ1p1VEVmVVdWWkhRc2Q2YktVLXl4MU1JeFRaX3NHb0FkeHM5UmljM0Z6V0xHWTFocnlWSDdNcXVla3N3LTMyMFAwWUZHMmJRR0hQZllyWWdaR3k?oc=5",
+      "description": "Pakistan arrests suspect in international cybercrime case involving stolen US data Arab News PK",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Wed, 09 Dec 2026 10:47:10 GMT",
       "photo": ""
     },
     {
-      "title": "سندھ اوپن انٹرنیشنل اسکواش چیمپین شپ ملائشیا کے کھلاڑی نے جیت لی",
-      "link": "https://www.express.pk/story/2848821/sindh-open-international-squash-championship-2848821",
-      "description": "فائنل اور اختتامی تقریب میں وزیر بلدیات ناصر حسین شاہ مہمان خصوصی اور اسکواش لیجنڈ جہانگیر خان مہمان اعزازی تھے",
-      "source": "Express Urdu",
-      "cat": "Sports",
-      "date": "Thu, 10 Dec 26 13:00:23 +0500",
+      "title": "₹30-Lakh Arms Deal, Pakistan Link, Crypto Trail: What Mumbai Police Found In Anjali Verma Case - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcHl3VXZqT1ZZOHkwc3VrTDlGZTZqdDB3aW1OdzhtV2RRX0xYWmVJUXFfQU94ZEF5Rno0QTNFMklhSUtZU0JQa2ZaUERZNTd1aVdEUS1SZmxkd0hFX0xWa3FBdXpfbTNybnhmWkhFLV9rQWczNWI4bDBIZTVRNDNBX0JsTlFCNmtTQUZTMjl4Sjc0NkppWmt1MFV4emlZNWhUZS1FMkJCYzJJeV9FR0dIbkNFdXl0dkRHUjh4MWg1VUViTlBESE5CS0hMLTJvV3BzMEVtbWpmZlNOZlYzVllBQk8zOHpZMU50YXdCbTVHczFYb2dV0gH6AUFVX3lxTE05ckg1YlhSbkdTVWZ6ZWZLc0EzQnRWWTRpa29McjBwZ29reDFZdmdlUm1wdmdUU1ZfSUt3RjkyLV9XZVgtUUw4RTBMX2dfdGNlenRLS19qME1hYWVsbV9QN2hhUFR3bWVfYWtmZmdVX25Kck1qT2hZY29LV1ZqSlhRTldpcmJkeTNUNllqMGNFenNSREd6UVNaQXlGRlpvN3NRMnkweXhId1FVek5kaXBVZXlyRlFwRTQ2UXNzaHprNEdaRVBmUnAxR2ZCb2N3d3l6dWdjREtMbjRxZ29ZUWdzZWZvdnlxRVh6eHFfMGUyVXNCUXFBWGJPbGc?oc=5",
+      "description": "₹30-Lakh Arms Deal, Pakistan Link, Crypto Trail: What Mumbai Police Found In Anjali Verma Case The Times of India",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Thu, 10 Dec 2026 08:42:01 GMT",
       "photo": ""
     },
     {
@@ -232,85 +212,121 @@
       "photo": ""
     },
     {
-      "title": "'ICC and ACC are reaping the benefits': Ex-Pakistan captain on India-Pakistan bilateral deadlock - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYlFIdkx3bHRjSmtTZ1hHdVFjeHhtUDFGbFZ0Q0tTbGZxcHdkRHJhRzF3UGZMTmo1Q25PWTAxV2ZmOHlNVGw1VElyTTFiQ0tLTEIzTU1zZ2VHVlJPZlJvTUtKQjBDTkw0Ni1aWDlZeDRwNE9SOHZGaG5CLTMxUTFiY2JobHVRVTlVU18zcQ?oc=5",
-      "description": "'ICC and ACC are reaping the benefits': Ex-Pakistan captain on India-Pakistan bilateral deadlock Yahoo Sports",
+      "title": "Pakistan Super League Live Cricket Scores, News, Stats, Schedules, Results, Highlights, Photos, Videos - NDTV Sports",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9iN2NiYW1xU0xoQjd0Q1p5T0F3QTByN1ZjNkNGVjVsdVpTZHBFT2hMTnBhTDQ4czBDRGdFZ3ZuTk1JeEpwdTBvNl8xbUViU0Y2WnZjQjM3UE4?oc=5",
+      "description": "Pakistan Super League Live Cricket Scores, News, Stats, Schedules, Results, Highlights, Photos, Videos NDTV Sports",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Thu, 10 Dec 2026 16:12:00 GMT",
+      "date": "Fri, 11 Dec 2026 04:34:27 GMT",
       "photo": ""
     },
     {
-      "title": "پیٹرولیم مصنوعات کی قیمت میں 3 روپے تک کمی",
-      "link": "https://www.express.pk/story/2848847/petrolium-prices-announce-for-11-december-2026-2848847",
-      "description": "اوگرا نے 11 دسمبر کیلیے قیمتوں کے تعین کا نوٹی فکیشن جاری کردیا",
+      "title": "Fake Hockey Team? Pakistan FIA Probes Visa Racket In Karachi After Six Detained - Outlook India",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMVpUaUdzZi1id1hrQWN0ZzBuOHREZXpaeXp1R0xCakNlNElFaFB4YXNacC1YZmFoSFlvUTh6WEdONUEtQ0xMTFllU3Bjb2g4aHI4MGE3TXBqdTBlUl9iQTY3RlkzTWhKN25NYUgxVUdpZDhUS2ZueGs5Xzh5UUN3Zzl5WmZHd1JjcHhjR01fdUs3S1XSAaABQVVfeXFMTXpZdzdwWG9MNFJ0alN4R2VGU3dmV0Nma2p6dFN3TkpLaHNBTllZRHk5TDNmdENxTThSaEVhZXRFbHhXNWt2a2RzYW56Sm0zNkhINHh3bVRwZDUxZVEyTUlyZWk4R0JpYng0N3VIcG5JZzZWbnBfRmNkaXJFcjM0TkVxTFZ0RnhOZzN4RHo0ek1MdVZmMGJQUHRVZm1lSHFqVA?oc=5",
+      "description": "Fake Hockey Team? Pakistan FIA Probes Visa Racket In Karachi After Six Detained Outlook India",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Thu, 10 Dec 2026 11:13:38 GMT",
+      "photo": ""
+    },
+    {
+      "title": "What Most People Miss About The Fake Pakistan Hockey Team Vi - ИФЗ РАН",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NMHpqNmVyaTcwWkpFSEt2MkduMVotNEhGb2QwY0tJd2d1QXlvYjZRUmhDTGFCVnlfM2ZScHgxQmxYUUZ3NW51dGR1b3Rkbi1pZktFSGNHRTdmNDdqM2tlbm5oeW5jMXJCeGljM0RQNElrdlpGcnNoV01NZms?oc=5",
+      "description": "What Most People Miss About The Fake Pakistan Hockey Team Vi ИФЗ РАН",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Thu, 10 Dec 2026 18:55:23 GMT",
+      "photo": ""
+    },
+    {
+      "title": "غیر ملکی جہاز اور عملے کو تحویل میں لینے پر چیئرمین کے پی ٹی کو شوکاز نوٹس جاری",
+      "link": "https://www.express.pk/story/2848960/chairman-kpt-issued-show-cause-notice-over-detention-of-foreign-ship-and-crew-2848960",
+      "description": "جہاز کے عملے کا کوئی قصور نہیں، عملے کی سی مین بکس، پاسپورٹ سمیت دیگر دستاویزات تحویل میں لے لی گئی ہیں، درخواستگزار",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 10 Dec 26 11:50:47 +0000",
+      "date": "Fri, 11 Dec 26 03:27:29 +0000",
       "photo": ""
     },
     {
-      "title": "لیونل میسی ہیری پوٹر کی دنیا میں پہنچ گئے، ‘واموس‘ کا نعرہ لگادیا، ویڈیو وائرل",
-      "link": "https://www.express.pk/story/2848846/lionel-messi-arrives-in-the-world-of-harry-potter-chants-vamos-video-goes-viral-2848846",
-      "description": "لیونل میسی نے ہیری پوٹر فلم کی اس تشہیری مہم کا حصہ بننے پر خوشی کا اظہار کیا",
+      "title": "سپریم کورٹ نے 3600 گرام چرس کے ملزم زاہد شاہ کی ضمانت منظور کرلی",
+      "link": "https://www.express.pk/story/2848956/the-supreme-court-has-granted-bail-to-zahid-shah-an-accused-in-a-case-involving-3600-grams-of-charas-2848956",
+      "description": "ٹرینڈ بن گیا ادارے بندے کو اٹھاتے ہیں، کچھ نہ ملے تو پھر ایسے پرچے ڈال دیتے ہیں، ہوتی جسٹس نعیم اختر افغان",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 10 Dec 26 16:48:10 +0500",
+      "date": "Fri, 11 Dec 26 03:14:35 +0000",
       "photo": ""
     },
     {
-      "title": "مقامی ایل پی جی کے کوٹے کی نیلامی میڈیا کی موجودگی میں کروانے کا فیصلہ",
-      "link": "https://www.express.pk/story/2848845/decision-to-hold-auction-of-local-lpg-production-quota-in-presence-of-media-2848845",
-      "description": "بولی اور پیداوار کی رقم وزیراعظم فنڈز میں جمع کرائی جائے گی جس کو عوامی ریلیف کیلیے استعمال کیا جائے گا، اعلامیہ",
+      "title": "مارک زکربرگ کے گھر چوتھے بچے کی آمد متوقع، خوشخبری سنا دی",
+      "link": "https://www.express.pk/story/2848954/mark-zuckerberg-announces-the-expected-arrival-of-his-fourth-child-2848954",
+      "description": "چوتھے بچے کی آمد کے بعد مارک زکربرگ کا خاندان 6 افراد پر مشتمل ہو جائے گا۔",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 10 Dec 26 11:36:24 +0000",
+      "date": "Fri, 11 Dec 26 08:14:26 +0500",
       "photo": ""
     },
     {
-      "title": "کینیڈا میں مودی کو شرمندگی کا سامنا؛ وزیراعظم نے ملنے سے انکار کردیا",
-      "link": "https://www.express.pk/story/2848843/canada-pm-carney-skips-modi-toronto-rally-2848843",
-      "description": "بھارتی وزیراعظم مودی کینیڈا کے دورے پر پہنچے ہیں",
+      "title": "ہانیہ عامر نے اپنے منفرد فیشن پر اعتراض کرنے والوں کو جواب دے دیا",
+      "link": "https://www.express.pk/story/2848951/hania-aamir-has-responded-to-those-who-objected-to-her-unique-fashion-2848951",
+      "description": "اداکارہ نے کہا کہ ہر کسی کو اپنی رائے رکھنے اور اس کا اظہار کرنے کا حق ہے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 10 Dec 26 11:16:33 +0000",
+      "date": "Fri, 11 Dec 26 07:57:58 +0500",
       "photo": ""
     },
     {
-      "title": "کیا رجنی کانت بھارتی صدر بننے کی دوڑ میں شامل ہیں؟ اداکار کا ردعمل آگیا",
-      "link": "https://www.express.pk/story/2848844/is-rajinikanth-in-the-running-to-become-the-president-of-india-the-actor-has-responded-2848844",
-      "description": "رجنی کانت نے سوشل میڈیا پلیٹ فارم ایکس پر ان قیاس آرائیوں سے متعلق وضاحت کی ہے",
+      "title": "نئے اسرائیلی وزیر خارجہ کے عالمی رہنماؤں سے رابطے، جلد ملاقات کا عندیہ",
+      "link": "https://www.express.pk/story/2848963/israels-new-foreign-minister-holds-calls-with-us-eu-gulf-counterparts-2848963",
+      "description": "متحدہ عرب امارات کے وزیر خارجہ نے لاپیڈ کو عہدہ سنبھالنے پر مبارک باد دی",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 10 Dec 26 16:35:54 +0500",
+      "date": "Fri, 11 Dec 26 08:43:26 +0500",
       "photo": ""
     },
     {
-      "title": "فرانس کی حوثی حملوں کی مذمت، سعودی عرب کی حمایت کا اعلان",
-      "link": "https://www.express.pk/story/2848840/france-condemns-houthi-attacks-on-saudi-arabia-2848840",
-      "description": "حوثیوں کے شہری تنصیبات کو نشانہ بنانے والے حملے علاقائی امن و استحکام کے لیے خطرہ ہیں",
+      "title": "عراق میں جی ٹی اے 6 پر پابندی عائد، خلاف ورزی پر بھاری جرمانے کا اعلان",
+      "link": "https://www.express.pk/story/2848959/gta-6-banned-in-iraq-heavy-fines-announced-for-violations-2848959",
+      "description": "گیم میں تشدد، جرائم اور دیگر قابلِ اعتراض مواد شامل ہے جو معاشرے پر منفی اثرات مرتب کر سکتا ہے۔",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 10 Dec 26 11:15:50 +0000",
+      "date": "Fri, 11 Dec 26 08:23:34 +0500",
       "photo": ""
     },
     {
-      "title": "پاکستان اور بنگلادیش کا بھارت میں ہونیوالے ٹریک ایشیا کپ سے دستبرداری کا فیصلہ",
-      "link": "https://www.express.pk/story/2848831/pakistan-and-bangladesh-decide-to-withdraw-from-the-track-asia-cup-taking-place-in-india-2848831",
-      "description": "تین روزہ سائیکلنگ ایونٹ میں پاکستان اور بنگلا دیش کی جگہ مالدیپ اور فلپائن کو ایونٹ میں شامل کرلیا گیا",
+      "title": "عراقی کردستان کی زمین ایران کے خلاف استعمال نہیں ہونے دیں گے، حکام کی عباس عراقچی کو یقین دہانی",
+      "link": "https://www.express.pk/story/2848924/authorities-in-iraqi-kurdistan-have-given-assurances-that-their-territory-will-not-be-used-for-any-operations-against-iran-says-abbas-araghchi-2848924",
+      "description": "تہران عراق اور اس کے کردستان ریجن کے ساتھ سیاسی، اقتصادی اور ثقافتی تعلقات مزید مضبوط بنانا چاہتا ہے، عباس عراقچی",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 10 Dec 26 14:30:07 +0500",
+      "date": "Fri, 11 Dec 26 06:10:03 +0500",
       "photo": ""
     },
     {
-      "title": "ایران میں اسکول اور جامعات ایک ہفتے کیلیے بند رکھنے کا اعلان",
-      "link": "https://www.express.pk/story/2848826/iran-west-azerbaijan-schools-universities-closed-energy-crisis-2848826",
-      "description": "ایران میں گزشتہ روز ملک بھر میں عام تعطیل بھی کی گئی تھی",
+      "title": "ایران کے ساتھ شراکت داری کے دعوؤں کے پیچھے چھپی بھارت کی منافقانہ خارجہ پالیسی",
+      "link": "https://www.express.pk/story/2848923/indian-hypocrate-foreign-policy-for-iran-2848923",
+      "description": "مودی نے جنگ کے دوران ایران کے معاملے پر مکمل خاموشی اختیار کیے رکھی",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 10 Dec 26 14:15:35 +0500",
+      "date": "Fri, 11 Dec 26 06:09:32 +0500",
       "photo": ""
+    },
+    {
+      "title": "دو روزہ ٹیسٹ میچ سے صبر آزما ٹیسٹ میچ تک، پرتھ میں کرکٹ کا نیا منظرنامہ",
+      "link": "https://www.express.pk/story/2848950/australia-tested-by-test-cricket-in-the-slow-lane-2848950",
+      "description": "دلچسپ بات یہ ہے کہ گزشتہ سال اسی میدان پر کھیلا گیا ٹیسٹ میچ دوسرے روز ہی ختم ہوگیا تھا",
+      "source": "Express Urdu",
+      "cat": "Strange",
+      "date": "Fri, 11 Dec 26 07:54:55 +0500",
+      "photo": ""
+    },
+    {
+      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+      "source": "BBC World",
+      "cat": "Strange",
+      "date": "Fri, 11 Dec 2026 00:57:03 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4f5/live/e2048900-f4fc-11f1-8195-9b194497d3ab.jpg"
     }
   ],
   "sources": [
@@ -336,7 +352,7 @@
     },
     {
       "source": "BBC World",
-      "added": 35,
+      "added": 31,
       "ok": true
     },
     {
@@ -362,7 +378,7 @@
     },
     {
       "source": "Pakistan Crime",
-      "added": 34,
+      "added": 35,
       "ok": true
     }
   ]
