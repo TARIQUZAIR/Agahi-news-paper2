@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T17:41:18.044826+00:00",
-  "count": 33,
+  "generated_at": "2026-12-13T07:17:34.185073+00:00",
+  "count": 35,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,64 +11,8 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {
-    "Sports": 2
-  },
+  "shortages": {},
   "items": [
-    {
-      "title": "تقسیم ہند، مسلمان خاندان نے سکھ خاندان کو فسادات سے بچا کر پناہ دی، ڈاکٹر ترنجیت سنگھ",
-      "link": "https://www.express.pk/story/2849168/during-the-partition-of-india-a-muslim-family-saved-a-sikh-family-from-the-riots-and-provided-them-with-shelter-says-dr-taranjit-singh-2849168",
-      "description": "یہ واقعہ ڈاکٹر ترنجیت سنگھ بٹالیہ نے لاہور میں تھاپ کے 67ویں ٹاک کے دوران بیان کیا",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sat, 12 Dec 26 15:50:44 +0500",
-      "photo": ""
-    },
-    {
-      "title": "اوپن ڈیٹا انوینٹری کی عالمی درجہ بندی میں نمایاں پیشرفت، پاکستان کی پوزیشن میں 33 درجے بہتری",
-      "link": "https://www.express.pk/story/2849150/significant-progress-in-the-global-open-data-inventory-ranking-pakistans-position-improves-by-33-places-2849150",
-      "description": "پاکستان کی عالمی درجہ بندی 2024 میں 149ویں نمبر پر تھی",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sat, 12 Dec 26 08:09:01 +0000",
-      "photo": ""
-    },
-    {
-      "title": "ایچی سن کالج لاہور کے بورڈ آف گورنرز کی تشکیل کا معاملہ، وزیراعلیٰ اور گورنر پنجاب آمنے سامنے",
-      "link": "https://www.express.pk/story/2849149/issue-of-the-formation-of-aitchison-college-lahores-board-of-governors-chief-minister-and-governor-of-punjab-at-odds-2849149",
-      "description": "وزیراعلیٰ نے گورنر پنجاب کو نوٹیفکیشن فوری واپس لینے کی آئینی ایڈوائس بھجوا دی",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sat, 12 Dec 26 08:08:58 +0000",
-      "photo": ""
-    },
-    {
-      "title": "کراچی: بلدیہ اسپتال میں ایس آئی سی وی ڈی کی دوسری کیتھ لیب قائم",
-      "link": "https://www.express.pk/story/2849138/baldia-hospital-keth-lab-2849138",
-      "description": "بچوں کے دل کا علاج اور پیس میکر کی سہولت مفت فراہم کی جائے گی",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sat, 12 Dec 26 11:10:34 +0500",
-      "photo": ""
-    },
-    {
-      "title": "پاکستانی طلبہ نے ورلڈ روبوٹکس اولمپیاڈ میں پہلی پوزیشن حاصل",
-      "link": "https://www.express.pk/story/2849134/pakistani-students-secured-first-position-in-world-robotics-olympiad-2849134",
-      "description": "وزیر تعلیم پنجاب نے طلبہ کی پر والدین اور اساتذہ کو مبارکباد دیتے ہوئے کہا کہ پاکستان کو ان نوجوانوں پر فخر ہے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sat, 12 Dec 26 10:33:06 +0500",
-      "photo": ""
-    },
-    {
-      "title": "لاہور؛ پاکستان مرکزی مسلم لیگ نے بلدیاتی انتخابات کی سرگرمیاں تیز کردیں",
-      "link": "https://www.express.pk/story/2849133/lahore-pmml-has-intensified-its-local-government-election-activities-2849133",
-      "description": "لاہور بھر میں بلدیاتی انتخابات کے لیے امیدواروں کی تیاریوں اور تنظیمی سرگرمیوں کا سلسلہ جاری ہے، ترجمان",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sat, 12 Dec 26 10:24:20 +0500",
-      "photo": ""
-    },
     {
       "title": "بلوچستان میں خوف کے سائے تلے چلتا ٹرانسپورٹ کا کاروبار: ’ڈرائیوروں نے چابیاں واپس کر دی ہیں، کوئی تفتان جانے کو تیار نہیں‘",
       "link": "https://www.bbc.com/urdu/articles/ckz7457ewxq8o?at_medium=RSS&at_campaign=rss",
@@ -106,6 +50,60 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9fa/live/e34d8330-f48d-11f1-a11e-7d1d67700488.jpg"
     },
     {
+      "title": "Ex-Pakistan Skipper Says 'Defeat To India' Made Him Retire; Advises Babar Azam To Reassess Captaincy - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY3JhUGhxYWlpMXZSUDZNejVPbHZielBGeFBvaDZSbE44c0ZRLU5qMGQ0VGl2TnBiTnRqUHpOU3pzS3V6cmJFY3Blc250dFFDZzQ5MC1pWU90SzB6UXg4VzBqeHk2OFYzQXBIeGpGVE5INlk3dmpISzZITWRhdElpRzlNbFliYU5xSS05aU1oWFBSMjFrU0dCN0NrT1ZkVDJJTnNjSjRFalhMMVBoTktWb2duZkRoWjlXaUM5UWltVG9aRkJOSUh0R3JZbTRZTlZjdmdvUjBJNjV1SjBjZVZrdnJNa2xUQQ?oc=5",
+      "description": "Ex-Pakistan Skipper Says 'Defeat To India' Made Him Retire; Advises Babar Azam To Reassess Captaincy NDTV Profit",
+      "source": "Sports Pakistan",
+      "cat": "National",
+      "date": "Fri, 11 Dec 2026 14:23:54 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Rival factions announce separate basketball trials for Sindh Games - Dawn",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT1YxOWdITFhLQk1idDl1U2p0cGtmMEh3QlA3MU1nVVUtLTA5UFQzX25jVFJTTV9jd19EbzFSaTJKdjFWUzVzZFhVWHIxQUhoVGI2djlmTmVEWWJiRkkyMUlUalZDemFlb2tBWHBxZHY4Q3FoVzVyLVh2WXN5TTVRR1RkLS02VlRacXlDZmUzc3U5aWI4Q2FqSnU1Y3pWdE1oWmc?oc=5",
+      "description": "Rival factions announce separate basketball trials for Sindh Games Dawn",
+      "source": "Sports Pakistan",
+      "cat": "National",
+      "date": "Sat, 12 Dec 2026 23:43:21 GMT",
+      "photo": ""
+    },
+    {
+      "title": "All-rounder Matthews helps West Indies beat Pakistan by 3 wickets in third T20I to clinch series - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUkdyR0tFandpcDdYeFFoZmtNYmRwMW9nd3VzWnBpUTM4bVF0Z3Bqdk4xMzg0aGhKMVlaVll3SDhFaFNBSkRSRE5MaEtMbHl1OHpHeENMTW9ZQTZPZkNRWGt4bW5DV0xVeXg0YlZlR0pETmF2cFdyckM2MzlOZnhKdHZEZ3pNN0VMSnRKQ2ZlY1BHZThLNjFXNkt1QXlwUzNDa2QzV1l2SVpTa3VOOEVfMmNnVGp4UFhJa0hmaDVVZU5hNUltVTEtNmlLZk04SXYzbEo5NDRUekNQTmdhS0VHQlJDUU96QXU5OEE?oc=5",
+      "description": "All-rounder Matthews helps West Indies beat Pakistan by 3 wickets in third T20I to clinch series ANI News",
+      "source": "Sports Pakistan",
+      "cat": "National",
+      "date": "Sun, 13 Dec 2026 06:40:00 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships - Dawn",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB6THNQdkg2TWNEbEUtRXlpMERIU0Z5cXUwcExIOFppUFYtVDNTTHpieXN0Q1VNelcxV2JlTlRnUzZDQWZYS2lfZw?oc=5",
+      "description": "Ali twins strike double gold as Pakistan finish runners-up at Asian MMA Championships Dawn",
+      "source": "Sports Pakistan",
+      "cat": "National",
+      "date": "Fri, 11 Dec 2026 18:52:10 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Mitchell Marsh retires from IPL, chooses Pakistan Super League in shock move - India Today",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMG5oeGFDdmdiYjItS1FidVZXdEVaOHpmaDNnNFM4c093UkhEYWZVbDRRTlRwdG1LZ280TzdBS0RwZUpVLVdTRzlyYTZycXZGZ2p6Rl93WXF4bTRZMmtKSDdUa0wxejUxN0NJM0tELTBjOG5iemxkZzk1YmYwWWV4b1BmRE02VjBvc0tLbzBuVlRJNjNYLVQyYzMwM2VtTlpfbGdvekFBcFl2czhYRHBqbmZxaG9NdHVL0gG-AUFVX3lxTE5lRmw3d1dpRTZrX09Lc2tjc1NmWDh1Nm9QVnhrWEUtaXpUMHZLRk9GVWt6TTNrZ3lfZmZ2ZjBaN0MyZHkweHBRWk1xUjhJVVRsWDVmZlpLMTQyRThrV3hrcHZGbkNLVW50alN3bm50UmM2QmRxd3pUNlp6dXFjS2N5bUN5d0FENjNESFY2V1UxZlpSdTRFendxZ0FRWnlPMmt0LTU4OW1tOTdoTmJxemxFeG9OMW9fWEphcGNkT0E?oc=5",
+      "description": "Mitchell Marsh retires from IPL, chooses Pakistan Super League in shock move India Today",
+      "source": "Sports Pakistan",
+      "cat": "National",
+      "date": "Sun, 13 Dec 2026 05:36:27 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Pakistan breaks its losing streak, defeats England by 14 runs - Mumbai Mirror",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLXBBV0ZXUTVtSmxXQUtaazhXdnhMLXpyRjJ0NjNVMXdBd3JVMkFLbkhBSVVyMUlqQ2VZUWpET29xalZUS2h3ZmJyamZqWlFrRzdqSmt5aEJSaWhOck9PNE1Jdk1YMVFXQzZabjNYLUdfaXVodm40SHZwOEJ0SG9oa3R0X3R3YnFNaHJMVDNPeFdDai1oRURSOWhhUVVTVFFvVk9BZi13?oc=5",
+      "description": "Pakistan breaks its losing streak, defeats England by 14 runs Mumbai Mirror",
+      "source": "Sports Pakistan",
+      "cat": "National",
+      "date": "Fri, 11 Dec 2026 22:37:31 GMT",
+      "photo": ""
+    },
+    {
       "title": "آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری: کیا پاکستان میں بجلی اور گیس مزید مہنگی ہو سکتی ہے؟",
       "link": "https://www.bbc.com/urdu/articles/cxyvdlnm6qyqo?at_medium=RSS&at_campaign=rss",
       "description": "آئی ایم ایف نے پاکستان پر زور دیا ہے کہ وہ توانائی کے شعبے میں اصلاحات جاری رکھے، جن میں بجلی اور گیس کے نرخوں میں ضروری ردوبدل بھی شامل ہے۔ اس کے علاوہ ٹیکس کے نظام کو مزید آسان اور مؤثر بنانے کی ضرورت پر بھی زور دیا گیا ہے۔",
@@ -115,21 +113,21 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a390/live/8b204740-f624-11f1-96c0-674ea22168dc.jpg"
     },
     {
-      "title": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks - Dawn",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBfbXV2OTFnTVpVM1kwdFJCblg3Nk9GcVI0blBPbFJFYjVpSEl2R3dXeC1jQXFFTUx6d29pRW1sY2N2MFE0N3gxTA?oc=5",
-      "description": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks Dawn",
+      "title": "Pakistan pledges investment, productivity push after $1.2 billion IMF approval - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeldocWRJOS1OSEdwVm5FbFh5bDE2WGo1UkFsT2JJaURpMElSZXlkak03M0Y2Mk1PdmJlSXNFUkZZV3NvRXUzWFhrNzlLODNZZUxMaE1IRUR4dGl1anRxZXVCODZXOXlWdHBKcWJ0NkpzOVcxT1VkbnByUWlTeDExdVVnbEN1ZHVGQnlRdnJaYnJnb0ROWHZ1RWtDV0lCWFVuR0RnRkdKZHZsZjFjdFozMjZLQjFNc2c?oc=5",
+      "description": "Pakistan pledges investment, productivity push after $1.2 billion IMF approval Arab News PK",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Sat, 12 Dec 2026 01:43:15 GMT",
+      "date": "Sun, 13 Dec 2026 06:20:02 GMT",
       "photo": ""
     },
     {
-      "title": "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQjdnVDFWNk5STWFTQlhlNTdxMTlMRlUwWTlETG5wdWZnc1RTZEkzTVFwRjNOMi1Xa3BrUU5Pd3VtZnhKZ2FjZ0lZOW0zQjQ0Z2pfYlpydmNvdUlEVWl2U1cxU1ZEQjU0WjVvZzBrVlc1cEtsT0h1Qm5oM2VfZlgtZEx2bGtVWi1ERjhTdEZlckVCRlJvQU40TjdDcmRVMWFlN2ZZWkY0emhQb1R3SnlMRXpRV0M2Ujl2Q2dNaWwwUnlJWllMMnZ0RVpR?oc=5",
-      "description": "Aga Khan University has economic impact of $1.7 billion in Pakistan AKDN",
+      "title": "IMF clears $1.2 billion for Pakistan - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa0NCVHA0U3RtUElSaHBhdW5WV2kwMG1tOUNRanB3N21kQkpCU0VhenhDR0NMR001ZTV1d09rbzFxTHYyWUhoYkNWTHBITFNGbzNYd2xPWVpBYVJRMi1aaElQYzdrUnluZ0t5cU1iMUk2SGpBNzZsMzF3MFNGbWJfWnBxeE1HMG5QQnc3N0tB?oc=5",
+      "description": "IMF clears $1.2 billion for Pakistan Reuters",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Fri, 11 Dec 2026 04:12:47 GMT",
+      "date": "Sat, 12 Dec 2026 01:24:00 GMT",
       "photo": ""
     },
     {
@@ -151,42 +149,6 @@
       "photo": ""
     },
     {
-      "title": "بارسلونا میں چاکلیٹ کے بہانے بچے کا اغوا؛ پاکستانی رنگے ہاتھوں گرفتار",
-      "link": "https://www.express.pk/story/2849166/barcelona-child-kidnaping-pakistani-arrest-2849166",
-      "description": "ملزم ایک پارک میں دو دیگر بچوں سے بات کرتے ہوئے دیکھا جہاں وہ مبینہ طور پر انہیں بھی چاکلیٹ پیش کر رہا تھا۔",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Sat, 12 Dec 26 15:18:45 +0500",
-      "photo": ""
-    },
-    {
-      "title": "کراچی: جناح اسکوائر بوٹ بیسن پر قوم پرست جماعت کے پرچم لہرانے میں ملوث ملزم گرفتار",
-      "link": "https://www.express.pk/story/2849161/karachi-suspect-involved-in-hoisting-a-nationalist-partys-flag-at-jinnah-square-boat-basin-arrested-2849161",
-      "description": "پولیس کا کہنا ہے کہ گرفتار ملزم مہتاب علی کا سابقہ کرمنل ریکارڈ بھی سامنے آیا ہے",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Sat, 12 Dec 26 09:22:29 +0000",
-      "photo": ""
-    },
-    {
-      "title": "باجوڑ میں پولیو ٹیم کی سیکیورٹی پر مامور پولیس اہلکار فائرنگ سے شہید",
-      "link": "https://www.express.pk/story/2849152/police-constable-deployed-for-the-security-of-a-polio-team-in-bajaur-martyred-in-a-shooting-2849152",
-      "description": "مشیر برائے اطلاعات خیبرپختونخوا کا واقعے پر اظہار افسوس، متاثرہ خاندان کے ساتھ اظہار یکجہتی",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Sat, 12 Dec 26 08:27:26 +0000",
-      "photo": ""
-    },
-    {
-      "title": "حنا جاوید قتل کیس: پنجاب حکومت نے ہائیکورٹ جج کی سربراہی میں ٹربیونل قائم کر دیا",
-      "link": "https://www.bbc.com/urdu/articles/cm89zpq58yv5o?at_medium=RSS&at_campaign=rss",
-      "description": "پنجاب حکومت نے راولپنڈی میں حنا جاوید کے قتل کی تحقیقات کے لیے لاہور ہائیکورٹ کے جسٹس سید فرہاد علی شاہ کی سربراہی میں ایک رکنی انکوائری ٹربیونل قائم کر دیا ہے جو 30 روز میں اپنی رپورٹ پیش کرے گا۔ ٹربیونل حنا جاوید کی موت کے حالات، شواہد اکٹھے کرنے اور ان کے فرانزک تجزیے کے عمل کے ساتھ ساتھ پولیس کی تفتیش میں ممکنہ دباؤ، جانبداری اور سرکاری اہلکاروں کی غفلت کا بھی جائزہ لے گا۔",
-      "source": "BBC Urdu",
-      "cat": "Crime",
-      "date": "Fri, 11 Dec 2026 17:18:29 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/afad/live/fe058c80-c888-11f1-bc2e-018d645d8d21.png"
-    },
-    {
       "title": "Pakistan arrests over 1,700 in cybercrime crackdown amid tech industry concerns - Arab News PK",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOXdFNE9ONUpRQ3FONTVyTzJ4amItSEN6MmRZN0xYRm95blFZem91dkRBT0JnUnpwN1RmbHVlbW9GNlpUU3g5eWZpcDRFeXhONkpha1J5ckZXYjY5UTZyT2gxUTIwd1RBSndHSnNiaVZQd0szSHhZSHdEY3BsZ2dTYUY0bDI4TTA0bFlUaTlmeng3Q3pHYUhrTXVOUzluNmV3dEczV2duaURQZnJNWEJtNVBneF9qbm5rbXAw?oc=5",
       "description": "Pakistan arrests over 1,700 in cybercrime crackdown amid tech industry concerns Arab News PK",
@@ -196,12 +158,39 @@
       "photo": ""
     },
     {
-      "title": "انگلش انڈر 19 کپتان رالفی البرٹ پاکستانی انڈا شامی برگر کے دیوانے ہوگئے",
-      "link": "https://www.express.pk/story/2849164/england-under-19-captain-ralphy-albert-has-become-a-huge-fan-of-pakistani-egg-shami-burgers-2849164",
-      "description": "پاکستان کرکٹ بورڈ (پی سی بی) نے رالفی البرٹ کی برگر سے لطف اندوز ہوتے ہوئے ویڈیو سوشل میڈیا پر شیئر کی",
-      "source": "Express Urdu",
-      "cat": "Sports",
-      "date": "Sat, 12 Dec 26 15:08:14 +0500",
+      "title": "Man arrested for ‘murdering wife, her friend over honour’ in Karachi - Dawn",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTRublFTR0dvU1ZiV2hHek9GQUNqRVVjZWdYdzhmU2tubjNqd1JYSFQ4ZFVfNnp5Rnp2Q3B6Q3Z2cjVZNVZ2djNFa3Z4QlBlNm9LNk1qU0diYkRNSmtHSldKUHhzQWNodGdvQnA2UENFYWdUM21vbTdac05sWXA0aE5SLWNWd3JMSjFQZ0VZZmpCdw?oc=5",
+      "description": "Man arrested for ‘murdering wife, her friend over honour’ in Karachi Dawn",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Sun, 13 Dec 2026 04:02:31 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Anjali Verma Firearms Case: Mumbai Police Probe Drug Angle, Pakistani Dealer Under Scanner - شبكة تواصل الإخبارية",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HVjQ5UXdpVmpzaTBIeVpaZDhseFJkanBYc2MyUmZHYnJxbFp0NUdWTnNTd1ExNmNjbGZsemN0eVhHWHdxcW1pcm5vTGYySVA2YWc0?oc=5",
+      "description": "Anjali Verma Firearms Case: Mumbai Police Probe Drug Angle, Pakistani Dealer Under Scanner شبكة تواصل الإخبارية",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Fri, 11 Dec 2026 12:36:46 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Construction industry can help keep youth away from crimes: Saylani Chief - Pakistan Observer",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbzBmMkFmbXdENHJtV1Z3TGVTbDVIR19HR1UtQjItQXhiYnNXMDVHQkZvdkhPZEJYZjRvckRWWFNaSDFSREdhWlRjTk5JVXBaUHVYUUNpMW5iSWNERFJGOFBNbHVGalZBTDFaM0h1bVFid1JqdzhzQkxucGdqOGw0UVJoZG5uRlFIeVpVS1FyUnFCRlhvUlo1SlJyQXJVUQ?oc=5",
+      "description": "Construction industry can help keep youth away from crimes: Saylani Chief Pakistan Observer",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Sun, 13 Dec 2026 06:13:36 GMT",
+      "photo": ""
+    },
+    {
+      "title": "NCCIA arrests over 1,700 in Pakistan cybercrime crackdown - Times of Islamabad",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaERHazhJRnZESlR3aUFfVUNieEZvY1lBVWtPV25CMm1DdHZXWGI0cGtNdGV5SlI5ZDhaS0FHZ3RvaWlhV0FqQ2dtUHpUd1FrVDMzUG12SjN5QmV0azhKMTJLQXVDNEpQVmFuc1I3LVdjRWZPVjBIQ0lqN1NmN25td1pkRDdfUnppaXBFSU9ZU1FCTGVMOHBpc2pSbTRJdw?oc=5",
+      "description": "NCCIA arrests over 1,700 in Pakistan cybercrime crackdown Times of Islamabad",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Fri, 11 Dec 2026 17:34:31 GMT",
       "photo": ""
     },
     {
@@ -214,94 +203,112 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/69a4/live/4364ddc0-f562-11f1-87e6-5905f318c370.png"
     },
     {
-      "title": "Mohammad Rizwan's Pakistan Career Over? Report Paints Dark Picture Over Phone Seizure Saga - NDTV Sports",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUEwMDVmcFB5VmI5bkJoWVVMMlZNMk1PZm91aS1vYkxVU0cwS2hBRVlnWkowMXc1dVVvQW0wbm5KS3B3WHdKU3RoaDg3TzFvMVFXUGN6bXdkNk9lRVNtUk1NV3hOUGVSb0dvNjNQRnZic0F3d1o5VzZEbWVuRHVrOVhPMTlNaThsSGhQMlN4SXllZXljRXBkaWdaemRaWHVYenpXd3c0dFg4Mmx2WGd2eTJGTG5keGx0Y2dPbXhhekYtSEUyNzN4Mw?oc=5",
-      "description": "Mohammad Rizwan's Pakistan Career Over? Report Paints Dark Picture Over Phone Seizure Saga NDTV Sports",
-      "source": "Pakistan Crime",
+      "title": "Phone seized for 4 months, no charges, no ICC probe: The curious case of former Pakistan captain Mohammad Rizwan - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcURlYWwzRWprWGg1ZlZienRxYjhIX3NjVWhGTG4zb1A5ZFVNWnZKSE5EdUlDTXZDd2pGQUpsMnFNZU5iNDZlRllIemhMTl9lc01Cc1lqbjBMdld6RmhqR3dsckFsU0loZndOZmd1RkV2WEhwQktlVWtDR0VfWS1HMWdBanp6RUNY?oc=5",
+      "description": "Phone seized for 4 months, no charges, no ICC probe: The curious case of former Pakistan captain Mohammad Rizwan Yahoo Sports",
+      "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Fri, 11 Dec 2026 09:37:18 GMT",
+      "date": "Fri, 11 Dec 2026 16:11:00 GMT",
       "photo": ""
     },
     {
-      "title": "جاپان: ننھے بندر ’پنچ‘ کی موت پر شہری غمزدہ، بڑی تعداد میں چڑیا گھر پہنچ گئے",
-      "link": "https://www.express.pk/story/2849176/crying-mourners-pay-tribute-2849176",
-      "description": "چڑیا گھر انتظامیہ کے مطابق پنچ کی موت جمعے کو مقامی وقت کے مطابق دوپہر 12 بج کر 10 منٹ پر 16 ماہ کی عمر میں واقع ہوئی",
-      "source": "Express Urdu",
+      "title": "An outline for global hockey and game’s revival in Pakistan - The News Pakistan",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMlVmOU5jSXdmZ0ZFdTVYcloySjhzRnk5LVBKUmhqcUxkeUdSQ2RPcTluN1EzTmxhSmVEdXJKcERGNmNhdlJIanVlUG9lYzA2QUZfZ3R5RnpubVB3ZmI5Ylo4NWJjR200YlJ3U0dKRWgzc2h4SDdXVUVNNzFwV1I1R3RIbE1ucV9lNHZsODJyWDhuRWExVVpZRG5vUnVodGVxc1E?oc=5",
+      "description": "An outline for global hockey and game’s revival in Pakistan The News Pakistan",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Sun, 13 Dec 2026 03:52:39 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Will Pakistan cricketers be ready for 2027 ODI World Cup? - The News Pakistan",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQlJqNElTRDRRLVFsX2Ywb2d5dFphRjNVOC02LTBJbUxVdGo4NDFyd0hmdmRwVERNUnd4dzhGeUc1azFJYkRjYUtrSTctbzRsV2ZiS3pDRmtWSi03bzdhVlU0ZU1JWFVQZVI0bkR2Y0tITU9UaENqQTQ3RGVwa2dBbDRaTVdjYjdyazZybmVnLUJXbjR2Z25wQW4xWXNtN3c?oc=5",
+      "description": "Will Pakistan cricketers be ready for 2027 ODI World Cup? The News Pakistan",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Sun, 13 Dec 2026 03:52:40 GMT",
+      "photo": ""
+    },
+    {
+      "title": "India vs Pakistan, Women's U19 Asia Cup: Date, Time, Venue, Live Streaming: All You Need To Know - NDTV Sports",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1o2N2JJbDNqWE5ROTFJT2o5N0stTWJZejdzY3drRFNUZmI4VzFORGp4RndaTVdLeGJWc3gtWjlna2dwOHY0Ymk3U1FkY0UtYVZYUWhuMHJQQl82blh4WkNfZlJQb2E1OGRzRDQ3VGpSbVpMWkt1T1JOOFFHWUc3eHI2SUVEVk1FaEtwc1l3TjI4Ri1fdWNwRGNJdlVjLVdmekxfcERLMHNnM0c4WTJZX3NtYnJYUDlJcVhNZTdIQXBiODdJaGp1ZlhB?oc=5",
+      "description": "India vs Pakistan, Women's U19 Asia Cup: Date, Time, Venue, Live Streaming: All You Need To Know NDTV Sports",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Sat, 12 Dec 2026 15:49:55 GMT",
+      "photo": ""
+    },
+    {
+      "title": "امریکہ میں مسجد پر فائرنگ: نمازیوں کو بچانے والا ’بہادر‘ نوجوان جسے ٹرمپ نے ہیرو قرار دیا",
+      "link": "https://www.bbc.com/urdu/articles/cmglrjj5nkr0o?at_medium=RSS&at_campaign=rss",
+      "description": "امریکی حکام کے مطابق 19 سالہ حملہ آور نے ملواکی میں موجود مسجد پر فائرنگ کو اپنے جسم پر نصب کیمرے کے ذریعے براہ راست نشر کیا۔ مسلم مخالف نظریات کے حامل حملہ آور کو ایک 21 سالہ نوجوان نے روکا جو فائرنگ سے زخمی ہونے کے بعد ہلاک ہو گیا۔",
+      "source": "BBC Urdu",
       "cat": "World",
-      "date": "Sat, 12 Dec 26 17:25:36 +0500",
-      "photo": ""
+      "date": "Sun, 13 Dec 2026 02:51:02 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0e81/live/1e62bf30-f65f-11f1-9ab6-f7189ec9eaff.jpg"
     },
     {
-      "title": "عدن؛ کوسٹ گارڈ ہیڈکوارٹر پر حوثیوں کے خودکش ڈرونز کا حملہ؛ ہلاکتیں",
-      "link": "https://www.express.pk/story/2849173/houthi-attack-on-aden-coast-guard-headquarter-4-killed-2849173",
-      "description": "عدن کی مقامی انتظامیہ کے مطابق اس حملے میں چار افراد جاں بحق، تین زخمی اور دو لاپتہ ہو گئے",
-      "source": "Express Urdu",
+      "title": "’امی کہتی تھیں وقت ضائع مت کرو‘: خواجہ محمد زبیر کا مکھن پورہ سے ٹیکن کا عالمی چیمپیئن بننے کا سفر",
+      "link": "https://www.bbc.com/urdu/articles/cqe9k71jlnk0o?at_medium=RSS&at_campaign=rss",
+      "description": "خواجہ محمد زبیر عرف ’ایم زبیر‘ اس عالمی ٹورنامنٹ میں آخری موقع پر بطور چانس کوالیفائر پہنچے تھے اور انھوں نے فائنل میں جنوبی کوریا کے یون سن وونگ عرف ’لو ہائی‘ کو شکست دی تھی۔",
+      "source": "BBC Urdu",
       "cat": "World",
-      "date": "Sat, 12 Dec 26 11:47:47 +0000",
-      "photo": ""
+      "date": "Sun, 13 Dec 2026 04:03:27 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b423/live/510f2bb0-f63e-11f1-bbc1-63997c6f5d9c.jpg"
     },
     {
-      "title": "آزاد کشمیر میں مظاہروں کے دوران فائرنگ اور پُرتشدد واقعات میں ملوث ملزمان گرفتار",
-      "link": "https://www.express.pk/story/2849170/suspects-involved-in-firing-and-violent-incidents-during-protests-in-azad-kashmir-arrested-2849170",
-      "description": "کھٹار درڑای میں محکمہ برقیات کے ملازمین پر تشدد اور پولیو ٹیم پر فائرنگ کے واقعات ملوث 3 ملزمان کو گرفتار کیا گیا ہے",
-      "source": "Express Urdu",
+      "title": "انڈیا پر ڈرونز کے ذریعے دراندازی کے الزام کے بعد بنگلہ دیش کا 22 ہزار فٹ کی بلندی پر نامعلوم چیز مار گرانے کا دعویٰ",
+      "link": "https://www.bbc.com/urdu/articles/c6r7gpez19mjo?at_medium=RSS&at_campaign=rss",
+      "description": "بنگلہ دیشی فوج کے شعبہ تعلقات عامہ (آئی ایس پی آر) کا دعویٰ ہے کہ اس نے ملک کی فضائی حدود میں 22 ہزار فٹ کی بلندی پر پرواز کرنے والی ایک نامعلوم چیز کو مار گرایا ہے۔",
+      "source": "BBC Urdu",
       "cat": "World",
-      "date": "Sat, 12 Dec 26 11:05:51 +0000",
-      "photo": ""
+      "date": "Sun, 13 Dec 2026 01:56:58 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/407b/live/eb93fba0-f695-11f1-a391-6947612bec34.jpg"
     },
     {
-      "title": "تیزابی تالابوں کا حامل ’جہنم کا دروازہ‘ نامی پُراسرار خطہ!",
-      "link": "https://www.express.pk/story/2849165/the-game-awards-2849165",
-      "description": "سائنس فکشن فلموں کے مناظر سے مشابہ یہ مقام داناکل ڈپریشن کہلاتا ہے",
-      "source": "Express Urdu",
+      "title": "’خالصتان کے جھنڈے چھیننے کی کوشش‘ اور نعرہ بازی: ٹورونٹو سٹیڈیم میں وزیرِ اعظم مودی کے خطاب کے دوران کیا ہوا؟",
+      "link": "https://www.bbc.com/urdu/articles/cm0evyq0rdlvo?at_medium=RSS&at_campaign=rss",
+      "description": "انڈین صحافی ادتیا راج کول لکھتے ہیں کہ تورونٹو میں انڈین نژاد سکھ اور ہندو برادری کے افراد نے احتجاج کرنے والے سکھ نوجوانوں کو سٹیڈیم سے باہر نکال دیا اور 'مودی، مودی' کے نعرے لگائے۔",
+      "source": "BBC Urdu",
       "cat": "World",
-      "date": "Sat, 12 Dec 26 15:15:29 +0500",
-      "photo": ""
+      "date": "Sat, 12 Dec 2026 15:41:35 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c32d/live/a8ac5750-f641-11f1-833f-a5afe60d6389.jpg"
     },
     {
-      "title": "ایم کیو ایم مظاہروں پر سندھ حکومت کا ردعمل، کراچی نے نفرت اور تقسیم کی سیاست مسترد کردی",
-      "link": "https://www.express.pk/story/2849175/sindh-governments-response-to-mqm-protests-karachi-has-rejected-the-politics-of-hatred-and-division-2849175",
-      "description": "احتجاج کو وزیر بلدیات سید ناصر حسین شاہ، ترجمان سندھ حکومت سکھدیو ہیمنانی اور سمیتا افضال سید نے ناکام قرار دے دیا",
-      "source": "Express Urdu",
+      "title": "افغان پناہ گزین کا بیٹا جو اسرائیل کا نائب وزیر اعظم بنا: یورام کوہن کون ہیں؟",
+      "link": "https://www.bbc.com/urdu/articles/c3vg28ndj4dlo?at_medium=RSS&at_campaign=rss",
+      "description": "یورام کوہن کے والدین تقریباً 75 سال قبل افغانستان سے اسرائیل آئے تھے۔ انھوں نے کئی برس تک اسرائیل کی داخلی سلامتی کی تنظیم شین بیت کے سربراہ کے طور پر خدمات انجام دیں اور اب وہ ملک کے نئے وزیرِ اعظم گادی آئزنکوٹ کی حکومت میں اہم عہدے پر فائز کر دیے گئے ہیں۔",
+      "source": "BBC Urdu",
       "cat": "Middle East",
-      "date": "Sat, 12 Dec 26 12:13:34 +0000",
-      "photo": ""
+      "date": "Sun, 13 Dec 2026 05:14:01 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47e4/live/a02cecb0-f57a-11f1-9aeb-93c1e64a38f2.jpg"
     },
     {
-      "title": "خیبرپختونخوا میں گورنر راج کے خاتمے کیلیے پی ٹی آئی نے کمیٹی تشکیل دے دی، گنڈا پور بھی شامل",
-      "link": "https://www.express.pk/story/2849159/pti-forms-committee-to-end-governors-rule-in-khyber-pakhtunkhwa-gandapur-also-included-2849159",
-      "description": "تین رکنی کمیٹی بیرسٹر گوہر کی سربراہی میں بنائی گئی ہے",
-      "source": "Express Urdu",
+      "title": "اسرائیل میں آئزنکوٹ کی نئی حکومت کے حق اور مخالفت میں الگ الگ مظاہرے",
+      "link": "https://www.bbc.co.uk/urdu/live/cklye7zve5qet?at_medium=RSS&at_campaign=rss",
+      "description": "اسرائیل کے شہر تل ابیب میں ایک مظاہرہ نئے وزیر اعظم گادی آئزنکوٹ کی حکومت کی حمایت میں جبکہ دوسرا اس کی مخالفت میں کیا گیا۔ اس دوران سابق وزیر اعظم بنیامین نیتن یاہو نے اسرائیلی شہریوں سے اپنی آواز بلند کرنے کی اپیل بھی کی۔",
+      "source": "BBC Urdu",
       "cat": "Middle East",
-      "date": "Sat, 12 Dec 26 09:12:44 +0000",
-      "photo": ""
+      "date": "",
+      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57f4/live/db24bb10-f69a-11f1-8195-9b194497d3ab.png"
     },
     {
-      "title": "قومی پرچم اتارنے کے واقعات، ایم کیو ایم کا جے آئی ٹی بناکر سندھ حکومت کو شامل تفتیش کرنے کا مطالبہ",
-      "link": "https://www.express.pk/story/2849157/mqm-demand-to-form-jit-for-investigate-natonal-flag-removal-2849157",
-      "description": "پیپلزپارٹی اگر پاکستان کے ساتھ کھڑی ہے تو پھر کھل کر سندھودیش کی مخالف کرے ورنہ اپنا نام سندھو دیش پیپلزپارٹی رکھ لے، خطاب",
-      "source": "Express Urdu",
+      "title": "نصیر بلوچ: ریکوڈک منصوبے کے مقامی مینیجر جنھوں نے ’حملہ آوروں کو غیر ملکی ملازمین تک پہنچنے سے روکا‘",
+      "link": "https://www.bbc.com/urdu/articles/cr3wg37683ezo?at_medium=RSS&at_campaign=rss",
+      "description": "نصیر بلوچ مجموعی طور پر ہلاک ہونے والے اُن آٹھ افراد میں شامل ہیں جو ریکوڈک منصوبے پر کام کرتے تھے۔ ان افراد میں تین غیر ملکی بھی شامل ہیں، جبکہ سکیورٹی فورسز کا ایک اہلکار بھی جوابی کارروائی میں ہلاک ہوا تھا۔",
+      "source": "BBC Urdu",
       "cat": "Middle East",
-      "date": "Sat, 12 Dec 26 08:49:23 +0000",
-      "photo": ""
+      "date": "Mon, 07 Dec 2026 11:41:57 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a693/live/29f83ba0-f2c1-11f1-a240-21bdfc1d4ef5.jpg"
     },
     {
-      "title": "سعودی عرب کا جیل پر حملہ؛ 55 قیدی ہلاک اور 27 زخمی؛ حوثیوں کا دعویٰ",
-      "link": "https://www.express.pk/story/2849146/saudi-arab-attack-on-yemen-jail-killed-55-injured-27-2849146",
-      "description": "امدادی کارکن ملبے تلے دبے افراد کی تلاش میں مصروف ہیں",
-      "source": "Express Urdu",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "description": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "source": "BBC World",
       "cat": "Middle East",
-      "date": "Sat, 12 Dec 26 07:41:13 +0000",
-      "photo": ""
-    },
-    {
-      "title": "متحدہ عرب امارات؛ ڈولفن کا شکار کرتیں قاتل وہیلز کی نایاب ویڈیو وائرل",
-      "link": "https://www.express.pk/story/2849148/killer-whales-spotted-off-khor-fakkan-uae-2849148",
-      "description": "وہیلز تقریباً 30 منٹ تک وہاں موجود رہیں اور ڈولفنز کا شکار کرنے کی کوشش کرتی رہیں",
-      "source": "Express Urdu",
-      "cat": "Strange",
-      "date": "Sat, 12 Dec 26 12:51:17 +0500",
-      "photo": ""
+      "date": "Sat, 12 Dec 2026 12:44:39 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg"
     },
     {
       "title": "ایران جنگ نے عالمی اسلحہ مارکیٹ کو کیسے بدلا اور پاکستان، انڈیا اور ترکی کے لیے کیا مواقع پیدا ہوئے ہیں؟",
@@ -311,18 +318,29 @@
       "cat": "Strange",
       "date": "Sat, 12 Dec 2026 07:09:56 GMT",
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b441/live/05a6c9e0-f5f7-11f1-83dd-e7015126b05c.jpg"
+    },
+    {
+      "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+      "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+      "description": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+      "source": "BBC World",
+      "cat": "Strange",
+      "date": "Fri, 11 Dec 2026 00:57:03 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4f5/live/e2048900-f4fc-11f1-8195-9b194497d3ab.jpg"
     }
   ],
   "sources": [
     {
       "source": "Geo Urdu",
       "added": 0,
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Express Urdu",
-      "added": 35,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "no element found: line 1, column 0"
     },
     {
       "source": "Dunya Urdu",
@@ -336,7 +354,7 @@
     },
     {
       "source": "BBC World",
-      "added": 29,
+      "added": 32,
       "ok": true
     },
     {
@@ -352,9 +370,8 @@
     },
     {
       "source": "Sports Pakistan",
-      "added": 0,
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "added": 35,
+      "ok": true
     },
     {
       "source": "Pakistan Economy",
