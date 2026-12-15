@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:26:40.856217+00:00",
-  "count": 35,
+  "generated_at": "2026-12-15T15:14:47.189605+00:00",
+  "count": 33,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,42 +11,89 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {},
+  "shortages": {
+    "Strange": 2
+  },
   "items": [
     {
-      "title": "پی ٹی آئی نے پنجاب بلدیاتی انتخابات کے لیے پارٹی ٹکٹوں کا نیا طریقہ کار جاری کردیا",
-      "link": "https://www.express.pk/story/2849449/pti-has-issued-a-new-procedure-for-party-tickets-for-the-punjab-local-government-elections-2849449",
-      "description": "الیکشن اینالسز مینجمنٹ سیل کی جانب سے اس سے قبل جاری کیے گئے تمام نوٹی فکیشنز اور ہدایات فوری طور پر منسوخ",
+      "title": "پاکستان اور امریکا کے درمیان مصنوعی ذہانت، اے آئی کمپیوٹنگ میں تعاون بڑھانے پر اتفاق",
+      "link": "https://www.express.pk/story/2849629/pakistan-us-agree-to-enhance-cooperation-in-artificial-intelligence-ai-computing-2849629",
+      "description": "امریکی ناظم الامور نیٹلی بیکر اور وزیر آئی ٹی کی ملاقات، اسٹارٹ اپس اور ڈیٹا سینٹرز کے شعبوں میں تعاون پر بھی اتفاق",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Mon, 14 Dec 26 09:25:44 +0000",
+      "date": "Tue, 15 Dec 26 09:09:12 +0000",
       "photo": ""
     },
     {
-      "title": "پیپلز پارٹی مشکل میں ہے اگر سندھ کے تین یا چار صوبے بنے تو ان کے تخت اڑجائیں گے، بیرسٹر علی ظفر",
-      "link": "https://www.express.pk/story/2849443/the-peoples-party-is-in-trouble-if-sindh-is-divided-into-three-or-four-provinces-their-hold-on-power-will-be-swept-away-says-barrister-ali-zafar-2849443",
-      "description": "لوکل گورنمنٹ الیکشن کے لیے ہمارے امیدوار اٹھائے جا رہے ہیں یہ پھر کیسا الیکشن ہونے جا رہا ہے؟ بیرسٹر گوہر",
+      "title": "جے یو آئی کا اگلے مرحلے کا اعلان، کراچی میں ملین مارچ، 18 دسمبر کو ملک گیر احتجاج ہوں گے",
+      "link": "https://www.express.pk/story/2849626/jui-announces-next-phase-million-march-in-karachi-and-nationwide-protests-on-december-18-2849626",
+      "description": "مولانا فضل الرحمان کی نظربندی کو 20 روز مکمل ہو چکے ہیں، 18 دسمبر کو ملک گیر احتجاج، 17 کو ملین مارچ ہوگا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Mon, 14 Dec 26 08:21:58 +0000",
+      "date": "Tue, 15 Dec 26 08:52:37 +0000",
       "photo": ""
     },
     {
-      "title": "قومی اسمبلی: کراچی میں ملک مخالف نعروں اور قومی پرچم کی بے حرمتی کے خلاف قرارداد منظور",
-      "link": "https://www.express.pk/story/2849442/resolution-passed-unanimously-in-karachi-against-anti-state-slogans-2849442",
-      "description": "وفاق اور صوبائی حکومت اپنی ذمہ داری پوری کرے اور ایسے عناصر کے خلاف سخت کارروائی کی جائے، قرارداد",
+      "title": "جی سی یونیورسٹی کی فنڈنگ 65 کروڑ کر دی، 1 لاکھ 20 ہزار اسکالرشپس دیں، وزیراعلیٰ پنجاب",
+      "link": "https://www.express.pk/story/2849615/gc-university-funding-rs-65-crore-1-lakh-20-thousand-scholarships-given-punjab-cm-2849615",
+      "description": "ہونہار اسکالرشپس نے طلبہ کی زندگیاں بدل دیں، مریم نواز",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Mon, 14 Dec 26 08:19:04 +0000",
+      "date": "Tue, 15 Dec 26 07:15:02 +0000",
       "photo": ""
     },
     {
-      "title": "سندھ اسمبلی: جناح پور، سندھو دیش کے خلاف، پاکستان کی حمایت میں متفقہ قرارداد منظور",
-      "link": "https://www.express.pk/story/2849438/sindh-assembly-passes-resolution-against-sindhu-desh-and-jinnah-pur-2849438",
-      "description": "وزیرداخلہ ضیا الحسن لنجار نے مشترکہ قرارداد پیش کی جبکہ متن پی ٹی آئی کے رکن اسمبلی نے پڑھ کر سنایا",
+      "title": "پنجاب میں نجی اسکولوں کو تعطیلات میں تبدیلی کی بڑی سہولت مل گئی، سرمائی تعطیلات میں کمی کا امکان",
+      "link": "https://www.express.pk/story/2849613/major-decision-by-the-punjab-government-private-schools-granted-significant-flexibility-regarding-winter-holidays-2849613",
+      "description": "نجی تعلیمی ادارے اپنی اکیڈمک ضروریات کے مطابق چھٹیوں کا شیڈول ایڈجسٹ کر سکیں گے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Mon, 14 Dec 26 07:42:40 +0000",
+      "date": "Tue, 15 Dec 26 06:38:22 +0000",
+      "photo": ""
+    },
+    {
+      "title": "خطے کے انتہائی غریب افراد کی نصف تعداد پاکستان میں موجود، حکومت نے عالمی بینک کی رپورٹ تسلیم کرلی",
+      "link": "https://www.express.pk/story/2849609/48-percent-of-the-regions-lowest-income-individuals-are-in-pakistan-government-admits-in-the-senate-2849609",
+      "description": "عالمی بینک نے مشرق وسطیٰ، شمالی افریقا، افغانستان، پاکستان پر مشتمل خطے سے متعلق رپورٹ جاری کی تھی، آج سینیٹ میں سرکاری سطح پر رپورٹ کو درست قرار دیا گیا",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 15 Dec 26 06:29:11 +0000",
+      "photo": ""
+    },
+    {
+      "title": "کراچی : 21 واں سالانہ عالمی کتب میلہ جمعرات سے ایکسپو میں شروع ہوگا",
+      "link": "https://www.express.pk/story/2849605/karachi-the-21st-annual-international-book-fair-will-begin-at-the-expo-centre-on-thursday-2849605",
+      "description": "پاکستان کے 140 معروف پبلشرز اور 17 ممالک کے 40 غیر ملکی نمائش کنندگان شریک ہوں گے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 15 Dec 26 06:13:40 +0000",
+      "photo": ""
+    },
+    {
+      "title": "3کروڑ سے زائد پاکستانیوں کا بنیادی سہولتوں سے محروم ہونا سیاسی قیادت کی بڑی ناکامی ہے، شاہد خاقان",
+      "link": "https://www.express.pk/story/2849603/the-fact-that-over-30-million-pakistanis-are-deprived-of-basic-amenities-is-a-major-failure-of-the-political-leadership-says-shahid-khaqan-2849603",
+      "description": "سیاسی قیادت نہ ملک کے مسائل حل کرسکی اور نہ عوام کی محرومیوں کا ازالہ کرسکی",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 15 Dec 26 06:07:19 +0000",
+      "photo": ""
+    },
+    {
+      "title": "سندھ اسمبلی اجلاس: سماجی بہبود کے محکمے سے متعلق سوالات اٹھائے گئے",
+      "link": "https://www.express.pk/story/2849599/sindh-assembly-session-questions-raised-regarding-the-social-welfare-department-2849599",
+      "description": "سندھ اسمبلی کا اجلاس اسپیکر سید اویس قادر شاہ کی صدارت میں شروع ہوا",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 15 Dec 26 05:48:19 +0000",
+      "photo": ""
+    },
+    {
+      "title": "پاکستان ایئرپورٹ اتھارٹی کا والٹن قبرستان خستہ حالی کا شکار، سہولت ناپید",
+      "link": "https://www.express.pk/story/2849597/pakistan-airports-authoritys-walton-cemetery-in-disrepair-basic-facilities-missing-2849597",
+      "description": "اگر فوری توجہ نہ دی گئی تو مستقبل میں اس قبرستان کا وجود بھی خطرے میں پڑ سکتا ہے، ملازمین کو خدشہ",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 15 Dec 26 05:33:20 +0000",
       "photo": ""
     },
     {
@@ -59,49 +106,22 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2770/live/e5a0be00-f72a-11f1-9e95-1bf3157f852a.jpg"
     },
     {
-      "title": "تھانے میں پڑا سر، ادھ جلا شناختی کارڈ اور گرل فرینڈ کو کال: جب مشرف پر حملے میں ملوث شخص فضائیہ کی وردی میں فرار ہو گیا",
-      "link": "https://www.bbc.com/urdu/articles/c93n1e76g5po?at_medium=RSS&at_campaign=rss",
-      "description": "دسمبر 2003 پاکستان کے فوجی صدر جنرل پرویز مشرف کے لیے مشکل تھا جب ان میں اور موت میں بس لمحوں کا وقفہ تھا۔ وہ بھی ایک مہینے میں دو بار۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Mon, 14 Dec 2026 02:54:22 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4578/live/1d659510-d96b-11f0-99c0-2da5e806e6bd.jpg"
-    },
-    {
-      "title": "بلوچستان میں خوف کے سائے تلے چلتا ٹرانسپورٹ کا کاروبار: ’ڈرائیوروں نے چابیاں واپس کر دی ہیں، کوئی تفتان جانے کو تیار نہیں‘",
-      "link": "https://www.bbc.com/urdu/articles/ckz7457ewxq8o?at_medium=RSS&at_campaign=rss",
-      "description": "بلوچستان میں گڈز ٹرانسپورٹ کے شعبے سے وابستہ افراد کا دعویٰ ہے کہ گذشتہ ایک سال کے دوران متعدد ایل پی جی اور مال بردار گاڑیوں کو ناصرف نذر آتش کیا گیا بلکہ ان واقعات میں کئی ڈرائیور ہلاک اور زخمی بھی ہوئے جبکہ اس مختصر دورانیے میں ٹرانسپورٹ کے شعبے کو پہنچنے والا نقصان کروڑوں میں ہے۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Sat, 12 Dec 2026 03:39:38 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a73/live/62172d10-f579-11f1-9aeb-93c1e64a38f2.jpg"
-    },
-    {
-      "title": "سردمہری سے نئی قربت تک: 10 سال بعد پاکستان امریکہ مذاکرات کیوں اہم ہیں؟",
-      "link": "https://www.bbc.com/urdu/articles/cw772y450r6jo?at_medium=RSS&at_campaign=rss",
-      "description": "پاکستان اور امریکہ کے درمیان تمام سفارتی رابطے منقطع نہیں رہے، تاہم 10 دسمبر 2026 کو ہونے والے یہ مذاکرات دس سال بعد بالمشافہ سیاسی مذاکرات کی بحالی ہیں۔ مریکی محکمہ خارجہ کے ریکارڈ کے مطابق پاکستان اور امریکہ کے درمیان سیاسی مشاورت کا آخری بالمشافہ دور 2016 میں ہوا تھا۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Thu, 10 Dec 2026 07:34:34 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3eaa/live/26acb600-f475-11f1-a84a-317f12e8f123.jpg"
-    },
-    {
-      "title": "گھروں میں کام کرنے والے بچوں پر تشدد کا ذمہ دار کون؟",
-      "link": "https://www.bbc.com/urdu/watch/c64gnyryydzlo?at_medium=RSS&at_campaign=rss",
-      "description": "اِس ہفتے کے سیربین میں ہم نے پاکستان میں گھروں میں کام کرنے والے بچوں پر تشدد کے واقعات اور اُن کی وجوہات کا جائزہ لیا ہے۔ آخر اِن بچوں پر تشدد اور بغص واقعات میں اِن کی ہلاکت کا ذمہ دار کون ہے؟",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Sat, 12 Dec 2026 10:16:57 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9fa/live/e34d8330-f48d-11f1-a11e-7d1d67700488.jpg"
-    },
-    {
-      "title": "Ruthless India crush Pakistan, storm into U19 Women's Asia Cup semis - India Today",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLWdxaHVOX1doa21BQ0FVM2t2ckNTakl1ajNzY0luSnlkd0YyMUpoUU1GcGZZMS1uc1RrZkozN056dVpyNE9KRFlYenZFZmFuUGxuaUJ6MVBFVWlDTjlkZW1mYjZxOFg4bGljNV9mcmJHamw0TFBDd1IxbTVBdjJBSkdpSjk3Q1h3Tk1TOV90cktBa1Q4SnpRX0JxNE1OWm1yVGltV2QtU0x0X2tnNldFa291ZHNudE8tZlBYYVdJUndVN1hndUltU0NwZ9IB0AFBVV95cUxPN05YaU9VUDA1VkMxWUE3YVRRSjZzd0hoWGZVMDJiOVh3d0tpcWhkQlJNWXN1alZWZmVScy1odG1WUEM2NFZ4VU0wUkJaRWgzeEM0YjVHbkZ3eC16M0lPWUk1SXY0OUFxMlVieFZuTGhCdGFnRVl2LVlvUUNGQ1prZmxZeGhuTHpPcnR3ZDZTdk1pY000ODltTEwyZEFoODBOMWZ6V0RpTW9wRmM3Q2xKTFc4RUhNVHdKbU9QVUhNX00zZUwwZHk5OXRHX3JSYkY4?oc=5",
-      "description": "Ruthless India crush Pakistan, storm into U19 Women's Asia Cup semis India Today",
-      "source": "Sports Pakistan",
-      "cat": "National",
-      "date": "Sun, 13 Dec 2026 12:56:37 GMT",
+      "title": "مسٹر بیسٹ کا پانچ ملین ڈالر انعام کا عالمی مقابلہ، پہلی بار پاکستانی خاتون بھی شامل",
+      "link": "https://www.express.pk/story/2849614/name-of-the-person-representing-pakistan-in-mrbeast-global-competition-has-been-revealed-2849614",
+      "description": "وہ 196 ممالک کے شرکا میں پاکستان کی واحد نمائندہ ہوں گی اور پانچ ملین ڈالر کی انعامی رقم جیتنے کے لیے مقابلہ کریں گی",
+      "source": "Express Urdu",
+      "cat": "Economy",
+      "date": "Tue, 15 Dec 26 12:10:20 +0500",
       "photo": ""
+    },
+    {
+      "title": "شادیوں کا سیزن: سونے کے زیورات خریدتے وقت دھوکے سے بچنے کے لیے کن باتوں کا خیال رکھنا چاہیے؟",
+      "link": "https://www.bbc.com/urdu/articles/c9ly4k218mzno?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستان میں شادیوں کا سیزن ہو تو دلہن کے لیے سونے کے زیورات کی خریداری بھی زور پکڑ لیتی ہے۔ کئی خاندان ان زیورات پر اپنی زندگی بھر کی جمع پونجی خرچ کر دیتے ہیں۔ لیکن کیا آپ نے کبھی سوچا ہے کہ جس سونے کی قیمت آپ ادا کر رہے ہیں، وہ واقعی اتنا ہی خالص ہے جتنا آپ کو بتایا جا رہا ہے؟",
+      "source": "BBC Urdu",
+      "cat": "Economy",
+      "date": "Tue, 15 Dec 2026 10:02:57 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/481b/live/82dc1b30-f86e-11f1-9530-a1ac7bb3bb16.jpg"
     },
     {
       "title": "آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری: کیا پاکستان میں بجلی اور گیس مزید مہنگی ہو سکتی ہے؟",
@@ -113,58 +133,40 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a390/live/8b204740-f624-11f1-96c0-674ea22168dc.jpg"
     },
     {
-      "title": "IMF Issues Major Statement on Pakistan's Economy - SUCH TV",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOE9xN1gyNGwzakEwUlFlOC1FakhKeWZNd2NfR2VRQjFCREhud2ZfZ3FHTWV6VmJTWVJweU1yczdIREdHQ0tkekJicHVzYzNJZWhpT1BRY0M0Nko4NkpUQVdVN2ZPc3VScWxMOXpJd2pEdVF4Xy1SeUhHUVdZcG9HZWFURFdld3VKQy1rMUp4ck9VT1N4WkppaDVIazE?oc=5",
-      "description": "IMF Issues Major Statement on Pakistan's Economy SUCH TV",
+      "title": "Pakistan Central Bank Governor Says Economy Has Entered Resilience Phase - www.tokenpost.com",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xZGlTYi1yYjVfcG5hVEtjMDZFeHlPRmpreWFzU0FSb0JNWmNqRmtDYm9qY204S3ZJcnczQmo4My1WaG9DNjJMOTdqOXc1WW04amFLSk54ZFIwdDQ?oc=5",
+      "description": "Pakistan Central Bank Governor Says Economy Has Entered Resilience Phase www.tokenpost.com",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Mon, 14 Dec 2026 10:52:41 GMT",
+      "date": "Tue, 15 Dec 2026 09:05:35 GMT",
       "photo": ""
     },
     {
-      "title": "Pakistan holds interest rate at 12 percent as Middle East conflict, wheat prices cloud inflation outlook - Arab News PK",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQamRLOG1VQ2U2N3hOUmp5eThPLUVjXzJzTndIbEJlNWpLbm1aeDYwV3JkSDJITFFMbnJWN2NyeVcwTmVJVzhENHViSzNBZm16NVVMQzNRYWk5bEpxeE5GZnZjOUxBdUxDVFZoZFZfWTdNblRxYlpMOWF2b21EMWdPdTJPVHZRYko1ZWZ0b2w1UlBiLTdEcGxNZjRfb3BHbHNrMmZpdWVfNTJQTV9reXdvQlBVa2t5T3ZaNUMwa2dhZXdUbWR1cmpQWEVtamlWdU51eUFKY2d1Z1pyNm1Y?oc=5",
-      "description": "Pakistan holds interest rate at 12 percent as Middle East conflict, wheat prices cloud inflation outlook Arab News PK",
+      "title": "Economic stability key to Pakistan’s Islamic finance transition: Schehzad - Mettis Global",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYklkbkpsNV9FdTRONkJ0eFhfQXBEU2NYb3lDcXoyQXA2VWZlTkw4WlFJY1F1bWwwZ1JTQmpoQjU1OXZuRUVlc21KLUpYOV83TlBnekRlMkpqdlBKY21xWGJSOGFaTFdwZWE0X0JaQ0hiMC0zQTZQcnNGWWNJUVJLb1FrU3FLMzdyMmw3OXJ6aXltQnhsOEZpZWdiaUU2VWRQTHh5TnBn?oc=5",
+      "description": "Economic stability key to Pakistan’s Islamic finance transition: Schehzad Mettis Global",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Mon, 14 Dec 2026 16:04:25 GMT",
+      "date": "Tue, 15 Dec 2026 04:59:00 GMT",
       "photo": ""
     },
     {
-      "title": "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTHJrX2tQRHZtSll2QjlwM0xPN2dENGxvcEZsVTNVcXNTUFQ0VnJzX0c2REZYZGJMNXFPVTVPVUpYVzkyWGxuM0FuSjBWQmRnaDlScGZVakJVRDR3czJwWlRHOTZ3N1Q1QzcyQzFPOUtwOUowSHB4cFkzWS1lckNFZWx1S1RGV1RNTXUteDlPMV9td2licVNaclRZLUc5SDBqM0dxcmJ2ajVhTi01RktxNDdReUo1bFVwRmVRblgxQmpMUmExckdz?oc=5",
-      "description": "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd Eurasia Review",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Mon, 14 Dec 2026 17:25:29 GMT",
-      "photo": ""
-    },
-    {
-      "title": "What ails Pakistan’s economic hub - Dawn",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aampGcTJXbUhCbWFBUDFQellGMnRxWERHdGp0M2tGVTJmOGJ5MU1NMXRuR1B6VkdHcmxKakxXWUc1ZW54NUhQdQ?oc=5",
-      "description": "What ails Pakistan’s economic hub Dawn",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Mon, 14 Dec 2026 01:58:51 GMT",
-      "photo": ""
-    },
-    {
-      "title": "کراچی میں زیادتی کے الزام میں 6 سالہ بچہ زیر حراست: ’بچی اب بڑے لڑکے کا بتا رہی ہے‘",
-      "link": "https://www.express.pk/story/2849466/karachi-6-year-old-boy-detained-on-charges-of-raping-4-year-old-girl-2849466",
-      "description": "تھانہ سرجانی پولیس نے والد کی مدعیت میں مقدمہ درج کر کے بچے کو اسکول سے حراست میں لیا، میڈیکل میں نتیجہ پازیٹیو آیا",
+      "title": "کراچی؛ میکے جانے پر جھگڑا، شوہر کی فائرنگ سے بیوی قتل، سسر شدید زخمی",
+      "link": "https://www.express.pk/story/2849601/mother-of-8-month-old-killed-in-karachi-house-shooting-husband-flees-2849601",
+      "description": "ملزم عادل سرکاری ملازم ہے اور پنجاب سے چند روز قبل چھٹیوں پر آیا ہوا تھا، ایس ایچ او ایاز خان",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Mon, 14 Dec 26 11:11:46 +0000",
+      "date": "Tue, 15 Dec 26 06:01:20 +0000",
       "photo": ""
     },
     {
-      "title": "دہشت گردی کے خلاف فوج، پولیس اور دیگر اداروں میں رابطہ ناگزیر ہے، فیلڈ مارشل",
-      "link": "https://www.express.pk/story/2849458/coordination-among-the-army-police-and-other-institutions-is-essential-in-the-fight-against-terrorism-says-field-marshal-2849458",
-      "description": "عاصم منیر کا کور ہیڈ کوارٹرز پشاور کا دورہ، صوبے کی مجموعی سکیورٹی صورتحال، جاری انٹیلی جنس بیسڈ آپریشنزپر بریفنگ",
-      "source": "Express Urdu",
+      "title": "’ریاست کے اندر ریاست‘ بنانے کا الزام، خیبر پختونخوا میں پولیس امن کمیٹیوں پر پابندی عائد",
+      "link": "https://www.bbc.com/urdu/articles/c615ejqpqgq9o?at_medium=RSS&at_campaign=rss",
+      "description": "آئی جی پولیس کے حکم نامے کے مطابق کوئی فرد یا گروہ پولیس کے اندر متوازی اتھارٹی قائم نہیں کر سکتا اور نہ ہی ریاست کے قانونی و انتظامی نظام سے باہر رہ کر پولیس کے نام پر سرگرمیاں جاری رکھ سکتا ہے۔",
+      "source": "BBC Urdu",
       "cat": "Crime",
-      "date": "Mon, 14 Dec 26 10:11:39 +0000",
-      "photo": ""
+      "date": "Tue, 15 Dec 2026 13:14:03 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4cc1/live/eb1760c0-f886-11f1-9640-53a78e398cb4.jpg"
     },
     {
       "title": "’مر گئیں تو رونے کا ناٹک کر لوں گا‘: پاکستان میں اے آئی کی مدد سے نانی کے قتل کی مبینہ منصوبہ بندی کرنے والے نوجوان کو کیسے ڈھونڈا گیا؟",
@@ -176,157 +178,139 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/13da/live/9500dec0-f7cb-11f1-9602-df1e2a6c7f07.jpg"
     },
     {
-      "title": "Changing Israeli Leaders Will Not End Crimes Against Palestinians, Says Pakistani Shia Scholar - ABNA English",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaVFNNkhFYXVGN0RtRnU5dDViZE9WSF9ST2JSdG9RSnJkU3Q5X0Z6a1ViQ1k5aGtRZFJBMnRGMzdlYzYxMzNFaTRjZ0pnZDZ0SW1sSzhuV205VW9vZkxMTGdzUjlEaTRnNnNpZHFRMnpYMmJKQWNJc3VqdThubE1JWlZ1bXpsTVowMnhWLTFDTTVQRW9GekpHUWh2N2pfSE5pVmc?oc=5",
-      "description": "Changing Israeli Leaders Will Not End Crimes Against Palestinians, Says Pakistani Shia Scholar ABNA English",
+      "title": "Islamic Emirate Denounces Pakistan Airstrikes as 'Crime and Terror' - TOLOnews",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tRWg2dE93NDRkUU9fSTQ1Z0h3Y2toZm5LZHF6OVZ4dGZYVmY4SkJxem9veG1GQUZsMGlleEZTa0hUMzVsNWVOeE05ODU0R082Ty11RzNTN1JYd1VhVVhuQ1hTMA?oc=5",
+      "description": "Islamic Emirate Denounces Pakistan Airstrikes as 'Crime and Terror' TOLOnews",
       "source": "Pakistan Crime",
       "cat": "Crime",
-      "date": "Sun, 13 Dec 2026 11:20:00 GMT",
+      "date": "Sun, 13 Dec 2026 16:02:31 GMT",
       "photo": ""
     },
     {
-      "title": "Man arrested for ‘murdering wife, her friend over honour’ in Karachi - Dawn",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUTRublFTR0dvU1ZiV2hHek9GQUNqRVVjZWdYdzhmU2tubjNqd1JYSFQ4ZFVfNnp5Rnp2Q3B6Q3Z2cjVZNVZ2djNFa3Z4QlBlNm9LNk1qU0diYkRNSmtHSldKUHhzQWNodGdvQnA2UENFYWdUM21vbTdac05sWXA0aE5SLWNWd3JMSjFQZ0VZZmpCdw?oc=5",
-      "description": "Man arrested for ‘murdering wife, her friend over honour’ in Karachi Dawn",
+      "title": "Three Arrested in Karachi Over Alleged Japanese Car Fraud - ProPakistani",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONW9iNWRRa3ZKZ01zWk9Lb1RkbmpyWndfbDIyblNycE94U2dGc2N3UGxmOWZJUjZoSE45ak5YX3V6ZllJVWNBTFRhdTNrVS1uRmljd2phYXFZeVVjbXN6QldKM2l1MmZ5NUVZUVpQRVJKRUxNdjNDT0JjZ2tqRFBjbGh6ZEFhM0N6V2FBMm01ZEJub0NlOU5DVdIBngFBVV95cUxQa3Y0ZnU0dWFrSVRYdmFZM2JJamRYejE0TmNCc21HeWJCNEpTZm1XaWpocGdGelBGRktjSTNhVTlqLUQ5WlFzd2s4aVUxV2lHVFZrLXlqZnBLdUhBYzVaTjRJQ0hUQXhVeTZ1OFRaTC01T2xOXzZmRFFkU0x3ZjNWaXlsdm85Ymg0aXlHcHJTVXM1VEpKLWwyc1doM1VVdw?oc=5",
+      "description": "Three Arrested in Karachi Over Alleged Japanese Car Fraud ProPakistani",
       "source": "Pakistan Crime",
       "cat": "Crime",
-      "date": "Sun, 13 Dec 2026 04:02:31 GMT",
+      "date": "Tue, 15 Dec 2026 10:59:26 GMT",
       "photo": ""
     },
     {
-      "title": "مچل مارش کے پاکستان سپر لیگ کھیلنے کے اعلان پر آئی پی ایل کا سخت اقدام کا عندیہ",
-      "link": "https://www.bbc.com/urdu/articles/ck8dvnzdvqzeo?at_medium=RSS&at_campaign=rss",
-      "description": "انڈین پریمیئر لیگ (آئی پی ایل) کے چیئرمین ارون دھومل کا کہنا ہے کہ آسٹریلوی کھلاڑی مچل مارش اور جنوبی افریقہ کے مارکو یانسن کی جانب سے آخری وقت میں دستبرداری کے فیصلے کے بعد لیگ کے معاہدوں سے متعلق قواعد کا جائزہ لیا جائے گا۔",
+      "title": "ضابطہ اخلاق کی خلاف ورزی اور سلو اوور ریٹ، پاکستان اور ویسٹ انڈین ٹیموں پر جرمانہ",
+      "link": "https://www.express.pk/story/2849600/tasmia-and-claxton-fined-for-breaching-icc-code-of-conduct-2849600",
+      "description": "دونوں کھلاڑیوں کے ڈسپلنری ریکارڈ میں تین تین ڈی میرٹ پوائنٹس کا بھی اضافہ کر دیا گیا",
+      "source": "Express Urdu",
+      "cat": "Sports",
+      "date": "Tue, 15 Dec 26 10:50:16 +0500",
+      "photo": ""
+    },
+    {
+      "title": "ڈیرل مچل اور بریسویل بھی پی ایس ایل کا حصہ، آئی پی ایل چھوڑ کر غیر ملکی کرکٹرز پاکستان سپر لیگ کا رُخ کیوں کر رہے ہیں؟",
+      "link": "https://www.bbc.com/urdu/articles/c64gn1eemn98o?at_medium=RSS&at_campaign=rss",
+      "description": "ڈیرل مچل کی لاہور قلندرز میں واپسی ایک ایسے وقت میں ہوئی ہے جب آسٹریلوی آل راؤنڈر مچل مارش کو بھاری معاوضے پر حیدرآباد کنگز مین کی جانب سے سائن کیے جانے کا معاملہ پاکستان اور انڈیا سمیت دنیا بھر کے کرکٹ حلقوں میں زیرِ بحث ہے۔",
       "source": "BBC Urdu",
       "cat": "Sports",
-      "date": "Mon, 14 Dec 2026 09:38:10 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1b9c/live/224b5140-f7a2-11f1-b770-bfef53247cca.jpg"
+      "date": "Tue, 15 Dec 2026 14:01:36 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/356b/live/798bc190-f88f-11f1-8c6e-a14b8e065084.jpg"
     },
     {
-      "title": "Pakistan's 'Poaching' Strategy Exposed: How PCB Is Luring Players Away From IPL - NDTV Sports",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNZ3lsaTRmVDJNU1ZybUFsN3ZhaG52WUd4cFBKV2FUcTJzNkVrMTNBbTdtQ0U2X0NqWDE5SnNJRVlXTGI0dUhTUUxzOGNwVzFFRmN6VGVBYm5JMkdtZHh5NkZkOFFTLVZNRzlPZEYxZjBHZDdNUzRIRmNKRnBaS0FlMkhOd0JsaXBfUzFoRnlXamtraDl4RUFDcU80aldIaENxQk9pSzQ0Z3RIUWFfX3VjbEJlNXVBaXRYWTRSUUVXZUhXa1JRZUI3NVhwSFp5WllORFI1eTE2c1FCTjRmdjVqOEJJZ09PY1h2a181emd0aGQ?oc=5",
-      "description": "Pakistan's 'Poaching' Strategy Exposed: How PCB Is Luring Players Away From IPL NDTV Sports",
+      "title": "PSL's IPL poaching spree exposes growing pay divide for Pakistani stars - Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObk5ZUDByd2c4eGNMdHNEcW5HLUhqaEVMWG1PODl1OXBERnM2Wk43aU1pMzYyQWZDSjVWQUlxU2lQUExGVkE2SVNuQm9acTg4aXVWY2NLcGN3ajRiX3NSLUgzZE9PVUIxajRjaWdUV2J5SWZTNld3UnlTWHdTeUsyaThNY2NhSFB1dFZxanQ1anZPWmNNWDBQVThBQmJqa2ZNNGc0NDlSNzEzb2xnQ2lqMUxNLXppcHRQNlQ5ZUxHclJiZm5DeWJySkZ6ZHVjemZRVWtOdXo1TF_SAd4BQVVfeXFMUG9tVWl4NVVxTkc0TTBWeFhTVEZHVEpVX19RamVieHAwRXpMdUNRVHpwMFFQc2JvRnJrWEFuVHNWVENUTnphcTNuYzJCZXNwZzlsSUNPOTFMM25ILXozbkU0cW9Ib05CWUlYUlNPS3JQcUJhT3FLek9pM2o3bFZEa2VHRksxWEFjY04yQ0dtSWN2UVlXUm1DMHkxTEcxQzg2ZnFybHJPcWlCdkxaQU9UY2Y3UFZEOG95WXV6OVBzMFBNMmtDbU53bk5CRmRVejdmWTVJR2hXZ0dibkhhWFJ3?oc=5",
+      "description": "PSL's IPL poaching spree exposes growing pay divide for Pakistani stars Business Standard",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Mon, 14 Dec 2026 13:18:35 GMT",
+      "date": "Tue, 15 Dec 2026 08:47:32 GMT",
       "photo": ""
     },
     {
-      "title": "Explained: How Pakistan Super League Is Stealing Overseas Stars From India - NDTV Sports",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX2taQVFEUVN5MWoxQl95V3pZckc3NVNqZzFtbnAxRm9TX3lFUEFlMDhwcVdCb1Y1TllCa0tseFNLN2xqNnI3R2xNVVlwTGVZX09GSWxubTQ0QUU1ZHVaWTVBeW5TT3h4QnFlWWNDeGxLeVlQb2FaMmJxRnoxemN3U3Rlb0FWTkk5UGhrN2dPbHNBQzNOOXBEQVNkbXVUVTRaSTAybldrRUYwUzc3WXFYMzZQRkFCdw?oc=5",
-      "description": "Explained: How Pakistan Super League Is Stealing Overseas Stars From India NDTV Sports",
+      "title": "IPL Vs PSL: Pakistan's T20 League Has Found A New Way To Steal The Indian Premier League's Stars - Outlook India",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVlN0cC1QTjRxOTZUN05VRm5yNjREUEhSODk2cmhvV1pfdnpxTEtieF96TEc3Nl9MNzNUN19DeTVGbW04RmZkNWFvaGw5dURaWmJOVTBoTk9rLWg0aUtwZmFGWlp0Tm5vRFVHa3FURE44T1NVZ3lkZTQ5eUFLdVdXSlRjcWZwY29hSEVxX2J1MjluaW9SX1JSTnpsNGRqQ2VmRWfSAa8BQVVfeXFMTzNFei0wODVkVU1rRzVwUDdtQngwWEFsd0JRSE42RWFmZGs0M0dVcTVNYzdhRmJvSUJvWkNGdlI5c0d5RURTNWRwVnFqWFVwd29UYTFaeVljVk9kUWY4bC1WOWpNT21JME5uVkxNUXZrdnhmT3huRk1Fdk5xOWJzR2c0Y3MwSkJnNlpJRi1HY2Zya182Q0Fha1NmTkR3VEM3QVFuLTBHbDJ5czBKUFhVbw?oc=5",
+      "description": "IPL Vs PSL: Pakistan's T20 League Has Found A New Way To Steal The Indian Premier League's Stars Outlook India",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Mon, 14 Dec 2026 10:33:29 GMT",
+      "date": "Mon, 14 Dec 2026 18:03:13 GMT",
       "photo": ""
     },
     {
-      "title": "13 GCWUS Sports Students Receive Scooties Under Punjab Programme - UrduPoint",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVdPUUNJTklLRm5KR3NYOFVUNU5UejlIczN6ZVUzX01zS08yTHdSWkpidDJXYnRJckROUlBUVVdKcG5Vb1k5VFJ6OHQ0RnNZbDBCaDAxcXh6Ti1tUENSVnllM01QY2xRc1NSN2t6TERGSEZUaFhTM1RzdnZDRVBiY0FJcnpaUXVwc21jVU1tWHpjMm80VjlFRkdiQ2I?oc=5",
-      "description": "13 GCWUS Sports Students Receive Scooties Under Punjab Programme UrduPoint",
+      "title": "Lalit Modi Takes Brutal Dig At PSL After IPL Stars Switch Allegiance To Pakistan: 'Show Your Balance Sheet' - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdVM1dDdVd3pSMFh2NjdyZE9pV19McGxhR1Q0MFR0OEktMzZZQnEwVHAxdWhRTUFRV28wb2lVb1lyQVJiZURHNjRzcGVLeGxQZV9lM1A1RDFSMEZwV01KUV9PYV8yS196WFlvYnBmSHdGMEJxN05MZHpwTS1yQmtEX2ZmQ1d5U0V5OU9OODd4YmlRYlBqbzRmc3BfYU92b0dnNGRzSmxtREhyVHhRMmphMEVOdTNvQXM5WkVhcXpPc1FJWDFJTFZ2czl2a3pEUlNLUjBsNVFiMkFpZU11UHdGWA?oc=5",
+      "description": "Lalit Modi Takes Brutal Dig At PSL After IPL Stars Switch Allegiance To Pakistan: 'Show Your Balance Sheet' NDTV Profit",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Mon, 14 Dec 2026 09:50:02 GMT",
+      "date": "Tue, 15 Dec 2026 10:31:32 GMT",
       "photo": ""
     },
     {
-      "title": "Mohsin Naqvi hints Pakistan could reconsider ACC membership - A Sports",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORGN1NFNLdnV6al9IVl9DOU9TTGlad3V0aEJTNzFVRHdJazlrd0dRRklTRXllQWhYM1BhSkFaVjZCT054aUYydHpocFh1aGRrWWdiSlRwbzFkbzllYy1YOURDZFlTVVByeHR0R3M4RVdSczl1UTZYdGhaTkxfdlY2U1NwdlVZZw?oc=5",
-      "description": "Mohsin Naqvi hints Pakistan could reconsider ACC membership A Sports",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Sun, 13 Dec 2026 13:36:05 GMT",
-      "photo": ""
-    },
-    {
-      "title": "باجوڑ میں پولیس ا ور سی ٹی ڈی کی کارروائی میں پولیو ٹیم پر حملہ کرنے والے 2 ٹارگٹ کلرز ہلاک",
-      "link": "https://www.express.pk/story/2849478/two-target-killers-who-attacked-a-polio-team-were-killed-in-an-operation-by-the-police-and-ctd-in-bajur-2849478",
-      "description": "دونوں ٹارگٹ کلرز سی ٹی ڈی کو 19 ٹارگٹ کلنگ اور حملوں میں مطلوب تھے",
+      "title": "بڑھتے ہوئے ریپ کیسز کی وجہ لِو اِن ریلیشن شپ ہے؛ بھارتی وزیراعلیٰ کے بیان پر ہنگامہ",
+      "link": "https://www.express.pk/story/2849635/goa-cm-pramod-sawant-controversial-remark-live-in-relationships-rape-cases-2849635",
+      "description": "گوا اسمبلی میں قائد حزب اختلاف یوری الیماو نے ریاست میں جنسی زیادتی کے بڑھتے مقمدات اور واقعات پر سوال اٹھایا تھا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 14 Dec 26 18:06:01 +0500",
+      "date": "Tue, 15 Dec 26 09:45:45 +0000",
       "photo": ""
     },
     {
-      "title": "کمال آر خان کے پونم پانڈے کے خلاف نازیبا تبصرے، اداکارہ نے پولیس میں شکایت کردی",
-      "link": "https://www.express.pk/story/2849477/krk-makes-indecent-remarks-about-poonam-pandey-actress-files-a-police-complaint-2849477",
-      "description": "کے آر کے نے مبینہ طور پر پونم کے بارے میں توہین آمیز اور قابلِ اعتراض تبصرے کیے تھے",
+      "title": "این ای ڈی یونیورسٹی کے طالب علم کی عالمی ڈیزائن مقابلے میں تیسری پوزیشن",
+      "link": "https://www.express.pk/story/2849632/ned-university-student-secures-third-position-in-global-design-challenge-2026-2849632",
+      "description": "21 نومبر سے 12 دسمبر 2026 تک منعقد ہونے والے اس مقابلے میں 20 سے زائد ممالک کے 50 سے زیادہ طلبا نے شرکت کی",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 14 Dec 26 18:05:28 +0500",
+      "date": "Tue, 15 Dec 26 09:36:01 +0000",
       "photo": ""
     },
     {
-      "title": "ریکوڈک حملے میں ہلاک دہشت گرد قمبر بخشی کے اہلخانہ کا لاتعلقی کا اعلان",
-      "link": "https://www.express.pk/story/2849475/qamber-bakshi-the-terrorist-who-was-killed-in-rekodik-attack-2849475",
-      "description": "قمبر کا گھناؤنا اقدام ہمارے خاندان کے لیے باعث شرمندگی اور ندامت ہے، ہم پہلے ہی تعلق ختم کرچکے تھے، بھائی",
+      "title": "کیا آج دنیا بھر میں انٹرنیٹ بند ہونے والا ہے؟",
+      "link": "https://www.express.pk/story/2849630/will-the-internet-shut-down-today-2849630",
+      "description": "یہ دعویٰ 13 دسمبر کو سوشل میڈیا پلیٹ فارم ایکس پر خود کو ’اسکائی نیٹ‘ کہنے والے ایک پراسرار اکاؤنٹ نے کیا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 14 Dec 26 18:00:35 +0500",
+      "date": "Tue, 15 Dec 26 14:21:51 +0500",
       "photo": ""
     },
     {
-      "title": "سکھر: اے آئی سے اپنی نانی کو قتل کرنے کے طریقے پوچھنے والا گرفتار",
-      "link": "https://www.express.pk/story/2849473/nccia-sukkur-2849473",
-      "description": "نوجوان مصنوعی ذہانت سے قتل کے طریقوں اورقانونی گرفت سے بچنے کے لیے طریقے مانگ رہاتھا",
+      "title": "شریا گھوشال نے ممبئی میں اپنے دو فلیٹس فروخت کردیے، کروڑوں کا منافع کمالیا",
+      "link": "https://www.express.pk/story/2849627/shreya-ghoshal-sold-two-of-her-flats-in-mumbai-earning-a-profit-of-crores-2849627",
+      "description": "2015 میں خریدی گئی اس پراپرٹی کی مالیت میں تقریباً 308 فیصد اضافہ ریکارڈ کیا گیا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 14 Dec 26 17:35:33 +0500",
+      "date": "Tue, 15 Dec 26 13:59:34 +0500",
       "photo": ""
     },
     {
-      "title": "کویت میں امریکی ڈرون مرکز کو ڈرون حملے میں تباہ کردیا؛ پاسداران انقلاب کا بڑا دعویٰ",
-      "link": "https://www.express.pk/story/2849460/iran-claims-destroying-us-drone-centre-kuwait-airbase-2849460",
-      "description": "امریکی فوج نے ایران کی فضائی حدود کی خلاف ورزی کرتے ہوئے مواصلاتی ٹاور پر فضائی حملے کی کوشش کی تھی",
+      "title": "خلیجی ممالک کی تیل پیداوار بحال، امریکا کاعالمی منڈیوں پر ایران کا دباؤ کم ہونے کا دعویٰ",
+      "link": "https://www.express.pk/story/2849631/bessent-gulf-oil-recovery-weakens-iran-global-market-leverage-2849631",
+      "description": "سعودی عرب، متحدہ عرب امارات اور عراق اپنی تیل کی پیداوار تنازع سے پہلے کی سطح پر لے آئے ہیں",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Mon, 14 Dec 26 10:18:10 +0000",
+      "date": "Tue, 15 Dec 26 09:28:20 +0000",
       "photo": ""
     },
     {
-      "title": "سپر مارٹس کے فریج ہیکنگ پر ایران کو یورپی یونین کی سزا؛ پاسداران انقلاب پر پابندیاں",
-      "link": "https://www.express.pk/story/2849459/eu-sanctions-iran-guards-cyber-unit-supermarket-fridge-hacks-2849459",
-      "description": "فرانس میں 11 اور 12 اکتوبر کو سائبر حملوں میں ہیکرز نے سپر مارکیٹوں کے فریج اور فریزر کا درجہ حرارت بڑھا دیا تھا",
+      "title": "مسلم گھرانوں میں طلاق کے بعد بچے کی حوالگی اور کفالت؛ دبئی عدالت کا اہم فیصلہ آگیا",
+      "link": "https://www.express.pk/story/2849625/dubai-court-upholds-joint-custody-muslim-family-dispute-2849625",
+      "description": "جوڑے کی علیحدگی 2021 میں ہوئی، بچہ والد اور دادی کیساتھ رہتا رہا جبکہ والدہ ہر اختتامِ ہفتہ پر ملاقات کرتی رہیں",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Mon, 14 Dec 26 10:17:59 +0000",
+      "date": "Tue, 15 Dec 26 13:48:48 +0500",
       "photo": ""
     },
     {
-      "title": "پیپلز پارٹی کی پی ٹی آئی قیادت سے ملاقات، انتخابی اصلاحات کمیٹی میں شمولیت کی دعوت",
-      "link": "https://www.express.pk/story/2849452/meeting-between-the-leadership-of-the-pti-and-the-peoples-party-2849452",
-      "description": "ملاقات میں اسد قیصر، بیرسٹر گوہر، علی ظفر، شیری رحمان، نوید قمر، وقار مہدی، محمود خان اچکزئی اور راجہ ناصر عباس شامل",
+      "title": "دبئی میں اڑنے والی ٹیکسی کی کامیاب آزمائشی پرواز",
+      "link": "https://www.express.pk/story/2849607/successful-test-flight-of-flying-taxi-in-dubai-2849607",
+      "description": "اڑنے والی الیکٹرک ٹیکسی نے دبئی انٹرنیشنل ایئرپورٹ سے دبئی مرینا تک کامیاب تجرباتی پرواز مکمل کرلی ہے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Mon, 14 Dec 26 09:44:10 +0000",
+      "date": "Tue, 15 Dec 26 11:22:22 +0500",
       "photo": ""
     },
     {
-      "title": "ایران کے پاس نہ تیل ہے نہ پیسہ، مہنگائی بھی ریکارڈ توڑ ہے؛ ٹرمپ",
-      "link": "https://www.express.pk/story/2849445/trump-iran-no-oil-no-money-nuclear-warning-2849445",
-      "description": "ایران کو کسی صورت جوہری ہتھیار حاصل کرنے کی اجازت نہیں دی جائے گی",
+      "title": "الخدمت فاؤنڈیشن کے تعاون سے این ڈی ایم اے نے غزہ کے لیے ایک اور امدادی کھیپ روانہ کر دی",
+      "link": "https://www.express.pk/story/2849604/ndma-dispatches-another-relief-shipment-to-gaza-with-alkhidmat-foundations-support-2849604",
+      "description": "الخدمت فاؤنڈیشن کے تعاون سے بھیجی گئی یہ 30ویں کھیپ 100 ٹن وزنی اشیائے ضروریہ پر مشتمل ہے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Mon, 14 Dec 26 08:43:57 +0000",
+      "date": "Tue, 15 Dec 26 06:07:55 +0000",
       "photo": ""
-    },
-    {
-      "title": "غیر ملکی کھلاڑیوں کی پی ایس ایل میں دلچسپی، آئی پی ایل انتظامیہ بوکھلا گئی",
-      "link": "https://www.express.pk/story/2849439/ipl-open-to-reviewing-2849439",
-      "description": "یہ پیش رفت مارکو جینسن اور مچل مارش کی جانب سے آئی پی ایل 2027 سے دستبرداری کے اعلان کے بعد سامنے آئی ہے",
-      "source": "Express Urdu",
-      "cat": "Strange",
-      "date": "Mon, 14 Dec 26 12:53:48 +0500",
-      "photo": ""
-    },
-    {
-      "title": "’ٹچ دی کار‘: شاپنگ مال میں 16 لاکھ کی گاڑی جیتنے کا انوکھا چیلنج جس نے کئی اعتراضات کو جنم دیا",
-      "link": "https://www.bbc.com/urdu/articles/c6jeqgwz75z0o?at_medium=RSS&at_campaign=rss",
-      "description": "انڈیا کی ریاست بہار کے شہر مظفرپور میں گاڑی جیتنے کا ایک منفرد مقابلہ کئی روز تک خبروں میں رہا۔ شہر کے ایک شاپنگ مال میں 16 لاکھ روپے مالیت کی گاڑی جیتنے کے لیے ’ٹچ دی کار چیلنج‘ کا انعقاد کیا گیا تھا۔",
-      "source": "BBC Urdu",
-      "cat": "Strange",
-      "date": "Mon, 14 Dec 2026 03:00:47 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fe79/live/60685b20-f767-11f1-a177-cdd300155b36.jpg"
     }
   ],
   "sources": [
@@ -352,7 +336,7 @@
     },
     {
       "source": "BBC World",
-      "added": 22,
+      "added": 24,
       "ok": true
     },
     {
@@ -368,7 +352,7 @@
     },
     {
       "source": "Sports Pakistan",
-      "added": 35,
+      "added": 34,
       "ok": true
     },
     {
