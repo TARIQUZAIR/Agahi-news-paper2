@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T19:15:33.280808+00:00",
-  "count": 33,
+  "generated_at": "2026-12-17T01:41:11.522028+00:00",
+  "count": 34,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -12,9 +12,18 @@
     "Strange": 2
   },
   "shortages": {
-    "Strange": 2
+    "Strange": 1
   },
   "items": [
+    {
+      "title": "کراچی، مختلف ٹریفک حادثات میں 2 افراد جاں بحق، ایک شدید زخمی",
+      "link": "https://www.express.pk/story/2849835/karachi-2-people-killed-one-critically-injured-in-various-traffic-accidents-2849835",
+      "description": "دونوں حادثات نامعلوم گاڑیوں کی ٹکر سے پیش آئے ہیں",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 17 Dec 26 00:29:05 +0500",
+      "photo": ""
+    },
     {
       "title": "پاکستان کی بھارت کیلیے فضائی حدود کی بندش میں مزید ایک ماہ کی توسیع",
       "link": "https://www.express.pk/story/2849816/pakistan-extends-closure-of-its-airspace-to-india-for-another-month-2849816",
@@ -48,16 +57,7 @@
       "description": "عدالت کے ذریعے سمندر پار پاکستانیوں کے کیسز 90 دنوں میں نمٹائے جائیں گے جبکہ خصوصی یونیورسٹی بھی بنائی جائے گی، کنڈی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Wed, 16 Dec 26 09:54:52 +0000",
-      "photo": ""
-    },
-    {
-      "title": "قائداعظم ٹرافی سلور: ایبٹ آباد نے پشاور وائٹس کو شکست دے کر ٹائٹل جیت لیا",
-      "link": "https://www.express.pk/story/2849786/quaid-e-azam-trophy-silver-abbottabad-defeats-peshawar-whites-to-win-the-title-2849786",
-      "description": "اس فتح کے ساتھ ہی اگلے سیزن کے لیے قائداعظم ٹرافی گولڈ میں ترقی حاصل کر لی ہے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Wed, 16 Dec 26 13:52:20 +0500",
+      "date": "Wed, 16 Dec 26 14:54:52 +0500",
       "photo": ""
     },
     {
@@ -106,6 +106,15 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0a73/live/62172d10-f579-11f1-9aeb-93c1e64a38f2.jpg"
     },
     {
+      "title": "مستحکم برآمدی پالیسی کی ضرورت",
+      "link": "https://www.express.pk/story/2849828/mustahkam-baramadi-policy-ki-zaroorat-2849828",
+      "description": "پاکستان کو اپنی برآمدات میں دنیا بھر کے لیے اضافہ کرنا ہوگا",
+      "source": "Express Urdu",
+      "cat": "Economy",
+      "date": "Wed, 16 Dec 26 20:36:29 +0500",
+      "photo": ""
+    },
+    {
       "title": "آئی ایم ایف سے ایک ارب 20 کروڑ ڈالر قرض کی منظوری: کیا پاکستان میں بجلی اور گیس مزید مہنگی ہو سکتی ہے؟",
       "link": "https://www.bbc.com/urdu/articles/cxyvdlnm6qyqo?at_medium=RSS&at_campaign=rss",
       "description": "آئی ایم ایف نے پاکستان پر زور دیا ہے کہ وہ توانائی کے شعبے میں اصلاحات جاری رکھے، جن میں بجلی اور گیس کے نرخوں میں ضروری ردوبدل بھی شامل ہے۔ اس کے علاوہ ٹیکس کے نظام کو مزید آسان اور مؤثر بنانے کی ضرورت پر بھی زور دیا گیا ہے۔",
@@ -115,17 +124,17 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a390/live/8b204740-f624-11f1-96c0-674ea22168dc.jpg"
     },
     {
-      "title": "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGppT3IwclZvaHBBcmNNNnNqam1pcklueGV6dXNXZjNMNFJmcUtvOEEwaWZxZUM3RERmMXFSTVJ0VUphRGd2Zmg1QzR0MDh5VE9LTGlhcE8yTlU0TW1rMHVvNE5sWHJwNnZZMFllVUxIdHA5ejVlVHd3WTN4VGgxQUpSVHloUDRvWjFab3Q5NkthYVo4ejlMakJhRng1RzR5dUliYmd2eHJGYUJnR3lQMnhSWG44emlfakRhY0VEVDZmUHhn?oc=5",
-      "description": "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook Arab News PK",
+      "title": "Pakistan weathers economic headwinds from ME conflict - The Express Tribune",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdGxuTGVvOENJU2hYc1dSMDZ1ek8zTmQ0OUFaVkFtS2ZsWEhMUVhUTE1SbGtPWk5jcXBOTEgzYk12aUlJQl9nTjdRRUFfU1VFS1ZyV3VEQUd6ZVhOV2FUeDROYUwzV2psVDViZVpKVEZLcURLS2hrNlhfbzFsUFFlY2w4TXoyV3RHc2ZkaHRwM3hUUlpX0gGcAUFVX3lxTE1uYU9qVWpIeXNFa3RQajhzUjEwVnBxMHlqZ21UeEZDTGptSzFzSGw5UjhHQlIzZjdSZkEzMHBoeGVXb0ZNVVg0dXk4SWVMLVl1TWVkdTNweHB6N3ptMmJMeUd1anFWeEdzVlRXS1RYeVpiZHpUcWZxSk10MERCcnlmT0N4SHE3c1lkdTFMX2VlaVR1M2RIUE9SUk0tVA?oc=5",
+      "description": "Pakistan weathers economic headwinds from ME conflict The Express Tribune",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Wed, 16 Dec 2026 15:06:49 GMT",
+      "date": "Thu, 17 Dec 2026 00:50:15 GMT",
       "photo": ""
     },
     {
       "title": "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUjYzNE9Jc3ZUOGtVVkZyem1yRFZqSGtaSFg5bUt1T3lXXzI2MFhtRW04azB2aFNfaG01OTFDc0ZUYTBHYVFBZU5VQ25NbkJlVUxmbXVyYVVGRlU5ZWsxV041aGtYMG55Rmc3dS12bHhORlBEZ3JRcjRDSjIwR3JUeTRSM0prYWFLRmJ5RVdycExvZU10SHJpZzdqejVPQ0VsZ1lWcnF6ang0YXZlMFJqRHdqMmp0aERvRVR1NXlwZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fN3NPaGt0ZnRoT0tvdFRFZldfdVVUTGlsa0VkLTFkRnllMWphVDN6aE5mVGt2SEppQUp0eGxDSEJBYTRva1EwOQ?oc=5",
       "description": "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures Dawn",
       "source": "Pakistan Economy",
       "cat": "Economy",
@@ -133,21 +142,48 @@
       "photo": ""
     },
     {
-      "title": "IMF says Pakistan stable but warns of population pressures - Business Recorder",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EMlFRZ2gzSlE1T3NxMXZPeU9uaDJGaXJSWWlLdmtXZWNiUVU5NlJyN2M4ZTRkd2l1S0l3d1h1bkJpSjkyWGM4M0l4eG9Pc2Fu0gFWQVVfeXFMTjNCcWJXMEJFMUlwTG52RV9hRGs0em1tU19jS1g2VF91VmdjTDdCZzZhTzNFR2lmUGtHazJkTTk1SG5ON0VvT3F5UmdXNkZuV0xSWjVvU0E?oc=5",
-      "description": "IMF says Pakistan stable but warns of population pressures Business Recorder",
+      "title": "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUGppT3IwclZvaHBBcmNNNnNqam1pcklueGV6dXNXZjNMNFJmcUtvOEEwaWZxZUM3RERmMXFSTVJ0VUphRGd2Zmg1QzR0MDh5VE9LTGlhcE8yTlU0TW1rMHVvNE5sWHJwNnZZMFllVUxIdHA5ejVlVHd3WTN4VGgxQUpSVHloUDRvWjFab3Q5NkthYVo4ejlMakJhRng1RzR5dUliYmd2eHJGYUJnR3lQMnhSWG44emlfakRhY0VEVDZmUHhn?oc=5",
+      "description": "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook Arab News PK",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Wed, 16 Dec 2026 16:56:43 GMT",
+      "date": "Wed, 16 Dec 2026 09:59:04 GMT",
       "photo": ""
     },
     {
-      "title": "IMF flags weak growth as Pakistan withstands Middle East eco - Pakistan Today",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmFISFJPRGJrMG01WWpZRWlEX0dZU0RBamI2UGlKLUJpX3RyT1FSalVDemFmUWZaZWlhdTVPR3IyTUN0dnZBWi1wUG9XOTlFSmFLd1dPQWRDYjhGWmJEZ2lfSXZTYTRHT1R6a3lOalFOVG5GWm5MTC1GZXlRVU14bnJmUUxUOTFyeWkwblFwVHIyZ1dYRHdkX3RqZVpzRm95aUs5OGF5UFJjMkdNMlMxUkdJT21mN1U?oc=5",
-      "description": "IMF flags weak growth as Pakistan withstands Middle East eco Pakistan Today",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Wed, 16 Dec 2026 18:09:03 GMT",
+      "title": "کراچی، دکان پر نامعلوم ملزمان کی فائرنگ سے نوجوان قتل",
+      "link": "https://www.express.pk/story/2849837/karachi-youth-shot-dead-by-unknown-assailants-at-shop-2849837",
+      "description": "ابتدائی طور پر واقعہ ذاتی دشمنی کا معلوم ہوتا ہے، پولیس",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Thu, 17 Dec 26 01:25:19 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، ملزم کو فرار کرانے کی جرم میں ہیڈ محرر اور ہیڈ کانسٹیبل کے خلاف مقدمہ درج",
+      "link": "https://www.express.pk/story/2849834/karachi-case-registered-against-head-muharrar-and-head-constable-for-helping-suspect-escape-2849834",
+      "description": "ملزم کو ساز باز کرتے ہوئے رقم لیکر اپنے اختیارات کا ناجائز استعمال کرتے ہوئے تھانے سے فرار کرا دیا",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Thu, 17 Dec 26 00:19:00 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، چھالیہ اسمگلر کی فائرنگ سے زخمی پولیس اہلکار دم توڑ گیا",
+      "link": "https://www.express.pk/story/2849820/karachi-police-officer-wounded-in-firing-by-betel-nut-smuggler-succumbs-to-injuries-2849820",
+      "description": "پانچ روز قبل ناردرن بائی پاس کے قریب اہلکار کو ڈمپر روکتے ہوئے زخمی کیا گیا تھا",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Wed, 16 Dec 26 20:05:30 +0500",
+      "photo": ""
+    },
+    {
+      "title": "ضمیر کا بوجھ، کراچی میں 23 سال بعد خاتون کے قتل میں ملوث ملزم نے از خود تھانے آکر گرفتاری دے دی",
+      "link": "https://www.express.pk/story/2849817/burdened-by-his-conscience-woman-murder-case-resolved-after-23-years-2849817",
+      "description": "ملزم زین العابدین اعلیٰ تعلیم یافتہ جبکہ دین اسلام کی تبلیغ کررہا تھا، 13 سال کی عمر میں چوری کے دوران پڑوسن نزہت کو قتل کیا تھا",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Wed, 16 Dec 26 19:23:03 +0500",
       "photo": ""
     },
     {
@@ -160,66 +196,12 @@
       "photo": ""
     },
     {
-      "title": "حنا جاوید قتل کیس: ’بظاہر تفتیش میں اثر و رسوخ استعمال ہوا‘ عدالتی کمیشن",
-      "link": "https://www.bbc.com/urdu/articles/c39w9z40r429o?at_medium=RSS&at_campaign=rss",
-      "description": "راولپنڈی میں حنا جاوید کے قتل کی تحقیقات سے متعلق قائم ایک رکنی عدالتی کمیشن کا کہنا ہے کہ بادی النظر میں مقدمے کی تحقیقات میں اثرو رسوخ استعمال ہوا ہے اور پنجاب حکومت نے مدعی مقدمہ کی جانب سے کسی درخواست کے بغیر اس مقدمے کی تفتیش کے حوالے سے فیکٹ فائنڈنگ کمیٹی تشکیل دے دی۔",
-      "source": "BBC Urdu",
-      "cat": "Crime",
-      "date": "Wed, 16 Dec 2026 15:19:04 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c4a/live/69d01220-f95b-11f1-a177-cdd300155b36.png"
-    },
-    {
-      "title": "خیبر پختونخوا میں ’پولیس امن کمیٹیاں‘ کیوں متنازع ہوئیں اور حکومت نے ان پر پابندی کیوں عائد کی؟",
-      "link": "https://www.bbc.com/urdu/articles/c615ejqpqgq9o?at_medium=RSS&at_campaign=rss",
-      "description": "آئی جی پولیس کے حکم نامے کے مطابق کوئی فرد یا گروہ پولیس کے اندر متوازی اتھارٹی قائم نہیں کر سکتا اور نہ ہی ریاست کے قانونی و انتظامی نظام سے باہر رہ کر پولیس کے نام پر سرگرمیاں جاری رکھ سکتا ہے۔",
-      "source": "BBC Urdu",
-      "cat": "Crime",
-      "date": "Tue, 15 Dec 2026 13:14:03 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4cc1/live/eb1760c0-f886-11f1-9640-53a78e398cb4.jpg"
-    },
-    {
-      "title": "At least two killed, eight injured in IED explosion outside police station in Pakistan’s Khairpur - Asia News Network",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSVA4NFNxeE9JXzVFUUN1S0toVThBRml6VjZ2ZmI4a0xfLXhwU0Nld0EyVUcyRUU1SHNPQjY3SjN5VHN1bXJvYXZKeW5vQk92NHBaQXNmUG9DY2V2aXlqQldoWDFkLTh4YjZ6QVJjYUlIMkZWNWJfM0t0TGdIZDBmVXFLejBDTGhBQXlFTFh4UVF3a2xhN2FJRjlSdDVyM0V6NXExdm9ZNHFFd1k3cnUtLWIzeTBfYWR3aFp2RVlB?oc=5",
-      "description": "At least two killed, eight injured in IED explosion outside police station in Pakistan’s Khairpur Asia News Network",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Wed, 16 Dec 2026 01:27:27 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Pakistan Targeted Firing: Four Dead Including Two Policemen In Khyber Pakhtunkhwa - Rediff.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNY0ZXSkVaN0NkcHA0MHdfMnIyZy0xMHVqT29ZemdhZ0dUMWNRMTFrVnhUV0dwT3BwT19DZTkxZFF3b0hNZklkQ2dlaHpUQWhLNGl3emNUZmVvSEdiNllyd1FjTjNuNnFKYkZyeDM0Tm9kWlBXSzhGd0czVVhNMExuUmlhWXFLeFhEMHFHd2dIQTM1Ymd5M3hleUM0QWU?oc=5",
-      "description": "Pakistan Targeted Firing: Four Dead Including Two Policemen In Khyber Pakhtunkhwa Rediff.com",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Tue, 15 Dec 2026 15:54:04 GMT",
-      "photo": ""
-    },
-    {
       "title": "انگلینڈ کے جونی بیرسٹو پی ایس ایل12 کیلیے اسلام آباد یونائیٹڈ کا حصہ بن گئے",
       "link": "https://www.express.pk/story/2849807/englands-jonny-bairstow-has-joined-islamabad-united-for-psl-12-2849807",
       "description": "اسلام آباد یونائیٹڈ نے 37 سالہ جونی بیرسٹو کے ساتھ 6 لاکھ امریکی ڈالر مالیت میں معاہدہ کیا ہے",
       "source": "Express Urdu",
       "cat": "Sports",
       "date": "Wed, 16 Dec 26 17:19:50 +0500",
-      "photo": ""
-    },
-    {
-      "title": "امریکا نے پاکستان کو شکست دے کرعالمی اسکواش ٹیم چیمپین شپ سے باہر کر دیا",
-      "link": "https://www.express.pk/story/2849788/the-us-defeated-pakistan-knocking-them-out-of-the-world-team-squash-championship-2849788",
-      "description": "پری کوارٹر فائنل میں امریکا نے بہترین کھیل پیش کرتے ہوئے 6مرتبہ کی عالمی چیمپین پاکستان ٹیم کو 1-2 سے زیر کیا",
-      "source": "Express Urdu",
-      "cat": "Sports",
-      "date": "Wed, 16 Dec 26 13:55:28 +0500",
-      "photo": ""
-    },
-    {
-      "title": "اسکواش کو دوبارہ کامن ویلتھ گیمز میں باضابطہ طور پر شامل کر لیا گیا",
-      "link": "https://www.express.pk/story/2849775/squash-has-been-officially-included-in-the-commonwealth-games-once-again-2849775",
-      "description": "پاکستان اسکواش کی تاریخ میں ایک نمایاں مقام رکھتا ہے اور اس کھیل میں متعدد عالمی اعزازات حاصل کرچکا ہے",
-      "source": "Express Urdu",
-      "cat": "Sports",
-      "date": "Wed, 16 Dec 26 12:53:01 +0500",
       "photo": ""
     },
     {
@@ -232,48 +214,75 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4b1/live/776e0c40-f940-11f1-8195-9b194497d3ab.jpg"
     },
     {
-      "title": "Rana Sanaullah seeks review of hockey and football federatio - Pakistan Today",
+      "title": "Rana Sanaullah seeks review of hockey and football federations’ finances - Pakistan Today",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUGNZc3VQNncxYVFEcjVjN2hkdlZyUXBOLUhqVk15NmoydXJmN1BLSmI1MllOckp4Z1JyLUxJUlBvbGhjek9ld3N3cm1nR1hSVTVnRjFSTV9BSl93SXI4OGR0amlVRzJ1NU5lOVJIMmRMcloyNlE3NlJiTk1sWThnWlpNNnlVUWlaOFBEcFlxOHlBR2NiQjF0MFo5YzhFemthOTU3dWxRQ3E1MHJ1aHpfczBwemF4dw?oc=5",
-      "description": "Rana Sanaullah seeks review of hockey and football federatio Pakistan Today",
+      "description": "Rana Sanaullah seeks review of hockey and football federations’ finances Pakistan Today",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Wed, 16 Dec 2026 18:14:07 GMT",
+      "date": "Wed, 16 Dec 2026 18:21:04 GMT",
       "photo": ""
     },
     {
-      "title": "دیپیکا پڈوکون نے اسکن کیئر برانڈ کے 55 فیصد حصص فروخت کردیے",
-      "link": "https://www.express.pk/story/2849815/deepika-padukone-sells-55-stake-in-skincare-venture-for-rs404-million-2849815",
-      "description": "بھارتی بیوٹی ریٹیل کمپنی نائیکا کاروبار کے حصص کے لیے 40 کروڑ 40 لاکھ بھارتی روپے تک کی ادائیگی کرے گی",
-      "source": "Express Urdu",
-      "cat": "World",
-      "date": "Wed, 16 Dec 26 18:45:24 +0500",
+      "title": "Sports patron Rizwan Aftab Ahmed gets key role in PSB - The Nation (Pakistan )",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObzhZd0tqWUpZemJWbkdDNlpqV0lfYUFMd1gtV1BicXpzS1lHNkdub0dpdVhuVzVvODY4RWN1Zmpac2FxUDdJSHh4eUdORFF3OUdzMm44ZVpqSVAzY2xKeEpRblFib0FCZy1FTWV3Yi1ZWVgwTTlJc2ZNUWEyUV95S3BKLWNzclRybTdnalZLRUU3dw?oc=5",
+      "description": "Sports patron Rizwan Aftab Ahmed gets key role in PSB The Nation (Pakistan )",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Tue, 15 Dec 2026 20:01:00 GMT",
       "photo": ""
     },
     {
-      "title": "’ماتربھومی‘ کے مقابلے میں ’ایتھا‘ کی کامیابی، شردھا کپور نے سلمان خان کےلیے کیا کہا؟",
-      "link": "https://www.express.pk/story/2849813/etha-success-over-matrubhoomi-what-did-shraddha-kapoor-say-about-salman-khan-2849813",
-      "description": "اب کسی بڑے اداکار کا نام ہی لوگوں کو سینما گھروں تک لانے کے لیے کافی نہیں، شردھا کپور",
-      "source": "Express Urdu",
-      "cat": "World",
-      "date": "Wed, 16 Dec 26 18:37:04 +0500",
+      "title": "Snubbing IPL: Meet Overseas Stars Headed To Pakistan Super League Instead - NDTV Sports",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0V6NGxJTjZ0U1dPakFuSmg2aWxuZzBlVTFwZHlpcVViMzdqaUFSRnBXUDFXOXVDcEV5VjNha0s3cFJLUVRRbUV3eDVHYmRyNm9TYkdNcVJoSjBaVldlM1BWXzlLbWNIbHVFQ2YtbnhRVzNfOWNUVGU3LWlFaGVVTjdlN0lYYmV2S1gwY0xLRFN3SnRrRGs5Q1Jzb0FONm1FT1pXcS1XbUdSSDlYcGNKdjBENA?oc=5",
+      "description": "Snubbing IPL: Meet Overseas Stars Headed To Pakistan Super League Instead NDTV Sports",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Wed, 16 Dec 2026 03:58:23 GMT",
       "photo": ""
     },
     {
-      "title": "فلم ’کنگ‘ میں ابھیشیک بچن کے خطرناک ولن روپ نے مداحوں کی توجہ حاصل کرلی",
-      "link": "https://www.express.pk/story/2849810/abhishek-bachchan-villain-persona-in-the-film-king-has-captured-the-attention-of-fans-2849810",
-      "description": "فلم میں ابھیشیک کی بدلی ہوئی شخصیت اور منفی کردار کو دیکھ کر ان کے اہل خانہ بھی متاثر ہوئے",
+      "title": "دولت یا عہدہ نہیں، احترام خاندان اور دیانت داری انسانی ترجیحات میں سرفہرست، عالمی سروے",
+      "link": "https://www.express.pk/story/2849831/respect-for-family-and-integritynot-wealth-or-statustop-the-list-of-human-priorities-global-survey-finds-2849831",
+      "description": "سروے میں پانچ اہم ترین اقدار میں خاندان 37.4 فیصد کیساتھ سرفہرست",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Wed, 16 Dec 26 17:59:25 +0500",
+      "date": "Wed, 16 Dec 26 17:21:43 +0000",
       "photo": ""
     },
     {
-      "title": "میٹا کا نوجوانوں کے لیے انسٹاگرام اور فیس بک پر نئی پابندیوں کا اعلان",
-      "link": "https://www.express.pk/story/2849809/meta-launches-changes-2849809",
-      "description": "بدھ کے روز متعارف کرائی گئی نئی سیٹنگز کے تحت والدین یہ پابندی بھی عائد کر سکیں گے",
+      "title": "صوابی میں امن کی بحالی کا روڈ میپ",
+      "link": "https://www.express.pk/story/2849829/swabi-mein-aman-ki-bahali-ka-roadmap-2849829",
+      "description": "صوابی کی دردبھری کہانی پر قلم اٹھانا میرے لیے آسان نہیں مگر میں یہ اذیت برداشت کرکے لکھتا رہتا ہوں",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Wed, 16 Dec 26 17:40:54 +0500",
+      "date": "Wed, 16 Dec 26 20:36:29 +0500",
+      "photo": ""
+    },
+    {
+      "title": "گوہر ہونے تک",
+      "link": "https://www.express.pk/story/2849827/gohar-hone-tak-2849827",
+      "description": "حمیرا اطہر کا شمار سینئر صحافیوں میں ہوتا ہے، وہ گزشتہ 50 برس سے مختلف اخبارات و جرائد میں فرائض انجام دے چکی ہیں",
+      "source": "Express Urdu",
+      "cat": "World",
+      "date": "Wed, 16 Dec 26 20:36:29 +0500",
+      "photo": ""
+    },
+    {
+      "title": "50 ارب ڈالر کا حساب اور خطے کی بدلتی مساوات",
+      "link": "https://www.express.pk/story/2849825/50-arab-dollar-ka-hisaab-aur-khitte-ki-badalti-musawaat-2849825",
+      "description": "کھاد اور توانائی کی قیمتوں میں اضافہ زراعت، نقل و حمل اور روزمرہ اشیائے ضروریہ کی لاگت کو متاثر کرتا ہے",
+      "source": "Express Urdu",
+      "cat": "World",
+      "date": "Wed, 16 Dec 26 20:36:28 +0500",
+      "photo": ""
+    },
+    {
+      "title": "شام: اقوامِ متحدہ کی فیسلیٹی پر اسرائیل کی گولہ باری، چار امن اہلکار ہلاک",
+      "link": "https://www.express.pk/story/2849822/israeli-artillery-fire-kills-four-un-peacekeepers-2849822",
+      "description": "واقعے میں نیپال سے تعلق رکھنے والے دو امن اہلکار ہلاک ہوئے جبکہ دیگر دو سے متعلق معلومات سامنے نہیں آسکی",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Wed, 16 Dec 26 20:25:52 +0500",
       "photo": ""
     },
     {
@@ -291,25 +300,25 @@
       "description": "سعودی وزارت داخلہ کے مطابق اس وقت مجموعی طور پر 39885 غیر ملکیوں کے خلاف قانونی کارروائی جاری ہے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Wed, 16 Dec 26 13:08:42 +0000",
+      "date": "Wed, 16 Dec 26 18:08:42 +0500",
       "photo": ""
     },
     {
-      "title": "بھٹ شاہ، قومی شاہراہ پر ٹرالر سے تصادم کے بعد گاڑی نہر میں گر گئی، 7 بچوں سمیت 10 جاں بحق",
-      "link": "https://www.express.pk/story/2849811/bhit-shah-a-vehicle-fell-into-a-canal-following-a-collision-with-a-trailer-on-the-national-highway-resulting-in-10-deaths-including-7-children-2849811",
-      "description": "مرنے والوں میں ایک خاتون، دو مرد شامل ہیں، سب کا تعلق ایک ہی خاندان سے ہے، ایس ایس پی مٹیاری",
-      "source": "Express Urdu",
+      "title": "جنوبی شام میں اسرائیلی بمباری، اقوامِ متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک",
+      "link": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
+      "description": "اسرائیلی فوج کے مطابق جنوبی شام میں ایک کارروائی کے دوران توپ کا ایک گولہ غلطی سے اقوامِ متحدہ کے ایک کیمپ پر جا گرا، جس کے نتیجے میں اقوام متحدہ کی امن فوج میں شامل دو نیپالی اہلکار ہلاک اور تقریباً 10 افراد زخمی ہوئے۔ شام نے حملے کی مذمت کرتے ہوئے اسے بین الاقوامی قانون کی خلاف ورزی قرار دیا ہے، جبکہ اسرائیل نے واقعے کی تحقیقات کا اعلان کیا ہے۔",
+      "source": "BBC Urdu",
       "cat": "Middle East",
-      "date": "Wed, 16 Dec 26 12:59:54 +0000",
-      "photo": ""
+      "date": "",
+      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd8c/live/016b3270-f96d-11f1-aa4a-73337801dd7a.jpg"
     },
     {
-      "title": "رونالڈو، ایمباپے اور لامین یامال 28 دسمبر کو ایک ساتھ دبئی میں جلوہ گر ہوں گے",
-      "link": "https://www.express.pk/story/2849792/ronaldo-mbappe-and-lamine-yamal-will-appear-together-in-dubai-on-december-28-2849792",
-      "description": "ایوارڈز کی تاریخ میں یہ دوسرا موقع ہے جب شائقین کو تقریب میں براہِ راست شرکت کا موقع دیا جا رہا ہے",
+      "title": "مہنگائی روکنے میں انتظامی عدم دلچسپی",
+      "link": "https://www.express.pk/story/2849826/mehangai-rokne-mein-intizami-adam-e-dilchaspi-2849826",
+      "description": "لوگ پھر بھی پرندوں کا خیال رکھتے ہیں اور ثواب سمجھ کر شہروں میں جگہ جگہ پرندوں کو دانہ ضرور میسر ہے",
       "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Wed, 16 Dec 26 14:39:51 +0500",
+      "cat": "Strange",
+      "date": "Wed, 16 Dec 26 20:36:28 +0500",
       "photo": ""
     }
   ],
@@ -336,14 +345,13 @@
     },
     {
       "source": "BBC World",
-      "added": 27,
+      "added": 28,
       "ok": true
     },
     {
       "source": "Arab News",
-      "added": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "added": 35,
+      "ok": true
     },
     {
       "source": "CNN",
@@ -357,7 +365,7 @@
     },
     {
       "source": "Pakistan Economy",
-      "added": 35,
+      "added": 34,
       "ok": true
     },
     {
