@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T09:12:56.600107+00:00",
-  "count": 33,
+  "generated_at": "2026-12-17T17:36:15.066652+00:00",
+  "count": 34,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -12,124 +12,115 @@
     "Strange": 2
   },
   "shortages": {
-    "Strange": 2
+    "Strange": 1
   },
   "items": [
     {
-      "title": "کراچی میں بلوچستان کی یخ بستہ ہواؤں سے سردی کی شدت بڑھ گئی",
-      "link": "https://www.express.pk/story/2849905/cold-intensifies-in-karachi-as-chilly-winds-blow-from-balochistan-2849905",
-      "description": "کراچی میں آج 10 تا 25 کلومیٹر فی گھنٹہ کی رفتار سے شمال مشرقی سمت سے خُشک ہوائیں متوقع ہیں",
+      "title": "فیلڈ مارشل کا دورہ کراچی، 100 صنعتی یونٹس پر مشتمل ملیر انڈسٹریل پارک کے سنگ بنیاد کا خیر مقدم",
+      "link": "https://www.express.pk/story/2849972/field-marshals-visit-to-karachi-welcome-extended-to-the-foundation-stone-laying-of-the-malir-industrial-park-comprising-100-industrial-units-2849972",
+      "description": "فیلڈ مارشل نے کراچی دورے کے دوران شپ یارڈ اینڈ انجینئرنگ ورکس اور ملیر انڈسٹریل پارک میں امور کار کا مشاہدہ کیا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 17 Dec 26 03:00:00 +0000",
+      "date": "Thu, 17 Dec 26 10:36:17 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی؛ رہائشی زمین پر کمرشل سرگرمیوں کے خلاف ایس بی سی اے کو کارروائی کی ہدایت",
-      "link": "https://www.express.pk/story/2849898/karachi-sbca-directed-to-take-action-against-commercial-activities-on-residential-land-2849898",
-      "description": "غیر قانونی تعمیرات پرایس بی سی اے کو درخواست دی، مگر کارروائی نہیں کی گئی، درخواست گزار",
+      "title": "ملک کے بالائی اور وسطی علاقوں میں بارش و برف باری کی پیش گوئی",
+      "link": "https://www.express.pk/story/2849970/rain-and-snowfall-forecast-in-upper-and-central-regions-of-the-country-2849970",
+      "description": "بلوچستان اور خیبر پختونخوا میں گرج چمک کے ساتھ بارش اور برفباری، اسلام آباد، راولپنڈی، مری، لاہور، گوجرانوالہ، سیالکوٹ و دیگر شہروں میں بارش کا امکان ہے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 17 Dec 26 02:36:26 +0000",
+      "date": "Thu, 17 Dec 26 10:26:16 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی؛ 36 منزلہ تعمیر عمارت کے باعث غیر ملکی سفارتخانے کے سیکیورٹی خدشات",
-      "link": "https://www.express.pk/story/2849886/karachi-security-concerns-raised-by-a-foreign-embassy-due-to-a-36-story-building-under-construction-2849886",
-      "description": "ڈسٹرکٹ انٹیلی جنس کمیٹی نے عمارت کو غیر ملکی قونصل خانے کے لیے سیکیورٹی خطرہ قرار دیا ہے، سرکاری وکیل",
+      "title": "مؤثر بلدیاتی نظام کے بغیر اختیارات نچلی سطح تک منتقل نہیں ہوسکتے، احسن اقبال",
+      "link": "https://www.express.pk/story/2849938/the-demand-for-new-provinces-is-not-unconstitutional-however-consultation-and-consensus-are-essential-says-ahsan-iqbal-2849938",
+      "description": "نئے صوبوں کا مطالبہ غیرآئینی نہیں تاہم مشاورت اور اتفاق رائے ضروری ہے، وزیر منصوبہ بندی، کراچی میں خطاب",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 17 Dec 26 02:09:24 +0000",
+      "date": "Thu, 17 Dec 26 07:01:36 +0000",
       "photo": ""
     },
     {
-      "title": "بابائے قوم کی 150ویں سالگرہ؛ پروفیشنلز کا افکارِ قائد پر عمل پیرا ہونے کے عزم کا اعادہ",
-      "link": "https://www.express.pk/story/2849885/150th-birth-anniversary-of-the-father-of-the-nation-professionals-reiterate-commitment-to-follow-the-ideals-of-the-quaid-2849885",
-      "description": "محنت، لگن اور تحقیق کے ذریعے پاکستان کو ترقی کی نئی بلندیوں تک پہنچائیں گے، پروفیشنلز",
+      "title": "حافظ نعیم کا پنجاب میں بلدیاتی انتخابات ملتوی کرنے کے فیصلے کو چیلنج کرنے کا اعلان",
+      "link": "https://www.express.pk/story/2849937/hafiz-naeem-announces-challenge-to-the-decision-to-postpone-local-government-elections-in-punjab-2849937",
+      "description": "انتخابات ملتوی ہونا مریم نواز حکومت کی عوام دشمنی ہے، یہ لوگ عدالتوں کے پیچھے چھپ کر جمہوریت پر ڈاکا ڈالتے ہیں، حافظ نعیم",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 17 Dec 26 02:03:26 +0000",
+      "date": "Thu, 17 Dec 26 06:53:47 +0000",
       "photo": ""
     },
     {
-      "title": "پاکستان پر عالمی اعتماد؛ ایچ ایم ڈی گلوبل کی موبائل فون مینوفیکچرنگ میں سرمایہ کاری",
-      "link": "https://www.express.pk/story/2849880/global-confidence-in-pakistan-hmd-global-invests-in-mobile-phone-manufacturing-2849880",
-      "description": "موبائل فونز کی مقامی تیاری کے نتیجے میں ملک میں روزگار کے مواقع بڑھیں گے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 17 Dec 26 01:55:04 +0000",
-      "photo": ""
-    },
-    {
-      "title": "ہمسایہ ممالک میں دخل اندازی؛ گنگا آبی معاہدے میں تاخیر بنگلا دیش کیخلاف نئی بھارتی چال",
-      "link": "https://www.express.pk/story/2849875/interference-in-neighboring-countries-delay-in-ganga-water-treaty-is-a-new-indian-ploy-against-bangladesh-2849875",
-      "description": "مشرقی پاکستان کی علیحدگی کے بعد سے بھارت بنگلا دیش کو اپنے زیرِاثررکھنے کا خواہاں رہا ہے، ماہرین",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 17 Dec 26 06:28:21 +0500",
-      "photo": ""
-    },
-    {
-      "title": "ریلوے کی پریمیم ٹرین قراقرم ایکسپریس کا کراچی سے لاہور کے درمیان اہم اسٹاپ ختم",
-      "link": "https://www.express.pk/story/2849874/pakistan-railways-removes-key-stop-of-karakoram-express-between-karachi-and-lahore-2849874",
-      "description": "نجی شعبے کی کمپنی پرائم ریل کے زیرِ انتظام چلنے والی قراقرم ایکسپریس کراچی سے فیصل آباد کے راستے لاہور تک سفر کرتی ہے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 17 Dec 26 01:28:10 +0000",
-      "photo": ""
-    },
-    {
-      "title": "پاکستان میں خواتین کے بینک اکاؤنٹس اور ڈیجیٹل والٹس کی تعداد 9 کروڑ سے تجاوز کر گئی",
-      "link": "https://www.express.pk/story/2849869/the-number-of-bank-accounts-and-digital-wallets-held-by-women-in-pakistan-has-exceeded-90-million-2849869",
-      "description": "اسٹیٹ بینک کے اعداد و شمار سامنے آگئے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 17 Dec 26 06:02:00 +0500",
-      "photo": ""
-    },
-    {
-      "title": "محمدعلی جناح سے بانیٔ پاکستان تک؛ قومی بیداری،مسلم لیگ کی قیادت اور قائداعظم کا لقب",
-      "link": "https://www.express.pk/story/2849863/from-muhammad-ali-jinnah-to-the-founder-of-pakistan-national-awakening-leadership-of-the-muslim-league-and-the-title-of-quaid-e-azam-2849863",
-      "description": "1934میں آل انڈیا مسلم لیگ کی مستقل صدارت سنبھال کر قائداعظم محمد علی جناح نے مسلمانوں کو ایک نئی امید دلائی",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 17 Dec 26 00:55:03 +0000",
-      "photo": ""
-    },
-    {
-      "title": "پنجاب میں بلدیاتی انتخابات کا شیڈول معطل: وفاقی آئینی عدالت کا حکم",
-      "link": "https://www.bbc.co.uk/urdu/live/c64gn14x53dxt?at_medium=RSS&at_campaign=rss",
-      "description": "عدالت نے پنجاب کے بلدیاتی قانون کو کالعدم قرار دینے کی درخواست پر اٹارنی جنرل اور ایڈووکیٹ جنرل پنجاب سمیت تمام فریقین کو نوٹس بھی جاری کر دیے ہیں۔ یاد رہے کہ الیکشن کمیشن نے پنجاب میں دو مرحلوں میں بلدیاتی انتخابات کروانے کے شیڈول کا اعلان بھی کر رکھا تھا جس کے مطابق پہلے مرحلے کے لیے انتخابات کی پولنگ سات فروری 2027 کو ہونا تھی۔",
+      "title": "پاکستانی فوج کے ہتھیار ڈالنے کی تقریب سے مکتی باہنی کے سربراہ جنرل عثمانی کی عدم موجودگی کا معمہ اور سازشی نظریات",
+      "link": "https://www.bbc.com/urdu/articles/cq0k664jerp0o?at_medium=RSS&at_campaign=rss",
+      "description": "اگرچہ جنرل عثمانی کو اپنی زندگی میں اس نوعیت کے سوالات کا سامنا کرنا پڑا تھا، لیکن ایسی کوئی معلومات دستیاب نہیں ہیں جن سے پتا چل سکے کہ انھوں نے خود اس معاملے پر کبھی عوامی سطح پر کوئی تبصرہ کیا ہو یا اس بارے میں کچھ لکھا ہو۔",
       "source": "BBC Urdu",
       "cat": "National",
-      "date": "",
-      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f88b/live/9a9c4880-f9e0-11f1-83aa-1be806eb3ef7.jpg"
+      "date": "Thu, 17 Dec 2026 11:27:02 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e63d/live/bc47c3f0-f991-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "پاکستان اسٹاک ایکسچینج میں شدید مندی؛ انڈیکس 1910 پوائنٹس گر گیا",
-      "link": "https://www.express.pk/story/2849878/severe-downturn-at-the-pakistan-stock-exchange-index-falls-by-1910-points-2849878",
-      "description": "گراوٹ کے نتیجے میں کے ایس ای 100 انڈیکس ایک لاکھ 67 ہزار900 پوائنٹس کی سطح کو چھو چکا ہے",
-      "source": "Express Urdu",
-      "cat": "Economy",
-      "date": "Thu, 17 Dec 26 01:46:19 +0000",
+      "title": "مشرقی پاکستان سے آخری پرواز: سرینڈر سے انکار کرنے والے پاکستانی فوجی اور ڈھاکہ سے فرار کی کہانی",
+      "link": "https://www.bbc.com/urdu/articles/cjdrj45l1djo?at_medium=RSS&at_campaign=rss",
+      "description": "یہ 15 دسمبر 1971 کی رات تھی۔ پاکستانی فوج کی جانب سے انڈیا کے سامنے باضابطہ طور پر ہتھیار ڈالنے کی تیاریاں جاری تھیں اور ڈھاکہ میں تعینات پاکستان آرمی کی فورتھ ایوی ایشن سکواڈرن کو حکم ملا تھا کہ اپنے ہیلی کاپٹر اور اسلحہ تباہ کر دیں۔",
+      "source": "BBC Urdu",
+      "cat": "National",
+      "date": "Thu, 17 Dec 2026 02:27:18 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b32/live/d93ddd90-d940-11f0-8795-699882bb8db2.png"
+    },
+    {
+      "title": "پسنی حملے میں خیبرپختونخوا کے ایک ہی خاندان کے چھ افراد کی ہلاکت: ’حملہ آوروں نے شناخت دیکھی اور گاڑی سے اُتار کر فائرنگ کر دی‘",
+      "link": "https://www.bbc.com/urdu/articles/c6ly5ke3dvw4o?at_medium=RSS&at_campaign=rss",
+      "description": "15 دسمبر کو بلوچستان کے شہر پسنی میں عسکریت پسندوں کے حملے میں ہلاک ہونے والے دس شہریوں میں سے چھ کا تعلق خیبرپختونخوا کے علاقے لوئر دیر سے تھا۔ یہ چھ افراد قریبی رشتہ دار تھے اور اہلخانہ کے مطابق حملہ آوروں نے اُن کی شناخت کی تصدیق کے بعد فائرنگ کر کے ہلاک کیا۔",
+      "source": "BBC Urdu",
+      "cat": "National",
+      "date": "Wed, 16 Dec 2026 16:22:39 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6924/live/f2df90b0-f94a-11f1-91f0-89536d3253f4.jpg"
+    },
+    {
+      "title": "’خادم! آج رات‘: پاکستانی جنرل کی ڈھاکہ کو ’ملیامیٹ‘ کرنے کی دھمکی اور ’کانپتے ہاتھوں‘ سے ہتھیار ڈالنے کی دستاویز پر دستخط تک",
+      "link": "https://www.bbc.com/urdu/articles/c3vg2x5jwj17o?at_medium=RSS&at_campaign=rss",
+      "description": "16 دسمبر 1971 کو جنرل نیازی نے ڈھاکہ میں ہتھیار ڈالے، لیکن اس سے پہلے مشرقی پاکستان میں کیا کچھ ہو رہا تھا؟ پاکستانی فوجی افسروں کی یادداشتوں کی روشنی میں سیاسی بحران، فوجی قیادت کے اختلافات اور آپریشن سرچ لائٹ کی کہانی۔",
+      "source": "BBC Urdu",
+      "cat": "National",
+      "date": "Wed, 16 Dec 2026 06:29:41 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6311/live/5142fed0-f860-11f1-9530-a1ac7bb3bb16.jpg"
+    },
+    {
+      "title": "گھروں میں کام کرنے والے بچوں پر تشدد کا ذمہ دار کون؟",
+      "link": "https://www.bbc.com/urdu/watch/c64gnyryydzlo?at_medium=RSS&at_campaign=rss",
+      "description": "اِس ہفتے کے سیربین میں ہم نے پاکستان میں گھروں میں کام کرنے والے بچوں پر تشدد کے واقعات اور اُن کی وجوہات کا جائزہ لیا ہے۔ آخر اِن بچوں پر تشدد اور بغص واقعات میں اِن کی ہلاکت کا ذمہ دار کون ہے؟",
+      "source": "BBC Urdu",
+      "cat": "National",
+      "date": "Sat, 12 Dec 2026 10:16:57 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9fa/live/e34d8330-f48d-11f1-a11e-7d1d67700488.jpg"
+    },
+    {
+      "title": "Making room for girls to play sport in Chitral, Pakistan - Aga Khan Development Network",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTkxDLUc0NXI4NU9SUmg2WGlTX0JQN0d0VVQ5enFiUDJ3Yzl3VlVQai03dE9HdDJjelQxVDh0RFFhdFZ1S0RUQVg5cm83NG15VXNMSHEtYXpNMk85ZDk2ektEUlZoMzNpM190cjJSYjBjMDc4X3FaNXhGdW1qOWlIczlLdTFTS3lqdlU5b0p2T1VQRVY2NllIbnpVWHlFVUtudEg0Zk1WNF9QUjJQ?oc=5",
+      "description": "Making room for girls to play sport in Chitral, Pakistan Aga Khan Development Network",
+      "source": "Sports Pakistan",
+      "cat": "National",
+      "date": "Thu, 17 Dec 2026 13:49:35 GMT",
       "photo": ""
     },
     {
-      "title": "پاکستانی معیشت بہتری کی جانب؛ کاروباری اعتماد میں مسلسل اضافے کا رجحان",
-      "link": "https://www.express.pk/story/2849870/pakistani-economy-heading-toward-improvement-trend-of-sustained-growth-in-business-confidence-2849870",
-      "description": "معاشی اشاریے ظاہر کرتے ہیں کہ حکومت کے طویل مدتی اصلاحات کے ملکی معیشت پر حوصلہ افزا اثرات مرتب ہو رہے ہیں",
+      "title": "پشاور میں فوج اور سی ٹی ڈی کی کارروائی، تین دہشت گرد ہلاک، خوارجی کمانڈر فرار",
+      "link": "https://www.express.pk/story/2849976/operation-by-the-army-and-ctd-in-peshawar-three-terrorists-killed-khariji-commander-escapes-2849976",
+      "description": "ہلاک دہشت گردوں کے قبضے سے 3 کلاشنکوف، 7 میگزین اور متعدد کارتوس برآمد ہوئے ہیں",
       "source": "Express Urdu",
       "cat": "Economy",
-      "date": "Thu, 17 Dec 26 01:06:09 +0000",
+      "date": "Thu, 17 Dec 26 11:47:00 +0000",
       "photo": ""
     },
     {
-      "title": "اسلام آباد کے مضافات میں تیل اور گیس کے نئے ذخائر دریافت",
-      "link": "https://www.express.pk/story/2849868/new-oil-and-gas-reserves-discovered-on-the-outskirts-of-islamabad-2849868",
-      "description": "او جی ڈی سی ایل نے نئی دریافت سے متعلق پاکستان اور لندن اسٹاک ایکسچینج کو آگاہ کر دیا",
+      "title": "کراچی میں دودھ کی فی کلو قیمت میں اچانک بڑا اضافہ",
+      "link": "https://www.express.pk/story/2849968/significant-increase-in-the-price-of-milk-per-kg-in-karachi-2849968",
+      "description": "دودھ کی فی کلو قیمت 250 روپے مقرر، کمشنر کراچی نے نوٹی فکیشن جاری کردیا",
       "source": "Express Urdu",
       "cat": "Economy",
-      "date": "Thu, 17 Dec 26 01:01:59 +0000",
+      "date": "Thu, 17 Dec 26 15:24:18 +0500",
       "photo": ""
     },
     {
@@ -151,39 +142,48 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/481b/live/82dc1b30-f86e-11f1-9530-a1ac7bb3bb16.jpg"
     },
     {
-      "title": "کراچی؛ ڈمپر کی ٹکر سے موٹر سائیکل سوار 17 سالہ نوجوان جاں بحق",
-      "link": "https://www.express.pk/story/2849893/17-year-old-motorcyclist-killed-in-dumper-collision-in-karachi-2849893",
-      "description": "پولیس نے حادثے میں ملوث ڈمپر ڈرائیور حمید کو گرفتار کرلیا",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Thu, 17 Dec 26 02:23:14 +0000",
+      "title": "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOblNIUWViQ1hpM3JhTWRLdC1PX3N0c18tMVdlM0ZvaHlRSHhMc0xhcVdPdWplWTE5SjNVVE9zdGROU3M2dVhNMk94MXQwQzdoWnhBVWpTNHVzTTVMTzVYSmpmWjE1RGlFOHk4NDZzSjlsdUF1SFptbEtnalU0NGFJT05CU2ZjWS00UjZnU05hbF9tVFlWdFJPY2ExbVNOQQ?oc=5",
+      "description": "The Role of Digital Payments in Pakistan's Online Economy Augusta Free Press",
+      "source": "Sports Pakistan",
+      "cat": "Economy",
+      "date": "Tue, 15 Dec 2026 18:59:34 GMT",
       "photo": ""
     },
     {
-      "title": "خیبر پختونخوا؛ شہریوں نے پولیس امن کمیٹیوں پرپابندی کےفیصلےکوخوش آئند قرار دیدیا",
-      "link": "https://www.express.pk/story/2849864/khyber-pakhtunkhwa-citizens-welcome-the-decision-to-ban-police-peace-committees-2849864",
-      "description": "امن کمیٹیاں ذاتی مفادات پورے کرنے کے لیے پولیس کواستعمال کرنےکاذریعہ بن گئی تھیں، شہری",
+      "title": "کروڑوں کے گھر کا قرضہ؛ امریکا میں بھارتی نژاد شخص کی بیوی اور بیٹی کو قتل کرکے خودکشی",
+      "link": "https://www.express.pk/story/2849958/indian-origin-man-kills-wife-daughter-suicide-california-2849958",
+      "description": "سندیپ دیب، اہلیہ سندھیا راؤ اور 16 سالہ بیٹی کیونا کی لاشیں 10 دسمبر کو لاس آلٹوس میں واقع انکی رہائش گاہ سے ملی تھیں",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Thu, 17 Dec 26 05:55:05 +0500",
+      "date": "Thu, 17 Dec 26 14:31:24 +0500",
       "photo": ""
     },
     {
-      "title": "حنا جاوید قتل کیس: ’بظاہر تفتیش میں اثر و رسوخ استعمال ہوا‘ عدالتی کمیشن",
-      "link": "https://www.bbc.com/urdu/articles/c39w9z40r429o?at_medium=RSS&at_campaign=rss",
-      "description": "راولپنڈی میں حنا جاوید کے قتل کی تحقیقات سے متعلق قائم ایک رکنی عدالتی کمیشن کا کہنا ہے کہ بادی النظر میں مقدمے کی تحقیقات میں اثرو رسوخ استعمال ہوا ہے اور پنجاب حکومت نے مدعی مقدمہ کی جانب سے کسی درخواست کے بغیر اس مقدمے کی تفتیش کے حوالے سے فیکٹ فائنڈنگ کمیٹی تشکیل دے دی۔",
+      "title": "’سکون کی نیند نہیں سو پاتا‘: کراچی میں 23 سال پرانے قتل کا معمہ اور خود گرفتاری پیش کرنے والے شخص نے پولیس کو کیا بتایا؟",
+      "link": "https://www.bbc.com/urdu/articles/c57422d3kgl4o?at_medium=RSS&at_campaign=rss",
+      "description": "بدھ کے روز 23 سال پرانے کیس میں اس وقت ایک ڈرامائی موڑ آیا جب ایک شخص جمشید کورٹر پولیس سٹیشن میں آیا اور دعویٰ کیا کہ اس نے ایک خاتون کا قتل کیا تھا۔",
       "source": "BBC Urdu",
       "cat": "Crime",
-      "date": "Wed, 16 Dec 2026 15:19:04 GMT",
+      "date": "Thu, 17 Dec 2026 13:52:37 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4a6/live/0e3a42c0-fa21-11f1-a380-ff5aea4ad335.jpg"
+    },
+    {
+      "title": "حنا جاوید قتل کیس: پراسیکیوٹر جنرل کا فیکٹ فائنڈنگ کمیٹی کی رپورٹ کی حمایت سے انکار",
+      "link": "https://www.bbc.com/urdu/articles/c39w9z40r429o?at_medium=RSS&at_campaign=rss",
+      "description": "پنجاب کے پراسیکوٹر جنرل نے حنا جاوید قتل کے مقدمے میں ہونے والی تفتیش کی انکوائری کرنے والے کمیشن کو بتایا ہے کہ وہ اس مقدمے کے حوالے سے کرائم کنڑول ڈیپارٹمنٹ کے سربراہ کی قیادت میں بننے والی فیکٹ فائنڈنگ کی رپورٹ کو سپورٹ نہیں کرتے۔",
+      "source": "BBC Urdu",
+      "cat": "Crime",
+      "date": "Thu, 17 Dec 2026 15:55:12 GMT",
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c4a/live/69d01220-f95b-11f1-a177-cdd300155b36.png"
     },
     {
-      "title": "At least two killed, eight injured in IED explosion outside police station in Pakistan’s Khairpur - Asia News Network",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSVA4NFNxeE9JXzVFUUN1S0toVThBRml6VjZ2ZmI4a0xfLXhwU0Nld0EyVUcyRUU1SHNPQjY3SjN5VHN1bXJvYXZKeW5vQk92NHBaQXNmUG9DY2V2aXlqQldoWDFkLTh4YjZ6QVJjYUlIMkZWNWJfM0t0TGdIZDBmVXFLejBDTGhBQXlFTFh4UVF3a2xhN2FJRjlSdDVyM0V6NXExdm9ZNHFFd1k3cnUtLWIzeTBfYWR3aFp2RVlB?oc=5",
-      "description": "At least two killed, eight injured in IED explosion outside police station in Pakistan’s Khairpur Asia News Network",
+      "title": "Pakistan arrests seven in Karachi call center raid, uncovers confidential Medicare records - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2IzTjUxLWVyV3dyZlR2YU5mT0QwQ2d4LTU4MUkxSWF2Zm5LQktNdG9WRDY1dGR2Um5PRGFhVXFWY3p6Z3JabS1Ia2NOTmt3TnNMUmg3UV9ITHF1UWYzbkp6MkNZSDZFNnBiZ2hfcmpiQUdfQU9nRUNEMjdZZWxGWmJzWFhSSUZiZGgycHJXMF93Wl9WRDZVa00xekEzeFNFQlNNaGdiYWJlaFY2RlZVejVyRFRkOFhyUk1nSjlpeDRQUXFPU3NqdHVn?oc=5",
+      "description": "Pakistan arrests seven in Karachi call center raid, uncovers confidential Medicare records Arab News PK",
       "source": "Pakistan Crime",
       "cat": "Crime",
-      "date": "Wed, 16 Dec 2026 01:27:27 GMT",
+      "date": "Thu, 17 Dec 2026 13:09:46 GMT",
       "photo": ""
     },
     {
@@ -196,13 +196,22 @@
       "photo": ""
     },
     {
-      "title": "Rana Sanaullah seeks review of hockey and football federations’ finances - Pakistan Today",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUGNZc3VQNncxYVFEcjVjN2hkdlZyUXBOLUhqVk15NmoydXJmN1BLSmI1MllOckp4Z1JyLUxJUlBvbGhjek9ld3N3cm1nR1hSVTVnRjFSTV9BSl93SXI4OGR0amlVRzJ1NU5lOVJIMmRMcloyNlE3NlJiTk1sWThnWlpNNnlVUWlaOFBEcFlxOHlBR2NiQjF0MFo5YzhFemthOTU3dWxRQ3E1MHJ1aHpfczBwemF4dw?oc=5",
-      "description": "Rana Sanaullah seeks review of hockey and football federations’ finances Pakistan Today",
-      "source": "Sports Pakistan",
+      "title": "پی ایس ایل کے چیلنج نے عالمی کرکٹ پر بھارتی بالادستی کی حقیقت بے نقاب کر دی",
+      "link": "https://www.express.pk/story/2849954/psl-challenge-has-exposed-the-reality-of-indias-dominance-in-world-cricket-2849954",
+      "description": "رپورٹ میں کہا گیا کہ پاکستان دنیا کی دوسری بڑی ڈومیسٹک کرکٹ مارکیٹ ہے",
+      "source": "Express Urdu",
       "cat": "Sports",
-      "date": "Wed, 16 Dec 2026 18:21:04 GMT",
+      "date": "Thu, 17 Dec 26 14:00:21 +0500",
       "photo": ""
+    },
+    {
+      "title": "’اب بنگلہ دیشی کھلاڑی سکیورٹی رسک نہیں رہے؟‘: بنگلہ دیشی کھلاڑیوں کی آئی پی ایل میں ڈرامائی واپسی اور ناہید رانا کے لیے 15 کروڑ روپے کی بولی",
+      "link": "https://www.bbc.com/urdu/articles/ckn80061l62jo?at_medium=RSS&at_campaign=rss",
+      "description": "انڈین پریمیئر لیگ (آئی پی ایل) کی نیلامی کے دوران راجستھان رائلز نے بنگلہ دیشی فاسٹ بالر ناہید رانا کو 15 کروڑ انڈین روپے (جو پاکستانی کرنسی میں تقریباً 45 کروڑ روپے بنتے ہیں) میں خریدا۔ کرک انفو کے مطابق ناہید رانا کی نیلامی کی قیمت اب تک آئی پی ایل میں کسی بنگلہ دیشی کھلاڑی کے لیے لگائی جانے والی سب سے بڑی بولی تھی۔",
+      "source": "BBC Urdu",
+      "cat": "Sports",
+      "date": "Thu, 17 Dec 2026 12:30:18 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc0f/live/f4b9b590-fa13-11f1-837e-c9a263082d10.jpg"
     },
     {
       "title": "Sports patron Rizwan Aftab Ahmed gets key role in PSB - The Nation (Pakistan )",
@@ -232,85 +241,85 @@
       "photo": ""
     },
     {
-      "title": "Lahore Qalandars bring back Daryl Mitchell for PSL 12 - Pakistan Today",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOT0tMbFd2Yi1IZHlUUTA3N2RlbmNaaG8xZThPQkNaWE5FTHV0b2N4d2hPU0NFZ3c5OUFBelVhWXNwOGQ2eXBUdG5TTDlTNkhYcUdvcDRVNFFBV1ExanlGOFNSNWxIQk81a2VDM3NSX0FUc0U0bjB3SXZXZWw2YklUWFByTUY4clRKYUVGVVBUTHlmdEJleWZEYTNKWlhHQQ?oc=5",
-      "description": "Lahore Qalandars bring back Daryl Mitchell for PSL 12 Pakistan Today",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Tue, 15 Dec 2026 21:28:49 GMT",
-      "photo": ""
-    },
-    {
-      "title": "پختونخوا میں شاید اسمبلی بحال ہو مگر حکومت بحال نہیں ہوگی، گورنر فیصل کریم کنڈی",
-      "link": "https://www.express.pk/story/2849904/the-assembly-may-be-restored-in-pakhtunkhwa-but-the-government-will-not-be-restored-governor-faisal-karim-kundi-2849904",
-      "description": "پی ٹی آئی کو ایک موقع اور دے کر کیا صوبوں کو مزید تباہ کرنا ہے؟ میرا خیال ہے 6 ماہ تک گورنر راج لگا رہے گا، گورنر",
+      "title": "اوگرا نے پیٹرول کی قیمت میں ایک بار پھر کمی کردی",
+      "link": "https://www.express.pk/story/2849977/further-reduction-in-petrol-price-rate-set-at-301-rupees-per-litre-2849977",
+      "description": "ہائی اسپیڈ ڈیزل کی قیمت میں ایک روپیہ فی لیٹر کمی کی گئی ہے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 17 Dec 26 02:59:59 +0000",
+      "date": "Thu, 17 Dec 26 11:47:52 +0000",
       "photo": ""
     },
     {
-      "title": "وزیراعظم کی چھوٹے برآمد کنندگان کے لیے خصوصی مالی پیکیج تیار کرنے کی ہدایت",
-      "link": "https://www.express.pk/story/2849903/prime-minister-directs-to-prepare-special-financial-package-for-small-exporters-2849903",
-      "description": "پی سی ایس آئی آر میں پیشہ ورانہ اصلاحات کے مستقل حل کے لیے کمیٹی تشکیل دی جائے، شہباز شریف",
+      "title": "وزیراعظم کے معاون خصوصی حذیفہ رحمان کا مستعفی ہونے کا اعلان",
+      "link": "https://www.express.pk/story/2849974/special-assistant-to-the-prime-minister-huzaifa-rehman-announces-resignation-2849974",
+      "description": "وزیراعظم شہباز شریف اور جماعت کی خاطر کئی وزارتیں قربان کرسکتا ہوں، حذیفہ رحمان",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 17 Dec 26 02:59:54 +0000",
+      "date": "Thu, 17 Dec 26 11:18:25 +0000",
       "photo": ""
     },
     {
-      "title": "کنگ چارلز کا سر قلم کرنے کی دھمکی دینے والے نوجوان کو 20 سال قید کی سزا",
-      "link": "https://www.express.pk/story/2849899/lone-wolf-who-plotted-to-behead-king-charles-sentenced-to-20-years-2849899",
-      "description": "پولیس کو اس کے گھر سے دہشت گردی سے متعلق مواد اور حملوں کی منصوبہ بندی کے شواہد ملے",
+      "title": "امریکا میں 50 اقسام کے کینسر کی نشاندہی کرنے والے خون کے ٹیسٹ کی منظوری",
+      "link": "https://www.express.pk/story/2849971/blood-test-capable-of-detecting-50-types-of-cancer-approved-in-the-us-2849971",
+      "description": "اسے امریکا میں کسی ملٹی کینسر بلڈ ٹیسٹ کو ملنے والی پہلی باضابطہ پری مارکیٹ منظوری قرار دیا جارہا ہے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 17 Dec 26 07:39:37 +0500",
+      "date": "Thu, 17 Dec 26 15:28:51 +0500",
       "photo": ""
     },
     {
-      "title": "مومنہ اقبال ہراسگی کیس، ثاقب چڈھر اور اہلیہ چالان میں بے گناہ قرار",
-      "link": "https://www.express.pk/story/2849897/momina-iqbal-harassment-case-saqib-chadhar-and-wife-declared-innocent-in-challan-2849897",
-      "description": "جوڈیشل مجسٹریٹ نعیم وٹو نے مومنہ اقبال کو 18 دسمبر کو ذاتی حیثیت میں عدالت طلب کر لیا۔",
+      "title": "دارالسکون کی 691 ملین گرانٹ میں مبینہ خرد برد، پی اے سی کا این جی او کو بلیک لسٹ کرنے کا حکم",
+      "link": "https://www.express.pk/story/2849969/alleged-misappropriation-in-dar-ul-sukoons-691-million-grant-pac-orders-the-ngo-to-be-blacklisted-2849969",
+      "description": "جمعرات کو پی اے سی کا اجلاس چیئرمین نثار کھوڑو کی صدارت میں کمیٹی روم میں ہوا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 17 Dec 26 07:29:11 +0500",
+      "date": "Thu, 17 Dec 26 15:25:34 +0500",
       "photo": ""
     },
     {
-      "title": "سعودی عرب کے جازان صوبے میں حوثیوں کا پاور پلانٹ پر حملہ",
-      "link": "https://www.express.pk/story/2849902/saudi-authorities-say-houthi-projectile-struck-power-plant-in-jazan-province-2849902",
-      "description": "واقعے میں کسی جانی نقصان کی اطلاع نہیں ملی",
+      "title": "غزہ امن منصوبے پر نیتن یاہو بھی راضی تھے؛ بورڈ آف پیس کا دعویٰ",
+      "link": "https://www.express.pk/story/2849967/netanyahu-agreed-to-gaza-peace-plan-board-of-peace-says-2849967",
+      "description": "لیکوڈ پارٹی نے دعویٰ کیا کہ نئی حکومت نے ہزاروں فلسطینی پولیس اہلکاروں کی تربیت کی اجازت دے دی ہے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 17 Dec 26 07:58:35 +0500",
+      "date": "Thu, 17 Dec 26 10:22:38 +0000",
       "photo": ""
     },
     {
-      "title": "قائداعظم کا 150واں یومِ پیدائش؛ مزارِ قائد پر میگا تقریب منعقد کرنے کا فیصلہ",
-      "link": "https://www.express.pk/story/2849895/quaid-e-azams-150th-birth-anniversary-decision-taken-to-hold-a-mega-event-at-mazar-e-quaid-2849895",
-      "description": "میگا تقریب میں ملی نغمے، موسیقی کے پروگرام، آتش بازی اور لائٹ شو شامل ہوں گے",
+      "title": "خبردار! دبئی میں ٹریفک قوانین کی خلاف ورزی پر بھاری جرمانے",
+      "link": "https://www.express.pk/story/2849965/dubai-new-speed-limits-march-2027-20km-speed-buffer-scrapped-2849965",
+      "description": "تمام بسوں اور بھاری گاڑیوں کی حدِ رفتار 80 کلومیٹر جبکہ ڈیلیوری موٹر سائیکلوں کی رفتار 100 کلومیٹر فی گھنٹہ مقرر",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 17 Dec 26 02:25:38 +0000",
+      "date": "Thu, 17 Dec 26 15:21:44 +0500",
       "photo": ""
     },
     {
-      "title": "پی ایس ایل میں شامل ہونے والے غیر ملکی کھلاڑی اور انڈین کرکٹ بورڈ کی ’دھمکی‘: ’آئی پی ایل سے ریٹائرمنٹ کا کوئی تصور نہیں‘",
-      "link": "https://www.bbc.com/urdu/articles/c8lyd05g4edyo?at_medium=RSS&at_campaign=rss",
-      "description": "انڈین پریمیئر لیگ (آئی پی ایل) میں اپنے معاہدوں سے دستبردار ہونے والے غیر ملکی کرکٹرز مارکو یانسن، مچل مارش اور لیم لیونگسٹون کو انڈین کرکٹ بورڈ اور آئی پی ایل کی طرف سے تاحیات پابندی کا سامنا کرنا پڑ سکتا ہے۔",
-      "source": "BBC Urdu",
+      "title": "جنگ نے ایرانی معیشت کی کمر توڑ دی؛ 6 ماہ میں جی ڈی پی 10.8 فیصد سکڑ گئی",
+      "link": "https://www.express.pk/story/2849961/iran-gdp-contracts-10-8-percent-amid-us-war-2849961",
+      "description": "امریکا اور اسرائیل کے مشترکہ حملے میں آیت اللہ خامنہ ای شہید ہوگئے تھے جس کے بعد 9 ماہ سے تاحال جنگ جاری ہے",
+      "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 17 Dec 2026 03:16:14 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/57bd/live/26e54830-f9c5-11f1-83aa-1be806eb3ef7.jpg"
+      "date": "Thu, 17 Dec 26 09:51:10 +0000",
+      "photo": ""
     },
     {
-      "title": "’ثالث بھی کچھ جھجھک رہے ہیں‘: ریکوڈک حملے کے بعد تہران میں افغانستان سے متعلق چار ممالک کا اجلاس اور طالبان کی عدم شرکت",
-      "link": "https://www.bbc.com/urdu/articles/cmedq3g5p9vpo?at_medium=RSS&at_campaign=rss",
-      "description": "چین، روس اور ایران خطے کی اہم طاقتیں ہیں لیکن یہ ممالک افغانستان اور پاکستان کے درمیان کشیدگی کم کروانے میں اب تک کامیاب کیوں نہیں ہو سکے ہیں؟ تہران کے اجلاس میں کیا ہوا؟",
-      "source": "BBC Urdu",
+      "title": "خلیجی ممالک میں تین سال کے دوران 18 لاکھ پاکستانی رجسٹرڈ، سعودیہ سرفہرست",
+      "link": "https://www.express.pk/story/2849955/18-million-pakistani-workers-registered-in-gulf-countries-in-three-years-2849955",
+      "description": "سعودیہ میں 12 لاکھ 93 ہزار کارکنان رجسٹرڈ ہوئے، یو اے ای میں ایک لاکھ 72 ہزار، قطر میں ایک لاکھ 45 ہزار پاکستانی کارکنان رجسٹرڈ ہوئے",
+      "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Wed, 16 Dec 2026 03:59:27 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2d8c/live/c45e2520-f8fb-11f1-adb8-0dd6a3164cbe.jpg"
+      "date": "Thu, 17 Dec 26 09:06:05 +0000",
+      "photo": ""
+    },
+    {
+      "title": "عالمی اسکواش ٹیم چیمپین شپ: پاکستان نے برازیل کو شکست دے دی",
+      "link": "https://www.express.pk/story/2849950/world-squash-team-championship-pakistan-defeats-brazil-2849950",
+      "description": "تیسرے میچ میں حیران کن طور پر نیوزی لینڈ نے پاکستان کو ہرا دیا تھا",
+      "source": "Express Urdu",
+      "cat": "Strange",
+      "date": "Thu, 17 Dec 26 13:44:14 +0500",
+      "photo": ""
     }
   ],
   "sources": [
@@ -336,7 +345,7 @@
     },
     {
       "source": "BBC World",
-      "added": 33,
+      "added": 25,
       "ok": true
     },
     {
@@ -357,7 +366,7 @@
     },
     {
       "source": "Pakistan Economy",
-      "added": 34,
+      "added": 35,
       "ok": true
     },
     {
