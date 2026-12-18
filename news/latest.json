@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:44:50.771169+00:00",
-  "count": 34,
+  "generated_at": "2026-12-18T03:47:34.570197+00:00",
+  "count": 35,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,10 +11,35 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {
-    "Strange": 1
-  },
+  "shortages": {},
   "items": [
+    {
+      "title": "لانس نائیک محمد محفوظ شہید (نشان حیدر) کی 55 ویں برسی، مسلح افواج کی جانب سے شاندار خراج عقیدت",
+      "link": "https://www.express.pk/story/2850014/55th-death-anniversary-of-lance-naik-muhammad-mahfouz-shaheed-nishan-haider-magnificent-tributes-from-the-armed-forces-2850014",
+      "description": "لانس نائیک محمد محفوظ شہید کی بہادری پاکستان کی مسلح افواج کی تاریخ کے روشن ترین بابوں میں سے ایک ہے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 17 Dec 26 19:34:22 +0000",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، گودام میں کام کے دوران سر پر پنکھا لگنے سے نوجوان جاں بحق",
+      "link": "https://www.express.pk/story/2850012/karachi-youth-dies-after-being-hit-on-the-head-by-a-fan-while-working-in-a-warehouse-2850012",
+      "description": "متوفی کی شناخت 22 سالہ زوہیب کے نام سے کی گئی",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 17 Dec 26 23:30:12 +0500",
+      "photo": ""
+    },
+    {
+      "title": "پاکستان مجموعی طور پر 9 لاکھ 24 ہزار ٹن چینی برآمد کرے گا",
+      "link": "https://www.express.pk/story/2850009/pakistan-will-export-a-total-of-924000-tons-of-sugar-2850009",
+      "description": "ٹی سی پی بینکوں سے قرض لے کر شوگر ملوں سے مزید 2 لاکھ ٹن چینی خریدے گی",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 17 Dec 26 17:18:49 +0000",
+      "photo": ""
+    },
     {
       "title": "ملکی جیلوں میں2842 قیدی سزائے موت کے منتظر",
       "link": "https://www.express.pk/story/2850001/2842-prisoners-awaiting-death-sentence-in-the-countrys-prisons-2850001",
@@ -70,24 +95,6 @@
       "photo": ""
     },
     {
-      "title": "فیلڈ مارشل کا دورہ کراچی، 100 صنعتی یونٹس پر مشتمل ملیر انڈسٹریل پارک کے سنگ بنیاد کا خیر مقدم",
-      "link": "https://www.express.pk/story/2849972/field-marshals-visit-to-karachi-welcome-extended-to-the-foundation-stone-laying-of-the-malir-industrial-park-comprising-100-industrial-units-2849972",
-      "description": "فیلڈ مارشل نے کراچی دورے کے دوران شپ یارڈ اینڈ انجینئرنگ ورکس اور ملیر انڈسٹریل پارک میں امور کار کا مشاہدہ کیا",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 17 Dec 26 10:36:17 +0000",
-      "photo": ""
-    },
-    {
-      "title": "ملک کے بالائی اور وسطی علاقوں میں بارش و برف باری کی پیش گوئی",
-      "link": "https://www.express.pk/story/2849970/rain-and-snowfall-forecast-in-upper-and-central-regions-of-the-country-2849970",
-      "description": "بلوچستان اور خیبر پختونخوا میں گرج چمک کے ساتھ بارش اور برفباری، اسلام آباد، راولپنڈی، مری، لاہور، گوجرانوالہ، سیالکوٹ و دیگر شہروں میں بارش کا امکان ہے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 17 Dec 26 10:26:16 +0000",
-      "photo": ""
-    },
-    {
       "title": "پاکستانی فوج کے ہتھیار ڈالنے کی تقریب سے مکتی باہنی کے سربراہ جنرل عثمانی کی عدم موجودگی کا معمہ اور سازشی نظریات",
       "link": "https://www.bbc.com/urdu/articles/cq0k664jerp0o?at_medium=RSS&at_campaign=rss",
       "description": "اگرچہ جنرل عثمانی کو اپنی زندگی میں اس نوعیت کے سوالات کا سامنا کرنا پڑا تھا، لیکن ایسی کوئی معلومات دستیاب نہیں ہیں جن سے پتا چل سکے کہ انھوں نے خود اس معاملے پر کبھی عوامی سطح پر کوئی تبصرہ کیا ہو یا اس بارے میں کچھ لکھا ہو۔",
@@ -97,30 +104,12 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e63d/live/bc47c3f0-f991-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "مشرقی پاکستان سے آخری پرواز: سرینڈر سے انکار کرنے والے پاکستانی فوجی اور ڈھاکہ سے فرار کی کہانی",
-      "link": "https://www.bbc.com/urdu/articles/cjdrj45l1djo?at_medium=RSS&at_campaign=rss",
-      "description": "یہ 15 دسمبر 1971 کی رات تھی۔ پاکستانی فوج کی جانب سے انڈیا کے سامنے باضابطہ طور پر ہتھیار ڈالنے کی تیاریاں جاری تھیں اور ڈھاکہ میں تعینات پاکستان آرمی کی فورتھ ایوی ایشن سکواڈرن کو حکم ملا تھا کہ اپنے ہیلی کاپٹر اور اسلحہ تباہ کر دیں۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Thu, 17 Dec 2026 02:27:18 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0b32/live/d93ddd90-d940-11f0-8795-699882bb8db2.png"
-    },
-    {
-      "title": "پشاور میں فوج اور سی ٹی ڈی کی کارروائی، تین دہشت گرد ہلاک، خوارجی کمانڈر فرار",
-      "link": "https://www.express.pk/story/2849976/operation-by-the-army-and-ctd-in-peshawar-three-terrorists-killed-khariji-commander-escapes-2849976",
-      "description": "ہلاک دہشت گردوں کے قبضے سے 3 کلاشنکوف، 7 میگزین اور متعدد کارتوس برآمد ہوئے ہیں",
+      "title": "سمندر پار پاکستانی ملکی معیشت کی ریڑھ کی ہڈی ہیں، تارکین وطن کے عالمی دن پر وزیر اعظم کا خصوصی پیغام",
+      "link": "https://www.express.pk/story/2850019/overseas-pakistanis-are-the-backbone-of-the-national-economy-says-prime-minister-in-tribute-2850019",
+      "description": "دنیا بھر میں 12 ملین پاکستانی ہمارا قیمتی اثاثہ ہیں، شہباز شریف",
       "source": "Express Urdu",
       "cat": "Economy",
-      "date": "Thu, 17 Dec 26 11:47:00 +0000",
-      "photo": ""
-    },
-    {
-      "title": "کراچی میں دودھ کی فی کلو قیمت میں اچانک بڑا اضافہ",
-      "link": "https://www.express.pk/story/2849968/significant-increase-in-the-price-of-milk-per-kg-in-karachi-2849968",
-      "description": "دودھ کی فی کلو قیمت 250 روپے مقرر، کمشنر کراچی نے نوٹی فکیشن جاری کردیا",
-      "source": "Express Urdu",
-      "cat": "Economy",
-      "date": "Thu, 17 Dec 26 15:24:18 +0500",
+      "date": "Thu, 17 Dec 26 21:37:07 +0000",
       "photo": ""
     },
     {
@@ -151,6 +140,33 @@
       "photo": ""
     },
     {
+      "title": "Pakistan, Saudi Arabia discuss streamlining investment procedures, boosting economic ties - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWFySjhaNjFIeVpEYWVSYS1TNE8wRldCSnVxdzFFZjg4Y282eFY1VzRKZW1uVGQzS1ZuVE9XNjlKTS1HeVZ2R25ERkk0alpkZzQwYVV4WEs5WmJfYUZOYXBrNW56ZVA3akdod2tKUTV6M1dtdm93ZG5JMjdqVXFYUVRfLUVVRnhOZXU1UWJzdHFhYnk0M3p2VzZOQW0zSVlwZjN2YkZJd1Nzelg3Z2drZjFBQnl3M2Zpa0hxWHNMdEZneEtoOG1J?oc=5",
+      "description": "Pakistan, Saudi Arabia discuss streamlining investment procedures, boosting economic ties Arab News PK",
+      "source": "Pakistan Economy",
+      "cat": "Economy",
+      "date": "Thu, 17 Dec 2026 16:00:33 GMT",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، اورنگی ٹاؤن میں پولیس مقابلہ، ایک زخمی سمیت 3 ڈاکو گرفتار",
+      "link": "https://www.express.pk/story/2850017/police-encounter-in-orangi-town-karachi-3-robbers-arrested-including-one-who-was-wounded-2850017",
+      "description": "ملزمان کے قبضے سے اسلحہ، موبائل فونز، نقد رقم اور موٹرسائیکل برآمد",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Fri, 18 Dec 26 01:16:24 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، بن قاسم شاہ ٹاؤن میں فائرنگ سے شدید زخمی شخص دوران علاج زندگی کی بازی ہار گیا",
+      "link": "https://www.express.pk/story/2850011/a-man-who-was-critically-injured-in-a-shooting-in-karachis-bin-qasim-shah-town-has-succumbed-to-his-injuries-while-undergoing-treatment-2850011",
+      "description": "لاش پولیس نے ضابطے کی کارروائی کے بعد ورثا کے حوالے کر دی",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Thu, 17 Dec 26 22:44:51 +0500",
+      "photo": ""
+    },
+    {
       "title": "بس ڈرائیور کو سڑک پر خرمستیاں کرنا مہنگا پڑ گیا، ڈرائیور اور اڈہ مینجر گرفتار",
       "link": "https://www.express.pk/story/2850004/engaging-in-reckless-antics-on-the-road-proved-costly-for-a-bus-driver-both-the-driver-and-the-depot-manager-have-been-arrested-2850004",
       "description": "سی ٹی او لاہور کی ڈی ایس پیز اور تمام سرکل افسران کو سخت کارروائی کی ہدایات",
@@ -178,24 +194,6 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f4a6/live/0e3a42c0-fa21-11f1-a380-ff5aea4ad335.jpg"
     },
     {
-      "title": "حنا جاوید قتل کیس: پراسیکیوٹر جنرل کا فیکٹ فائنڈنگ کمیٹی کی رپورٹ کی حمایت سے انکار",
-      "link": "https://www.bbc.com/urdu/articles/c39w9z40r429o?at_medium=RSS&at_campaign=rss",
-      "description": "پنجاب کے پراسیکوٹر جنرل نے حنا جاوید قتل کے مقدمے میں ہونے والی تفتیش کی انکوائری کرنے والے کمیشن کو بتایا ہے کہ وہ اس مقدمے کے حوالے سے کرائم کنڑول ڈیپارٹمنٹ کے سربراہ کی قیادت میں بننے والی فیکٹ فائنڈنگ کی رپورٹ کو سپورٹ نہیں کرتے۔",
-      "source": "BBC Urdu",
-      "cat": "Crime",
-      "date": "Thu, 17 Dec 2026 15:55:12 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2c4a/live/69d01220-f95b-11f1-a177-cdd300155b36.png"
-    },
-    {
-      "title": "Pakistan arrests seven in Karachi call center raid, uncovers confidential Medicare records - Arab News PK",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2IzTjUxLWVyV3dyZlR2YU5mT0QwQ2d4LTU4MUkxSWF2Zm5LQktNdG9WRDY1dGR2Um5PRGFhVXFWY3p6Z3JabS1Ia2NOTmt3TnNMUmg3UV9ITHF1UWYzbkp6MkNZSDZFNnBiZ2hfcmpiQUdfQU9nRUNEMjdZZWxGWmJzWFhSSUZiZGgycHJXMF93Wl9WRDZVa00xekEzeFNFQlNNaGdiYWJlaFY2RlZVejVyRFRkOFhyUk1nSjlpeDRQUXFPU3NqdHVn?oc=5",
-      "description": "Pakistan arrests seven in Karachi call center raid, uncovers confidential Medicare records Arab News PK",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Thu, 17 Dec 2026 17:56:33 GMT",
-      "photo": ""
-    },
-    {
       "title": "آئرلینڈ کا دورہ پاکستان کیلیے ون ڈے اسکواڈ کا اعلان، اہم کھلاری ٹیم سے ڈراپ",
       "link": "https://www.express.pk/story/2849984/ireland-announces-odi-squad-for-pakistan-tour-key-opener-dropped-from-team-2849984",
       "description": "یہ آئرلینڈ کی مینز کرکٹ ٹیم کا پہلا دورہ ہوگا، تاہم آئرلینڈ کی ویمنز ٹیم اس سے قبل پاکستان کا دورہ کرچکی ہے",
@@ -214,12 +212,12 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc0f/live/f4b9b590-fa13-11f1-837e-c9a263082d10.jpg"
     },
     {
-      "title": "Marco Jansen quits IPL, but Cricket South Africa blocks Pakistan Super League move - India Today",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSUJmQllSbl9HVDJCd09FM0RBTlFSdFQwQVBnVVhPaWJxT0FDUDVRVVZaV3d3X014aFR4VlVCMUZqdWlKTWI0OFFVVExyNDdjdk1UZzJpR0IzX014eHJTaGZFekJ6dy1VM3k1NVpmUENjSFJKNjlpTldOd2JDYmhLanRDYUdaNWxKcEJ5bjBvd2tnczRwR0hGN0U4RWR3TnlYdlJadnpKVFBfRC12T2xhdkg5TlVNNDlXSGQ3blZob0pwSnBKY1QyREV6V3NRTF85dVMycGwtLXN2WU3SAeABQVVfeXFMUEtNQnFHZGIzbWRTVThRNXNGVkRQaEJWakdBVGZPZ2ljWi1CWlJpX0lnM0Z3Nl9zY2ZRdHkyNW5lWFZRQTJDb05LdWNLbFNhZ1JlZ2JqV0pUaUJBdm4zYUc0STFxdWd2R3dKcUpSc0hHbXBfZzJ1TGNfS2Q0YlhPTWwzTlRXZF9QdVNJaHpnZUhPTWZHc2diRWUtOHFQWThkMjRFWVhyeTNEZDhFOW11LW9EWVl3Q0hwcmVJaDhNaEtpbGlQcEtrZ2V6ZF9KVnB4OEhsSklWUHRaX1BUOFhQbG0?oc=5",
-      "description": "Marco Jansen quits IPL, but Cricket South Africa blocks Pakistan Super League move India Today",
+      "title": "Pakistan Cricket Board Chief's Remark On India's Asia Cup Participation Receives Big Verdict From Bangladesh Board President - NDTV Sports",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPUVhneklSMl93YnVHS0ZxdFpuVVEtUmFLWEY0WkZDbVhiNWNFaFk2WC1VYkRhY3pVUmwwdW5GZ1NTczNsSDYzMHVGUzFhZlhzbWxGdThpamU4TkVIeGhPSGZRYmoxYldMT2h4eExib0NjOWNNeFVuZ0RQQ0dUaFM3UnVURmRiVUNFeTIxclhvOUNiYTBOc3V1SkdiUTBEbFJ5WjZmcUpMcmg0UThSd3JleEp6eGhkVi0xYjdlSjhGWV9HR05YblFpLWt6VGd1bnM1NS0zOEFid051Nm5RdUJkdWpQejBYTGNZZlhqMHpaUnNRdUk2Z0E?oc=5",
+      "description": "Pakistan Cricket Board Chief's Remark On India's Asia Cup Participation Receives Big Verdict From Bangladesh Board President NDTV Sports",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Thu, 17 Dec 2026 03:09:16 GMT",
+      "date": "Thu, 17 Dec 2026 12:49:00 GMT",
       "photo": ""
     },
     {
@@ -232,48 +230,48 @@
       "photo": ""
     },
     {
-      "title": "Where is Pakistan Super League getting the money for its big signings to compete with IPL? PSL chief answers - Telegraph India",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdWQyOWhNNDdRZUJiV3BlOFBiMjVQazA0bG5QTzBPR3pZUUhrYkRsYmNidHl1amJzRW5QNDVUaHJGVzlSaWo3Y1hoWlM1clFpM1BzTl9fMDlVcnZYZ2lRWkxlQUZtbjBCWlJFZUt2VVg1S1FlNVo5UU9YRXkzWWNBU3o4YTl1UWJzLXNHdl94TF9qMFp1RmVlVmtFWVhkYjVhV3RienpYaVVMSnhKTEtlcGZHTWUtLUMyMnpPYjU4bEUtSFJnbE03dFVwMXd4WXhuU3UtRlZsMnRYbkxhbVFQRDYtQkZqYklVRHc2Z1dQT3NVNlNzaEtlUtIB_gFBVV95cUxOQXNFWjd6dGtVUVdGZFZvMVN6b1hDX0JDdkhPUzA0dmtHeWhsVnVlRWhVSk5pbkFoRDVIUUFKQWpHbmtHdGROcHJjRUQzVFl3SmtYUERfUGxScm5HSXBNNGxWckRjRjRvcnppRlpjOVhhWW5SckN3UDhJcWRwSEJwVVZwU1ZtQy1mWlN5UFZ3S0F1cE9GdGpjZ3laSjhjOHd4OThHLUZlbk5PX212cnFvMXVvWjUtM2VKZ3JkanhYUGliYTk3NlkxX0JFZHYtS0VhNktNNHQyY0V5S0htb00wTW1UY3JYS3Nva21JdVhseEtTRWFyWlB5b2IwZkpXdw?oc=5",
-      "description": "Where is Pakistan Super League getting the money for its big signings to compete with IPL? PSL chief answers Telegraph India",
+      "title": "Snubbing IPL: Meet Overseas Stars Headed To Pakistan Super League Instead - NDTV Sports",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ0V6NGxJTjZ0U1dPakFuSmg2aWxuZzBlVTFwZHlpcVViMzdqaUFSRnBXUDFXOXVDcEV5VjNha0s3cFJLUVRRbUV3eDVHYmRyNm9TYkdNcVJoSjBaVldlM1BWXzlLbWNIbHVFQ2YtbnhRVzNfOWNUVGU3LWlFaGVVTjdlN0lYYmV2S1gwY0xLRFN3SnRrRGs5Q1Jzb0FONm1FT1pXcS1XbUdSSDlYcGNKdjBENA?oc=5",
+      "description": "Snubbing IPL: Meet Overseas Stars Headed To Pakistan Super League Instead NDTV Sports",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Thu, 17 Dec 2026 14:46:27 GMT",
+      "date": "Wed, 16 Dec 2026 03:58:23 GMT",
       "photo": ""
     },
     {
-      "title": "صبر: کام یابی کی کنجی اور مومن کا زادِ راہ",
-      "link": "https://www.express.pk/story/2850005/sabr-kamyabi-ki-kunji-aur-momin-ka-zad-e-rah-2850005",
-      "description": "’’انسان خسارے میں ہے، سوائے ان لوگوں کے جو ایمان لائے، نیک عمل کیے، ایک دوسرے کو حق کی تلقین کی اور ایک دوسرے کو صبر کی تلقین کی۔‘‘",
+      "title": "ایپسٹین فائلز بل پر ویٹو کیوں کیا؟ ٹرمپ نے خاموشی توڑ دی، نیا مؤقف سامنے آگیا",
+      "link": "https://www.express.pk/story/2850018/why-was-the-epstein-files-bill-vetoed-trump-breaks-his-silence-reveals-a-new-stance-2850018",
+      "description": "قانون کی موجودہ شکل حکومتی نظام اور انصاف کے ڈھانچے کے لیے تباہ کن ثابت ہوسکتی تھی، امریکی صدر",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 17 Dec 26 21:36:47 +0500",
+      "date": "Thu, 17 Dec 26 20:48:38 +0000",
       "photo": ""
     },
     {
-      "title": "سادہ طرزِ زندگی کی اہمیت",
-      "link": "https://www.express.pk/story/2850003/saada-tarz-e-zindagi-ki-ahmiyat-2850003",
-      "description": "یاد رکھیے! زندگی کی خوب صورتی مہنگی چیزوں کی کثرت میں نہیں، بلکہ دل کے اطمینان، کردار کی پاکیزگی، حلال رزق، قناعت اور اﷲ تعالیٰ کی اطاعت میں ہے",
+      "title": "پڈعیدن میں ٹرانسفارمر چوری کے دوران مزاحمت پر چوکیدار قتل",
+      "link": "https://www.express.pk/story/2850016/watchman-killed-for-resisting-transformer-theft-in-padidan-2850016",
+      "description": "زخمی چوکیدار اسپتال منتقل کیے جانے سے قبل ہی زخموں کی تاب نہ لاتے ہوئے دم توڑ گیا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 17 Dec 26 21:34:10 +0500",
+      "date": "Fri, 18 Dec 26 01:07:05 +0500",
       "photo": ""
     },
     {
-      "title": "کسے جگانا چاہتے ہیں؟",
-      "link": "https://www.express.pk/story/2849999/kise-jagana-chahte-hain-2849999",
-      "description": "اب خواجہ سعد رفیق نے اپنی مبینہ نئی تحریک سے سب کو چونکا دیا ہے ۔اِس تحریک کو اُنہوں نے ’’کاروانِ بیداری‘‘ کا عنوان دیا ہے",
+      "title": "محسن نقوی آج نیشنل اسٹیڈیم کے تعمیراتی کام کا جائزہ لیں گے",
+      "link": "https://www.express.pk/story/2850015/mohsin-naqvi-will-review-the-construction-work-at-the-national-stadium-today-2850015",
+      "description": "تزئین و آرائش کے دوسرے مرحلے میں 5 ارب 60 کروڑ روپے سے زائد خرچ کیے جارہے ہیں",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 17 Dec 26 21:02:40 +0500",
+      "date": "Fri, 18 Dec 26 00:43:52 +0500",
       "photo": ""
     },
     {
-      "title": "لڑائی لڑائی معاف کرو",
-      "link": "https://www.express.pk/story/2849998/larai-larai-maaf-karo-2849998",
-      "description": "سیاست دانوں کو یہ سمجھنا ہوگا کہ ان کی باہمی لڑائی میں نقصان کسی ایک سیاسی جماعت یا شخصیت کا نہیں بلکہ پورے ملک اور اس کے عوام کا ہوتا ہے",
+      "title": "پیٹرول سبسڈی ختم ہو گی یا نہیں؟ رانا ثنا اللہ کا اہم بیان سامنے آ گیا",
+      "link": "https://www.express.pk/story/2850013/will-the-petrol-subsidy-be-abolished-or-not-rana-sanaullahs-significant-statement-has-emerged-2850013",
+      "description": "وزیراعظم فیول سبسڈی اسکیم 15 ستمبر کو شروع کی گئی تھی",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 17 Dec 26 20:52:31 +0500",
+      "date": "Thu, 17 Dec 26 19:25:11 +0000",
       "photo": ""
     },
     {
@@ -304,13 +302,13 @@
       "photo": ""
     },
     {
-      "title": "روس پر پابندیاں 2029 تک برقرار؛ یورپی یونین نے 22 واں پیکیج بھی منظور کرلیا",
-      "link": "https://www.express.pk/story/2849980/eu-approves-22nd-sanctions-package-against-russia-2849980",
-      "description": "پیکیج میں مزید 163 افراد اور اداروں کو پابندیوں کی فہرست میں شامل کیا گیا ہے",
-      "source": "Express Urdu",
+      "title": "غزہ میں نئی پولیس فورس کی تربیت کے لیے بورڈ آف پیس اور مصر کے درمیان معاہدہ",
+      "link": "https://www.bbc.co.uk/urdu/live/cmq5vvp0w3zdt?at_medium=RSS&at_campaign=rss",
+      "description": "امن کونسل کے اعلان کے مطابق یہ معاہدہ غزہ میں سکیورٹی کے ان انتظامات کا حصہ ہے جن کا مقصد حماس کی جگہ نئی انتظامیہ قائم کرنا ہے۔امریکی صدر کی جانب سے قائم کردہ بین الاقوامی ادارے بورڈ آف پیس کے مطابق قاہرہ کے ساتھ ہونے والا یہ معاہدہ ’جانچ پڑتال کے بعد منتخب کی گئی ایک پیشہ ور اور غیر جانب دار پولیس فورس کی بنیاد رکھنے میں مدد دے گا۔‘",
+      "source": "BBC Urdu",
       "cat": "Middle East",
-      "date": "Thu, 17 Dec 26 17:13:38 +0500",
-      "photo": ""
+      "date": "",
+      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41ad/live/93a7af60-fa94-11f1-8877-110868e0800f.png"
     },
     {
       "title": "ٹک ٹاک کی لت چھڑانے کا حکم؛ یورپی یونین نے 1.91 ارب یورو جرمانہ کردیا",
@@ -319,6 +317,15 @@
       "source": "Express Urdu",
       "cat": "Strange",
       "date": "Thu, 17 Dec 26 17:13:45 +0500",
+      "photo": ""
+    },
+    {
+      "title": "Ted Cruz blocks WNBA championship team resolution in unusual move to jab at Adam Schiff - CNN",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRnl3OVhEZ1Q4N3h3MXl2dXNtVUlnLUgxbTVZdElqb3pSbmpUVVlmNEhtekpoMUJEQjVGQ1huVkVJMXhNcUhqdElfZGE3ZUtRREdHQjFhZUlBempvUkR6ZWROYmJoOGdlcFlOUTVUNW1sSkxQZXVlY1ltcGRORWpyNDFJZHUwX1k5ZDR0dThWc29QSkg2X2ducm5KX1JVazNiTjJZ?oc=5",
+      "description": "Ted Cruz blocks WNBA championship team resolution in unusual move to jab at Adam Schiff CNN",
+      "source": "CNN",
+      "cat": "Strange",
+      "date": "Thu, 17 Dec 2026 23:22:25 GMT",
       "photo": ""
     }
   ],
@@ -345,7 +352,7 @@
     },
     {
       "source": "BBC World",
-      "added": 27,
+      "added": 29,
       "ok": true
     },
     {
@@ -366,7 +373,7 @@
     },
     {
       "source": "Pakistan Economy",
-      "added": 34,
+      "added": 35,
       "ok": true
     },
     {
