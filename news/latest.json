@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:50:33.127229+00:00",
+  "generated_at": "2026-12-19T23:42:24.157051+00:00",
   "count": 33,
   "target": 40,
   "quotas": {
@@ -15,6 +15,15 @@
     "Strange": 2
   },
   "items": [
+    {
+      "title": "پاکستان کی بہتر سفارتی حکمت عملی",
+      "link": "https://www.express.pk/story/2850286/pakistans-improved-diplomatic-strategy-2850286",
+      "description": "ریکوڈک حملے کی ابتدائی تفصیلات وزیراعلیٰ بلوچستان اور وزیر داخلہ بتاچکے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Sat, 19 Dec 26 21:08:18 +0500",
+      "photo": ""
+    },
     {
       "title": "کراچی: ٹریفک اور اس کا حل",
       "link": "https://www.express.pk/story/2850277/karachi-traffic-and-its-solution-2850277",
@@ -67,15 +76,6 @@
       "source": "Express Urdu",
       "cat": "National",
       "date": "Sat, 19 Dec 26 13:11:47 +0500",
-      "photo": ""
-    },
-    {
-      "title": "پی پی پی، ن لیگ کا مائنڈ سیٹ قبضہ سسٹم، پیپلز پارٹی نسل پرست ہے، ‘ محسن نقوی نے حافظ نعیم کا بیان ٹوئٹ کردیا",
-      "link": "https://www.express.pk/story/2850236/the-mindset-of-the-ppp-and-n-league-is-a-system-of-occupation-the-peoples-party-is-racistmohsin-naqvi-tweets-hafiz-naeems-statement-2850236",
-      "description": "وزیر داخلہ نے امیر جماعت اسلامی پاکستان کا ویڈیو بیان شیئر کیا جس میں پیپلز پارٹی اور مسلم لیگ ن پر سخت تنقید کی گئی",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sat, 19 Dec 26 10:27:07 +0500",
       "photo": ""
     },
     {
@@ -133,21 +133,30 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/53fe/live/d9325cb0-f9d6-11f1-830b-53a5094f355f.png"
     },
     {
-      "title": "Pathirana, Joon, Marsh & Pakistan: The rhyme and reason behind IPL mini auction's mega price madness - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRzhOeTRFZ3pLbjJYS2NCNkFYcUpZSUNMMGNKejZkRnhVeEd0YmxVLXVDYXRycU8yMHdwR2ZiaDgtX0tkcVItcXctZXFWT1VoempJZjdtYUZBNlB3MzNhVTg2UFNyTWdPRm5lWUZqQUVncUViRTBkbkg4MUpmYlNsUHRRdkJDckhfZmhXeHJudU1jM0tNMTV0Y0ctRG9HLTB1MWNUbWh5T3B4RENaLXk3QldnLVZGYWVxU3dpV1ZkekFhQ0VwbU40Vkk2QmNyb1NrTUxwWEswRm5fQ3BnR0FBelY3M0xpTEZwa29KUW5qNUJfZjJsVm9IWDVDMXXSAYICQVVfeXFMTzM5R1R0S3FwbE5LRVZTcm5TajNGMWNDLUJzVFVVcmhZM0lpWWJPczUxZ29Nb1pEVzRfakxXUjFpV2JsOER6UVBTbWdncHRmVUktd3RtaUxZZzJ4VnpZcjZReG5CQVlYbXlIdWxQSVgtM1hrc3lOWnpPQ1ZJVEJDal8yOUdQMXBMVlJSMVpGa3gwei0tSmFhODRZS1V2TUwtOEVLZHE3ZTJKZDVOaTNlNXhYaVVkbVh5ZHJYcEljeHAwODg2VU9LWklHaWhDeldhblFuVlZIeHRoM3R2R3RwMkFKLUV0Rk5PMXhJUEk2Unpqb0tqVUp3UkduVVprTkdxNk1B?oc=5",
-      "description": "Pathirana, Joon, Marsh & Pakistan: The rhyme and reason behind IPL mini auction's mega price madness The Economic Times",
-      "source": "Sports Pakistan",
-      "cat": "Economy",
-      "date": "Fri, 18 Dec 2026 06:37:36 GMT",
-      "photo": ""
-    },
-    {
       "title": "SBP launches Pakistan Economic Data Matrix - Mettis Global",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOVEd3QzVDVDl0eXZtRGFHcG41bHl5bkdnN2NZYW4xWUVpRVUzZWVrRXpCOWxSZnoxX1Zub29Ram5ja0IzNlQ0LUVQVlZZU1czcEtXVjA4WjNRVjhYRzBmUDBfYVZvUFJ1X3dxUXQxcnlraE80S1AzZGxZc2tDVTQ?oc=5",
       "description": "SBP launches Pakistan Economic Data Matrix Mettis Global",
       "source": "Pakistan Economy",
       "cat": "Economy",
       "date": "Sat, 19 Dec 2026 10:45:00 GMT",
+      "photo": ""
+    },
+    {
+      "title": "IMF warns Pakistan faces downside risks from conflicts in Middle East, lower remittances - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMUdvU3B1UDR0eUFkbEszTmlteEMzaDc5aHBhMVIwcm1RZnF2Q2Z3TVZVWHlKR1F1Q1VsTkdWWGVrcmJKc3ZRcTY2UlNPUUxBV2otamc1T3E4TTJUSXVOR0d4U2JZRmJzWUZYYi1kWF9BcHlhX0VxZUw1ZldIUE9LNUVxbGR1NjRSWlo4NktmdzBnUF96aFY5a19sWkZ2VnpsRW0tQ2EyLXd3NUNnbzM0VlVncEpNVTBkVk9kZ1VNUUhjNmpqVURR?oc=5",
+      "description": "IMF warns Pakistan faces downside risks from conflicts in Middle East, lower remittances Arab News PK",
+      "source": "Pakistan Economy",
+      "cat": "Economy",
+      "date": "Sat, 19 Dec 2026 17:15:08 GMT",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، امریکی فیملی پولیس وردی میں ملبوس ڈاکوؤں کے ہاتھوں لٹ گئی",
+      "link": "https://www.express.pk/story/2850291/karachi-american-family-robbed-by-bandits-dressed-in-police-uniforms-2850291",
+      "description": "متاثرہ امریکی شہری کی مدعیت میں لیاقت آباد تھانے میں درج کرلیا گیا",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Sat, 19 Dec 26 18:12:06 +0000",
       "photo": ""
     },
     {
@@ -160,30 +169,12 @@
       "photo": ""
     },
     {
-      "title": "Islamic Emirate Denounces Pakistan Airstrikes as 'Crime and Terror' - TOLOnews",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tRWg2dE93NDRkUU9fSTQ1Z0h3Y2toZm5LZHF6OVZ4dGZYVmY4SkJxem9veG1GQUZsMGlleEZTa0hUMzVsNWVOeE05ODU0R082Ty11RzNTN1JYd1VhVVhuQ1hTMA?oc=5",
-      "description": "Islamic Emirate Denounces Pakistan Airstrikes as 'Crime and Terror' TOLOnews",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Fri, 18 Dec 2026 17:51:30 GMT",
-      "photo": ""
-    },
-    {
       "title": "Gujarat Cops Arrest 70-Year-Old Key Supplier From Delhi After Heroin Haul In Surat; Probe Pakistan Link - ETV Bharat",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNaEZmTWRrX201NUsydWJSNzlPeUNtSGRaLTlaQlJmQ2VnTXFBM05UNmNkNnZkUmYxMUdOTzRVb1hfMkdOSEJJVHkxMUJ5X01VdjU1aEhXVkZPQlVuRmNxT2RmMjJpM0tDXzdEWVN5UEwzNERNdy0yNmlsenJZSUhOZ3ZTNVpteDVWQWpEYk85dnZhN0hZekk5c3FJNUJDd19JWGkzWFpZVzNIY2I2VE9qSFgySkFGOXNsVXlnMDlTSFhieU1RSFdBU0RuYnVxb0pxSUQ5UWpWWm5FMXcwa0NmWmNjR0FzTDjSAewBQVVfeXFMTks5ZDJBVHc5MG51OVNkdEUycFo5N0hla3dmTERyQ1pGLV9iWTdQWURjZWNJVjQ4ellyaWVBaXBIUHlpSld0cWVvRlNUUkVLSmpUSGxEN3pucFBydWx6NTg5WXdFRm0wb1l6YWgyaVhDWS1ILXdQMUxOM0xlYUxXa2o4emN3TExRZW1tVjYtMTFCUDg2RmxkeTgxbDByR0c0ODRkQ3lTdS1tRVgtMmpVeTZXTDBpSkVnc29TNGZqUF9vTWNRUzRIVlU3cEZsd2pxUnNkcmlPYzdqVVpWWlJkVWk2bFZHMUl0YVNLLWs?oc=5",
       "description": "Gujarat Cops Arrest 70-Year-Old Key Supplier From Delhi After Heroin Haul In Surat; Probe Pakistan Link ETV Bharat",
       "source": "Pakistan Crime",
       "cat": "Crime",
       "date": "Sat, 19 Dec 2026 15:27:23 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Over 1,000 foreigners arrested in cybercrime cases, Pakistan interior minister tells NA - Asia News Network",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR296bHJqSjk1NjhXem5qSXNYck9jR1pvOF8zVHZNbDRiNzJMV1JYRHhzcFoxRlhsZWlfZWtkUnJMcUh1MWszdE1ac04wMnpRVmdtZi1MSEJQbXE4aFZhVUVMbTVfVG41NFJ4SFc2cUVyS3A5UEdJZVZlTFd5dEw2TkJteS1yTVdHUzBWVHF1Q29JNUpxOVNBNTVXeXlyRENyaDdaUVR1X21JOVhhM2lkZA?oc=5",
-      "description": "Over 1,000 foreigners arrested in cybercrime cases, Pakistan interior minister tells NA Asia News Network",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Fri, 18 Dec 2026 03:04:27 GMT",
       "photo": ""
     },
     {
@@ -196,12 +187,30 @@
       "photo": ""
     },
     {
+      "title": "Court Rules P2P Crypto Trading Not a Crime in Pakistan - TechJuice",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQXEya3hNOWF0WmZIV20wYjVrQzZlbEJxaGZDcERqUlAyWDN5RGkxTGViSnEwTldJSkZRcXZxZTBKaXBJazV6U2V1SmhpcTI5WEwyT2NXSEtMUmxuNS00cHlTa0FMUE5ZVDYxMXZ0MUwzdDRIMDF0dkxQRGRhNExpNUNScHdXcjQ?oc=5",
+      "description": "Court Rules P2P Crypto Trading Not a Crime in Pakistan TechJuice",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Fri, 18 Dec 2026 18:20:58 GMT",
+      "photo": ""
+    },
+    {
       "title": "آئی پی ایل: ریٹائرمنٹ لینے والے کھلاڑی نے فرنچائز کو مشکل میں ڈال دیا، کوچ ناراض",
       "link": "https://www.express.pk/story/2850247/ipl-franchise-hurt-2850247",
       "description": "مارکو جانسن کو پنجاب کنگز نے سات کروڑ بھارتی روپے میں برقرار رکھا تھا",
       "source": "Express Urdu",
       "cat": "Sports",
       "date": "Sat, 19 Dec 26 13:09:07 +0500",
+      "photo": ""
+    },
+    {
+      "title": "AUS squares ODI series with Pakistan - Fox Sports",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRGZhRHNFU1hHUVVUaHZCSU9qQk05d0NtSlNPWW55LUdQS2Y5cTNSZG5WLVVmcFdYMFZTTEtFZF9uWjJIZDlJWmFEdHdIbW5MOFZZMkhCcms0SGJ2bnVxZlk5UDZ4SWc5QS1OdUlXLWxkaXoyS1ZyelZzaVJ3VmNNVTI5b1RrVUdVV3BpQmFIWWVNSldueTVJRnlpR2JIU1dZWVVvX2VVek9hTjVVcURv?oc=5",
+      "description": "AUS squares ODI series with Pakistan Fox Sports",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Sat, 19 Dec 2026 20:01:54 GMT",
       "photo": ""
     },
     {
@@ -232,12 +241,30 @@
       "photo": ""
     },
     {
-      "title": "Pakistan franchise dangles Rs 462 crore offer for Virat Kohli's PSL move, Lalit Modi has a sharp response - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOckZTcHJFNmpGdTdGR3pMbVVfZ0s0MmtESXhLdDBDRWhiVE5NbUN2UGhvWnhQSF9PQWcwTEhIdkpWTUhHQnVWZk1NX3RBTWJ4T0NOT0pWYkdOSGVOdDZOQjBiRjU0c1lGN0Nydm5VWnZncXA1a2VydVdzY1FabEgyeFlNbUpHd202ZnlkY0hkREhHdDVGTTlSNVNmdEZqc2Ixdm1LSWVrUk03MlFhd0lzMXVuQnJhdklJUWFIbEVRNDREOFktUzVDb3ZsZ0JxSUFKQ19FMEhHa0RIVDRQeVRrdVNpLXdib0V1RW01NlVBR3JnLU80NE5NN1JGRzVYY1VyUDFuVkRzeU3SAY4CQVVfeXFMTTJtYXRtN29RS3pFUkJfYUNFSGxONk1DTFpGLWpFd2FyV2xoRXQyWjNfZEdhclpCSmp2THZJNy1WUVpRSVNtbWlnVzBSU0piREpVVnItTDlqaE9VMjZBdmQzRmxEMUFUSlg4N1RHRWdVSFBaVERLODc4N21aVXhjUVR3TXR4ang0NjhLTVljUHVUb2ozNkEyRmtYZ0tTZ1dhZTFxTmNjM2ZYNndHdi10ODNwZE1IRXZCZVVtOEotYXZoZERYOS0yREpPeXdxMUF2RnllWVpfQmVGaVNTWF91QU9Zc3VnVTY3cUFSWFRPOWNoV19CQnRDcDMwOVZBUU85WXpwZGJrZzdzcnplOTVn?oc=5",
-      "description": "Pakistan franchise dangles Rs 462 crore offer for Virat Kohli's PSL move, Lalit Modi has a sharp response The Economic Times",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Sat, 19 Dec 2026 05:36:01 GMT",
+      "title": "1971 کے بعد دونوں ملکوں کا سفر",
+      "link": "https://www.express.pk/story/2850285/travel-between-the-two-countries-after-1971-2850285",
+      "description": "مذہب اور ریاستی شناخت کے سوال پر میلام کا تجزیہ خاص طور پر بے لاگ اور بیباک ہے",
+      "source": "Express Urdu",
+      "cat": "World",
+      "date": "Sat, 19 Dec 26 20:58:59 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کھل کر زندگی جیو",
+      "link": "https://www.express.pk/story/2850284/live-life-openly-2850284",
+      "description": "ہر انسان کے اپنی زندگی کے حوالے سے بے شمار خواب ہوتے ہیں",
+      "source": "Express Urdu",
+      "cat": "World",
+      "date": "Sat, 19 Dec 26 20:51:49 +0500",
+      "photo": ""
+    },
+    {
+      "title": "مگرمچھ کے آنسو",
+      "link": "https://www.express.pk/story/2850283/crocodile-tears-2850283",
+      "description": "اس وقت نیتن یاہو کی حالت ایک زخمی سانپ جیسی ہے",
+      "source": "Express Urdu",
+      "cat": "World",
+      "date": "Sat, 19 Dec 26 20:45:52 +0500",
       "photo": ""
     },
     {
@@ -247,33 +274,6 @@
       "source": "Express Urdu",
       "cat": "World",
       "date": "Sat, 19 Dec 26 20:41:08 +0500",
-      "photo": ""
-    },
-    {
-      "title": "اسلام آباد صوبہ کیوں نہ بنے؟",
-      "link": "https://www.express.pk/story/2850281/why-shouldnt-islamabad-become-a-province-2850281",
-      "description": "اسلام آباد کو صرف بلیو ایریا، ایف سیکٹرز، ڈی چوک اور خوبصورت شاہراہوں تک محدود کرکے نہیں دیکھا جا سکتا",
-      "source": "Express Urdu",
-      "cat": "World",
-      "date": "Sat, 19 Dec 26 20:34:40 +0500",
-      "photo": ""
-    },
-    {
-      "title": "ہماری نسل کا مان",
-      "link": "https://www.express.pk/story/2850280/the-pride-of-our-generation-2850280",
-      "description": "ثانیہ سعید جامعہ کی تعلیم کے ساتھ تھیٹر اور ٹی وی میں وقت دیتی تھیں",
-      "source": "Express Urdu",
-      "cat": "World",
-      "date": "Sat, 19 Dec 26 20:28:58 +0500",
-      "photo": ""
-    },
-    {
-      "title": "بنیادی ہنر",
-      "link": "https://www.express.pk/story/2850279/fundamental-skills-2850279",
-      "description": "رشتوں میں پہلے پہل لوگ ڈھکے چھپے انداز میں اور ذرا جھجک کر چار پانچ سوال کرتے تھے",
-      "source": "Express Urdu",
-      "cat": "World",
-      "date": "Sat, 19 Dec 26 20:22:12 +0500",
       "photo": ""
     },
     {
