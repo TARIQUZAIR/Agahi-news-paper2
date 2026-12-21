@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T03:48:21.925152+00:00",
-  "count": 33,
+  "generated_at": "2026-12-21T14:07:31.544455+00:00",
+  "count": 26,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -12,80 +12,55 @@
     "Strange": 2
   },
   "shortages": {
-    "Strange": 2
+    "Economy": 4,
+    "Sports": 4,
+    "Strange": 1
   },
   "items": [
     {
-      "title": "کراچی، اورنگزیب مارکیٹ میں آتشزدگی کے باعث موٹر سائیکل اسپیئر پارٹس کی دکان کا سامان جل کر خاکستر",
-      "link": "https://www.express.pk/story/2850435/a-motorcycle-spare-parts-shop-was-gutted-in-a-fire-in-aurangzeb-market-karachi-2850435",
-      "description": "فائر فائٹرز نے تقریباً آدھے گھنٹے کی جدوجہد کے بعد آگ پر قابو پالیا",
+      "title": "ٹرافی ہنٹنگ پروگرام: لوئر کوہستان میں پاکستانی شہری نے پہلی بار مارخور کا شکار کرلیا",
+      "link": "https://www.express.pk/story/2850515/pakistani-hunts-kashmir-markhor-2850515",
+      "description": "شکار سے حاصل ہونے والی آمدن کا 80 فیصد مقامی آبادی کو ملے گا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Mon, 21 Dec 26 02:34:10 +0500",
+      "date": "Mon, 21 Dec 26 11:12:56 +0500",
       "photo": ""
     },
     {
-      "title": "2026ء کی ایجادات!",
-      "link": "https://www.express.pk/story/2850425/2026-ki-ijaadaat-2850425",
-      "description": "سال تقریباً ختم ہونے کو ہے۔ اس پورے برس میں پاکستان کے معروضی حالات ‘ میڈیا اور دیگر ڈیجیٹل پلیٹ فارمز کا جائزہ لیں۔",
+      "title": "پنجاب؛ ضمنی الیکشن شیڈول معطل ہونے کے بعد ووٹر لسٹوں میں اندراج و درستگی دوبارہ بحال",
+      "link": "https://www.express.pk/story/2850502/punjab-registration-and-accuracy-in-voter-lists-restored-after-by-election-schedule-suspended-2850502",
+      "description": "2 دسمبر 2026 کو ضمنی انتخابات کے شیڈول کے اعلان کے بعد انتخابی فہرستیں منجمد کر دی گئی تھیں",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Sun, 20 Dec 26 21:30:18 +0500",
+      "date": "Mon, 21 Dec 26 05:21:15 +0000",
       "photo": ""
     },
     {
-      "title": "پاکستان بھی کبھی’’دیوارِ سبز‘‘ کھڑی کر پائے گا ؟",
-      "link": "https://www.express.pk/story/2850423/pakistan-bhi-kabhi-deewar-e-sabz-khari-kar-payega-2850423",
-      "description": "پاکستان میں بھی ایک بار بڑی دھوم دھام اور شوق کے ساتھ ’’عظیم سبز دیوار‘‘ کھڑی کرنے کا منصوبہ بنا تھا۔",
-      "source": "Express Urdu",
+      "title": "ریکوڈک میں حملہ کرنے والوں کے ہینڈلر افغانستان کے علاقے نمروز میں موجود تھے: آئی ایس پی آر",
+      "link": "https://www.bbc.co.uk/urdu/live/cwlyyn64jkjmt?at_medium=RSS&at_campaign=rss",
+      "description": "اسلام آباد میں دفتر خارجہ میں ڈی جی آئی ایس پی آر لیفٹیننٹ جنرل احمد شریف چوہدری نے مشترکہ پریس بریفنگ دیتے ہوئے ایک بار پھر ریکوڈک کے کیمپ پر حملے کی منصوبہ بندی اور معاونت کا الزام انڈیا پرعائد کیا ہے۔ ڈی جی آئی ایس پی آر نے بتایا کہ ریکوڈک حملے کے منصوبہ ساز افغانستان کے علاقے نمروز میں موجود تھے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Sun, 20 Dec 26 20:52:45 +0500",
-      "photo": ""
+      "date": "",
+      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caac/live/f50f53c0-fd41-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "قائد کے پاکستان کی طرف سفر",
-      "link": "https://www.express.pk/story/2850420/qaid-ka-pakistan-ki-taraf-safar-2850420",
-      "description": "افراد کے ہاتھوں میں ہے اقوام کی تقدیر ہر فرد ہے ملت کے مقدر کا ستارا",
-      "source": "Express Urdu",
+      "title": "ریکوڈک پر حملے کے بعد بیرک کا ’فورس میژور‘ نوٹس: کیا پاکستان کے لیے ’گیم چینجر‘ سمجھا جانے والا منصوبہ خطرے میں پڑ گیا ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/cqz0kz3412kmo?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستان کے صوبے بلوچستان میں ریکوڈک کان کُنی منصوبے پر عسکریت پسندوں کے حملے کے بعد اس کے آپریٹر بیرک ریکوڈک ہولڈنگز لمیٹڈ نے غیر معمولی حالات کے باعث معاہداتی ذمہ داریوں کی معطلی (فورس میژور) کا نوٹس جاری کر دیا ہے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Sun, 20 Dec 26 20:52:44 +0500",
-      "photo": ""
+      "date": "Mon, 21 Dec 2026 11:40:32 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f92/live/42ce6ce0-fd33-11f1-bbf3-2f61110603a9.jpg"
     },
     {
-      "title": "روس و وسطی ایشیا سے تجارتی اشتراک",
-      "link": "https://www.express.pk/story/2850419/russia-aur-wasti-asia-se-tijarati-ishtirak-2850419",
-      "description": "پاکستان کے لیے موجودہ حالات میں معاشی سفارت کاری کی اہمیت کئی گنا بڑھ چکی ہے",
-      "source": "Express Urdu",
+      "title": "’کسان‘ یا ’مسلح درانداز‘؟ اسلام آباد اور دلی کے درمیان قصور سرحد پر پاکستانی شہری کی ہلاکت کا تنازع اور سفارت کاروں کی طلبی",
+      "link": "https://www.bbc.com/urdu/articles/cmlyy9l75zx0o?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستان اور انڈیا کے درمیان بین الاقوامی سرحد پر ایک پاکستانی شہری کی ہلاکت کے معاملے پر سفارتی کشیدگی پیدا ہو گئی ہے اور دونوں ملکوں نے ایک دوسرے کے سفارت کاروں کو طلب کر کے احتجاج ریکارڈ کرایا ہے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Sun, 20 Dec 26 20:37:11 +0500",
-      "photo": ""
-    },
-    {
-      "title": "خیبرپختونخوا میں ان ہاؤس تبدیلی کی بازگشت، پی ٹی آئی کے حکومت سے پس پردہ رابطوں کا انکشاف",
-      "link": "https://www.express.pk/story/2850412/echoes-of-in-house-change-in-khyber-pakhtunkhwa-ptis-behind-the-scenes-connections-with-the-government-revealed-2850412",
-      "description": "مشیر اطلاعات ثمر بلور نے پی ٹی آئی سے مزاکرات کی اطلاعات کو رد کیا ہے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sun, 20 Dec 26 14:46:54 +0000",
-      "photo": ""
-    },
-    {
-      "title": "بلوچستان میں گیس بحران: وزیراعظم کی صبح 6 سے رات 11 بجے تک لوڈشیڈنگ نہ کرنے کی ہدایت",
-      "link": "https://www.express.pk/story/2850407/pm-pakistan-cm-balochistan-2850407",
-      "description": "وزیراعظم پاکستان محمد شہباز شریف نے یہ ہدایت وزیراعلیٰ بلوچستان کے معاملہ اٹھانے پر کی",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sun, 20 Dec 26 13:26:41 +0000",
-      "photo": ""
-    },
-    {
-      "title": "پیپلز پارٹی اگر صوبے کی تحریک سے بچنا چاہتی ہے تو کراچی کو بااختیار بنائے، حافظ نعیم الرحمٰن",
-      "link": "https://www.express.pk/story/2850406/hafiz-naeem-ur-rehman-2850406",
-      "description": "امیر جماعت اسلامی پاکستان حافظ نعیم الرحمٰن نے ”بااختیار کراچی جلسہ عام“ کے لاکھوں شرکاء سے خطاب کیا",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Sun, 20 Dec 26 13:10:18 +0000",
-      "photo": ""
+      "date": "Mon, 21 Dec 2026 04:04:38 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3023/live/3ced4070-fcf3-11f1-9308-65af1c7aca11.jpg"
     },
     {
       "title": "کوئٹہ میں مزدوری سے پیرس فیشن ویک تک: ’پاکستان میں تھا تو کوئی خواب نہیں تھے، نہیں سوچا تھا کہ اتنی دور پہنچ جاؤں گا‘",
@@ -106,13 +81,31 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8432/live/fc181b80-fc69-11f1-833b-81c7d06cc3f7.jpg"
     },
     {
-      "title": "پاکستانی روپیہ کرنسی کی عالمی درجہ بندی میں 13 ویں پوزیشن پر پہنچ گیا، بلومبرگ",
-      "link": "https://www.express.pk/story/2850431/pakistani-rupee-reaches-13th-position-in-global-currency-rankings-bloomberg-2850431",
-      "description": "رواں سال کے دوران روپے کی قدر میں ڈالر کے مقابلے میں 1.4 فیصد اضافہ ریکارڈ کیا گیا، رپورٹ",
-      "source": "Express Urdu",
-      "cat": "Economy",
-      "date": "Sun, 20 Dec 26 20:15:47 +0000",
-      "photo": ""
+      "title": "’خادم! آج رات‘: پاکستانی جنرل کی ڈھاکہ کو ’ملیامیٹ‘ کرنے کی دھمکی اور ’کانپتے ہاتھوں‘ سے ہتھیار ڈالنے کی دستاویز پر دستخط تک",
+      "link": "https://www.bbc.com/urdu/articles/c3vg2x5jwj17o?at_medium=RSS&at_campaign=rss",
+      "description": "16 دسمبر 1971 کو جنرل نیازی نے ڈھاکہ میں ہتھیار ڈالے، لیکن اس سے پہلے مشرقی پاکستان میں کیا کچھ ہو رہا تھا؟ پاکستانی فوجی افسروں کی یادداشتوں کی روشنی میں سیاسی بحران، فوجی قیادت کے اختلافات اور آپریشن سرچ لائٹ کی کہانی۔",
+      "source": "BBC Urdu",
+      "cat": "National",
+      "date": "Wed, 16 Dec 2026 06:29:41 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6311/live/5142fed0-f860-11f1-9530-a1ac7bb3bb16.jpg"
+    },
+    {
+      "title": "بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟",
+      "link": "https://www.bbc.com/urdu/watch/cxyvdv7r1083o?at_medium=RSS&at_campaign=rss",
+      "description": "ریکوڈک کے واقعے نے ایک بار پھر یہ سوال کھڑا کر دیا ہے کہ کیا سکیورٹی کے خطرات پاکستان کی اہم معدنیات نکالنے کے لیے بین الاقوامی سرمایہ کاری حاصل کرنے کی کوششوں میں بڑی رکاوٹ بن سکتے ہیں؟ خاص طور پر ایسے وقت میں جب ملک کے وسیع معدنی ذخائر عالمی سرمایہ کاروں کی توجہ کا مرکز بنے ہوئے ہیں۔",
+      "source": "BBC Urdu",
+      "cat": "National",
+      "date": "Sat, 19 Dec 2026 10:09:13 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4fc8/live/27b85740-fb94-11f1-a1d8-b3d45388d01f.jpg"
+    },
+    {
+      "title": "گھروں میں کام کرنے والے بچوں پر تشدد کا ذمہ دار کون؟",
+      "link": "https://www.bbc.com/urdu/watch/c64gnyryydzlo?at_medium=RSS&at_campaign=rss",
+      "description": "اِس ہفتے کے سیربین میں ہم نے پاکستان میں گھروں میں کام کرنے والے بچوں پر تشدد کے واقعات اور اُن کی وجوہات کا جائزہ لیا ہے۔ آخر اِن بچوں پر تشدد اور بغص واقعات میں اِن کی ہلاکت کا ذمہ دار کون ہے؟",
+      "source": "BBC Urdu",
+      "cat": "National",
+      "date": "Sat, 12 Dec 2026 10:16:57 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9fa/live/e34d8330-f48d-11f1-a11e-7d1d67700488.jpg"
     },
     {
       "title": "اوکاڑہ کی سدرہ قاسم اور ’ایٹمز‘: 25 ہزار کی گرانٹ سے امریکہ میں کروڑوں ڈالر کے برانڈ تک کا سفر",
@@ -124,200 +117,147 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/307f/live/88650dc0-fad8-11f1-9a3b-5d1eca5dc5f4.jpg"
     },
     {
-      "title": "Kabul experts warn of worsening political, economic, security crises in Pakistan in 2027: Report - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaTVUWlVGekd5elNjamFMd29JUkVrTWlpWXRvckZscUxoQkhXY3I1ajVRTUE0YzZ1QlFCTEdFVzZzY0toaUxwYzdkWTc3R0s2MkkzUW5DdHE5T05ZSVJ2dC1fTG5lNmdZcWY4Qkw3YmtFZ1lOTHR0NXZPMHR0bmNtRlViaC02cGVzRGZaLWNPUXloREstZzZndWZhSXAzaUstZnZxdXJfbVlueEprZk8yMEM4TkVUZi1PWUxkY0dDTXBTeXR2blJ5dXczOW40MFpaTkdkcFE4ek5XZGFBaTN6Vw?oc=5",
-      "description": "Kabul experts warn of worsening political, economic, security crises in Pakistan in 2027: Report ANI News",
-      "source": "Sports Pakistan",
-      "cat": "Economy",
-      "date": "Sun, 20 Dec 2026 22:36:00 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Economic well-being and kind of govts in Pakistan - Business Recorder",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1SQ0RBZGJhb0JyN0c1NW5fTG1FcDlFNi1UQlRMRmhMNWwtQWtLRENVVTBsUV9RWkt5enllR3B4LVZ5R2VKMnpuOFNvTTVsdUxo0gFWQVVfeXFMT096dEZkVURpU1B3UkJiR0MzYlJtQVlQSzhJUUVXV2VNbnNZazFRTndWODhuYzdZNWY3OXZ3cm92SnZZN0JXUThkaTJiTTBja21DZ2JiQVE?oc=5",
-      "description": "Economic well-being and kind of govts in Pakistan Business Recorder",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Sun, 20 Dec 2026 22:12:09 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Pakistan’s Economic Situation: A Detailed Analysis | Paisa Bolta Hai - Aaj TV",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44VUNoSkJhdWFuRHZ6aHk3UXowRm9kTlRidi1HQ0psOC1VSHJjaUM0a29HYk9zcFlMbDVTV01zMHcwUVpRZWx2WHMxZ0HSAUxBVV95cUxOOFVDaEpCYXVhbkR2emh5N1F6MEZvZE5UYnYtR0NKbDgtVUhyY2lDNGtvR2JPc3BZTGw1U1dNczB3MFFaUWVsdlhzMWdB?oc=5",
-      "description": "Pakistan’s Economic Situation: A Detailed Analysis | Paisa Bolta Hai Aaj TV",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Sun, 20 Dec 2026 12:12:04 GMT",
-      "photo": ""
-    },
-    {
-      "title": "کراچی، پراسرار فائرنگ اور ٹریفک حادثے میں ایک راہگیر جاں بحق، خاتون سمیت 2 افراد زخمی",
-      "link": "https://www.express.pk/story/2850434/karachi-one-passerby-killed-in-mysterious-firing-and-a-traffic-accident-two-people-including-a-woman-injured-2850434",
-      "description": "پولیس نے واقعات کی تحقیقات شروع کردی ہیں",
+      "title": "کراچی؛ معصوم بچوں کے قتل کیس میں ملزمان کا جسمانی ریمانڈ منظور",
+      "link": "https://www.express.pk/story/2850523/karachi-suspects-in-innocent-childrens-murder-case-remanded-in-police-custody-2850523",
+      "description": "ملزمہ عدالت میں پیشی کے موقع پر زار و قطار روتی رہی",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Mon, 21 Dec 26 02:25:29 +0500",
+      "date": "Mon, 21 Dec 26 07:02:37 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 6 زخمیوں سمیت 7 ملزمان گرفتار",
-      "link": "https://www.express.pk/story/2850433/karachi-police-encounters-in-various-parts-of-the-city-7-suspects-arrested-including-6-who-sustained-injuries-2850433",
-      "description": "ملزمان کے قبضے سے اسلحہ، نقدی، موبائل فونز اور موٹرسائیکل برآمد، پولیس",
+      "title": "کراچی؛ پسند کی شادی کے چند ماہ بعد خلع، والد نے اہلخانہ کے سامنے بیٹی کو قتل کر دیا",
+      "link": "https://www.express.pk/story/2850505/karachi-father-kills-daughter-in-front-of-family-months-after-her-love-marriage-ended-in-divorce-2850505",
+      "description": "مقتولہ کا والد محکمہ پولیس کا ریٹائرڈ انسپکٹر ہے، ملزم موقع سے فرار ہوگیا",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Mon, 21 Dec 26 02:19:22 +0500",
+      "date": "Mon, 21 Dec 26 05:28:39 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی، فائرنگ اور چھریوں کے وار سے 8 افراد زخمی، شادی میں ہوائی فائرنگ کرنے والا ملزم گرفتار",
-      "link": "https://www.express.pk/story/2850415/karachi-8-people-injured-in-a-shooting-and-knife-attacks-suspect-arrested-for-aerial-firing-at-a-wedding-2850415",
-      "description": "زخمیوں کو طبی امداد کے لیے اسپتال منتقل کر دیا گیا",
+      "title": "بیرون ملک ملازمت کا جھانسا دے کر 26 لاکھ سے زائد رقم ہتھیانے والا ملزم گرفتار",
+      "link": "https://www.express.pk/story/2850503/accused-arrested-for-swindling-over-26-million-rupees-by-promising-jobs-abroad-2850503",
+      "description": "انسانی اسمگلنگ اور ویزا فراڈ میں ملوث عناصر کے خلاف کارروائیاں جاری رکھی جائیں گی، ڈائریکٹر ایف آئی اے اسلام آباد زون",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Sun, 20 Dec 26 20:07:26 +0500",
+      "date": "Mon, 21 Dec 26 05:25:09 +0000",
       "photo": ""
     },
     {
-      "title": "بہاریوں کا قتل عام فوجی آپریشن سے پہلے ہی شروع ہو چکا تھا",
-      "link": "https://www.express.pk/story/2850413/bihariyon-ka-qatl-e-aam-fouji-operation-se-pehle-hi-shuru-ho-chuka-tha-2850413",
-      "description": "’کہانی کار‘ شاہین کمال کی ’مشرقی پاکستان‘ میں موت و زیست کی آنکھ مچولی کی داستان",
+      "title": "کراچی: ہائیوے پر ہوئے عمران بلوچ کے قتل کی سی سی ٹی وی فوٹیج سامنے آگئی",
+      "link": "https://www.express.pk/story/2850501/karachi-cctv-footage-of-the-murder-of-imran-baloch-on-the-highway-has-surfaced-2850501",
+      "description": "مقتول عمران بلوچ آن لائن لاٹری ٹکٹ فروخت کرنے اور سبزی کا کاروبار کرتا تھا",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Sun, 20 Dec 26 19:53:46 +0500",
+      "date": "Mon, 21 Dec 26 10:16:51 +0500",
       "photo": ""
     },
     {
-      "title": "کراچی: لانڈھی میں کمسن بہن بھائی کا قتل، بچوں کے قتل میں ملوث ماں کے خلاف شواہد مل گئے",
-      "link": "https://www.express.pk/story/2850405/karachi-murder-of-young-siblings-in-landhi-evidence-found-against-the-mother-involved-in-the-killing-of-the-children-2850405",
-      "description": "ملزمہ کے آشنا کو بھی پولیس نے تحویل میں لے رکھا ہے، دونوں ملزمان ایک دوسرے کے خلاف بیانات دے رہے ہیں",
+      "title": "دنیا میں بڑھتے ہوئے سائبر حملوں کے پیش نظر خیبر پختونخواہ پولیس کا پروایکٹیو اقدام",
+      "link": "https://www.express.pk/story/2850498/khyber-pakhtunkhwa-police-takes-proactive-steps-in-view-of-increasing-cyber-attacks-in-the-world-2850498",
+      "description": "وینڈرز کو رازداری کے معاہدے کا پابند بنایا گیا ہے",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Sun, 20 Dec 26 17:43:01 +0500",
+      "date": "Mon, 21 Dec 26 10:05:44 +0500",
       "photo": ""
     },
     {
-      "title": "پی ایس ایل: غیر ملکی کھلاڑیوں کے بھاری معاوضے، ملتان سلطانز کے ہیڈ کوچ نے سوالات اٹھا دیے",
-      "link": "https://www.express.pk/story/2850408/paine-highlights-psl-2850408",
-      "description": "کرک انفو کے مطابق انہوں نے گفتگو میں پاکستان کے نوجوان کرکٹر عرفات منہاس کا ذکر کیا",
+      "title": "دنیا کے ہر اچھے کھلاڑی کی خواہش ہے کہ وہ پی ایس ایل میں شریک ہو، اونر لاہور قلندر",
+      "link": "https://www.express.pk/story/2850527/psl-2850527",
+      "description": "پی ایس ایل ایک تناور درخت بن چکا ہے، وقت کے ساتھ ساتھ پی ایس ایل کو مزید دوام ملے گا، عاطف رانا",
       "source": "Express Urdu",
       "cat": "Sports",
-      "date": "Sun, 20 Dec 26 18:49:45 +0500",
+      "date": "Mon, 21 Dec 26 12:56:57 +0500",
       "photo": ""
     },
     {
-      "title": "ٹریوس ہیڈ کا ایک سال فرنچائز کرکٹ نہ کھیلنے کا فیصلہ، مستقبل میں پی ایس ایل میں شرکت کا امکان برقرار",
-      "link": "https://www.bbc.com/urdu/articles/cqy776k1v5zjo?at_medium=RSS&at_campaign=rss",
-      "description": "ہیڈ کا یہ بیان اس وقت سامنے آیا ہے جب آسٹریلوی میڈیا کے مطابق پی ایس ایل کی فرنچائز ملتان سلطانز نے انھیں تین سالہ معاہدے کی پیشکش کی ہے، جس کی مالیت تقریباً ڈیڑھ کروڑ امریکی ڈالر ہے۔",
-      "source": "BBC Urdu",
-      "cat": "Sports",
-      "date": "Sun, 20 Dec 2026 14:11:56 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f03/live/2a0f5c30-fc7c-11f1-a601-dfcf3c550564.jpg"
-    },
-    {
-      "title": "عبدالخالق: پاکستانی فوج کے صوبیدار کو ’فلائنگ برڈ آف ایشیا‘ کا خطاب کیسے ملا؟",
-      "link": "https://www.bbc.com/urdu/articles/c6kgdgnk0vpgo?at_medium=RSS&at_campaign=rss",
-      "description": "پنجاب کے ایک گاؤں میں کبڈی کھیلنے والے لڑکے سے بین الاقوامی شہرت یافتہ ایتھلیٹ بننے، انڈیا کے ملکھا سنگھ کے ساتھ تاریخی رقابت اور پھر جنگی قیدی بننے تک، عبدالخالق کی زندگی میں کئی ایسے واقعات ہیں جو اب ان پر بننے والی پاکستانی فیچر فلم کا حصہ بن رہے ہیں۔",
-      "source": "BBC Urdu",
-      "cat": "Sports",
-      "date": "Sun, 20 Dec 2026 07:22:21 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e801/live/2f0ab160-fc4c-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "Mohsin Naqvi, Pakistan Board Chief, Speechless As Reporter Confronts Him Over Fresh Trophy Row - NDTV Sports",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXlwczFPTWlYNTFxNHAzRkc1WVdPbzUzYXVIcy1QZ3h1eXcxUVNnbVJHRjJhQzdYaUlyNEc4QkJ1WG1jVjBQVjlVcXFYTkZic2ZIVWE4N004SmhNNGhsYUk3ZlZoS1JrYkp2VkZQVVNWQmh4a3c3YWE5R2FzUjBUNjFidDIzVkI2TllHbFA3NnFXSzRGWnB3bnFxZkI2ekh5V1VHR1FRUS1NUVlaVFpaNkhzWExKamJGWTJYcXZ3LXh0VXUySmw3TkFRNm1sZmYyVmUw?oc=5",
-      "description": "Mohsin Naqvi, Pakistan Board Chief, Speechless As Reporter Confronts Him Over Fresh Trophy Row NDTV Sports",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Mon, 21 Dec 2026 02:08:01 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Pakistan players questioning PSL pay disparity: Multan Sultans coach Tim Paine - India Today",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa1lGRGEwMUQ5NmtpM1F6NEl1Wmp0S0YwRmk2bWFlakc0bldDeVMtZlZmUElMeUJuRTBlU1NmeGFoVG5jeUpTQjlYS1NqMTNKVkpPQ2NST3VuYWlNMW55WElhREhSUV9vcVhhYlVRbzVidFplYWl6QXZhZVllWjQ3NjJVVDNhdzAxQ3lvbWwxV1FwT01TSjc5Ny1sanE0NDlKX0RzQVUzUXdRY0Q5NDdXd0V1bkhjeGJDRzlNNll4QXJ3dUNMRDlSSHhHY0lXcmfSAdQBQVVfeXFMTXREMGFOOXItcmFHUzZEZXl2Rl81bndETW9HSS1XRVMwSzhBU3dtQ2hQeUNWNGw0SDl3RnRkdW1xZ2ZobDNGNGpkVkE0YXUzODlVNVpTV013Q3ZyME1mbXl2OGRuRUc2QTJ6Y2JWb3BFZlIzdU04RkRRU2cwV0g2eUZmUEZ0N0t5VF9xN2lUb2NmaEhkSlBKRzBtWHlacGN1c3lDbXVsVDdJRVlnRk9jMzhvQUZUUXhMQkN4QkRUeE1DTFBCOUFBbExISUh4aEJCV1ZtZ0s?oc=5",
-      "description": "Pakistan players questioning PSL pay disparity: Multan Sultans coach Tim Paine India Today",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Mon, 21 Dec 2026 01:49:46 GMT",
-      "photo": ""
-    },
-    {
-      "title": "صادق آباد، کار اور ٹریکٹر ٹرالی میں خوفناک تصادم، ڈرائیور جاں بحق، بیوی اور بیٹی سمیت 3 افراد زخمی",
-      "link": "https://www.express.pk/story/2850437/sadiqabad-horrific-collision-between-a-car-and-a-tractor-trolley-driver-killed-3-othersincluding-his-wife-and-daughterinjured-2850437",
-      "description": "حادثے کے بعد ٹریکٹر ٹرالی کا ڈرائیور موقع سے فرار ہوگیا",
+      "title": "ملک میں 1 کروڑ 20 لاکھ گھروں کی کمی کے سامنے کا انکشاف",
+      "link": "https://www.express.pk/story/2850533/the-revelation-that-there-is-a-shortage-of-12-million-homes-in-the-country-2850533",
+      "description": "گھروں کا سالانہ شارٹ فال 5 لاکھ جبکہ سالانہ طلب 7 لاکھ تک پہنچ گئی، قومی اسمبلی میں تفصیلات پیش",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 20 Dec 26 21:47:00 +0000",
+      "date": "Mon, 21 Dec 26 13:43:29 +0500",
       "photo": ""
     },
     {
-      "title": "بلاول بھٹو کے 7 روزہ دورہ لاڑکانہ کا شیڈول جاری کر دیا گیا",
-      "link": "https://www.express.pk/story/2850436/the-schedule-for-bilawal-bhuttos-7-day-visit-to-larkana-has-been-released-2850436",
-      "description": "پہلے روز بلاول بھٹو خصوصی بچوں کے مرکز کا افتتاح کریں گے",
+      "title": "گلوکار کیفی خلیل کی والدہ انتقال کرگئیں، مداحوں سے دعاؤں کی اپیل",
+      "link": "https://www.express.pk/story/2850532/singer-kaifi-khalil-mother-passes-away-appeals-to-fans-for-prayers-2850532",
+      "description": "گلوکار نے اپنے انسٹاگرام اکاؤنٹ کے ذریعے مداحوں کے ساتھ یہ غم ناک خبر شیئر کی",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 20 Dec 26 21:40:05 +0000",
+      "date": "Mon, 21 Dec 26 13:37:54 +0500",
       "photo": ""
     },
     {
-      "title": "یوکرین کے کیرچ پل پر تازہ حملوں سے روس اور کریمیا کے درمیان ریل سروس معطل",
-      "link": "https://www.express.pk/story/2850432/rail-service-between-russia-and-crimea-suspended-after-fresh-attacks-on-ukraines-kerch-bridge-2850432",
-      "description": "پل کے ریلوے حصے پر 20 سے زائد حملے کیے گئے، یوکرینی حکام",
+      "title": "مچل مارش کی ریٹائرمنٹ کے بعد آئی پی ایل فرینچائز نے بڑا قدم اٹھا لیا!",
+      "link": "https://www.express.pk/story/2850530/lsg-ipl-2850530",
+      "description": "مچل مارش کی سابقہ فرینچائز نے یہ قدم بلے باز کی آئی پی ایل سے ریٹائرمنٹ کے نتیجے میں اٹھایا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 21 Dec 26 01:37:42 +0500",
+      "date": "Mon, 21 Dec 26 13:24:19 +0500",
       "photo": ""
     },
     {
-      "title": "وزیراعظم فیول سبسڈی اسکیم ختم، اب شہریوں کو رعایتی پیٹرول نہیں ملے گا",
-      "link": "https://www.express.pk/story/2850430/prime-ministers-fuel-subsidy-scheme-ended-citizens-will-no-longer-receive-subsidized-petrol-2850430",
-      "description": "پہلے سے جاری کیے گئے فیول ٹوکن مخصوص مدت تک استعمال کیے جاسکیں گے",
+      "title": "شیخوپورہ، ٹیوشن سینٹر کی چھت گرنے کے واقعے میں 4 بچوں سمیت 5 جاں بحق، مزید اموات کا خدشہ",
+      "link": "https://www.express.pk/story/2850529/sheikhupura-tuition-center-roof-collapse-2850529",
+      "description": "جائے وقوعہ پر ریسکیو 1122 کا امدادی کام جاری ہے جبکہ اب تک 2 بچوں کو زندہ نکالا گیا ہے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Sun, 20 Dec 26 20:01:59 +0000",
+      "date": "Mon, 21 Dec 26 08:15:30 +0000",
       "photo": ""
     },
     {
-      "title": "سندھ کا یہ طاقتور بلدیاتی نظام",
-      "link": "https://www.express.pk/story/2850424/sindh-ka-yeh-taqatwar-baldiati-nizam-2850424",
-      "description": "ضلعی حکومت میں پیپلز پارٹی کے متعدد رہنما ضلعی نظام میں شامل رہے ہیں",
+      "title": "غزہ پر اسرائیلی حملے، 8 فلسطینی شہید، خواتین اور بچے بھی زخمی",
+      "link": "https://www.express.pk/story/2850514/israeli-strikes-in-gaza-kill-8-palestinians-2850514",
+      "description": "ایک اور حملے میں مسجد کے قریب جمع افراد کو نشانہ بنایا گیا",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 20 Dec 26 20:52:46 +0500",
+      "date": "Mon, 21 Dec 26 11:11:38 +0500",
       "photo": ""
     },
     {
-      "title": "مشرق وسطیٰ سے باہر بھی امریکی تنصیبات کو نشانہ بنا سکتے ہیں؛ ایران نے خبردار کردیا",
-      "link": "https://www.express.pk/story/2850418/can-attack-on-us-facility-out-side-region-iran-claim-2850418",
-      "description": "ایران نے دعویٰ کیا ہے کہ اس نے جدید فوجی سازوسامان حاصل کرنے کے ساتھ مقامی سطح پر بھی جدید ہتھیار تیار کرلیے ہیں",
+      "title": "لبنان میں سابق آرمی چیف سمیت 4 اعلیٰ فوجی عہدیداروں کے وارنٹ گرفتاری جاری",
+      "link": "https://www.express.pk/story/2850512/lebanese-judge-issues-new-arrest-warrants-over-2020-port-blast-including-former-army-chief-2850512",
+      "description": "گودام نمبر 12 میں تقریباً 2 ہزار 750 ٹن امونیم نائٹریٹ کئی برس سے ذخیرہ تھا، جس میں آگ لگنے کے بعد زوردار دھماکا ہوا",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 20 Dec 26 15:28:01 +0000",
+      "date": "Mon, 21 Dec 26 11:07:34 +0500",
       "photo": ""
     },
     {
-      "title": "ایران؛ کار بم دھماکے میں اہم سائنسدان اپنے ڈرائیور سمیت جاں بحق",
-      "link": "https://www.express.pk/story/2850416/iran-car-blast-killed-tech-expert-with-driver-2850416",
-      "description": "ایران میں اسرائیلی ایجنسی موساد کے ہرکارے ایسی کارروائیوں میں ملوث رہے ہیں۔ جس میں ایٹمی ماہرین کو نشانہ بنایا گیا تھا",
+      "title": "اسرائیل نے حماس کو غیر مسلح ہونے کے لیے 3 ماہ کی مہلت دے دی",
+      "link": "https://www.express.pk/story/2850509/israels-new-defense-minister-gives-hamas-three-months-to-disarm-or-face-force-2850509",
+      "description": "غزہ کی تعمیر نو اور مستقبل کے منصوبوں پر پیش رفت کے لیے حماس کا غیر مسلح ہونا ضروری ہے، اسرائیل کے نئے وزیر دفاع",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 20 Dec 26 20:15:09 +0500",
+      "date": "Mon, 21 Dec 26 10:30:39 +0500",
       "photo": ""
     },
     {
-      "title": "لبنان میں حزب اللہ کی اسرائیل مخالف ریلی پر فائرنگ؛ خاتون سمیت 2 افراد جاں بحق",
-      "link": "https://www.express.pk/story/2850410/beirut-hezbollah-rally-shooting-killed-2-suspect-arrested-2850410",
-      "description": "بیروت میں حزب اللہ کی حکومت مخالف ریلی میں ڈیڑھ سے 2 لاکھ کے قریب افراد نے شرکت کی",
+      "title": "جنگ ہوئی تو مشرق وسطیٰ سے باہر بھی امریکی مفادات نشانے پر ہوں گے، ایران کی امریکا کو سخت وارننگ",
+      "link": "https://www.express.pk/story/2850497/iran-capable-of-targeting-us-interests-beyond-middle-east-military-spokesperson-2850497",
+      "description": "محمد اکرمینیا کے مطابق مستقبل میں ہونے والی کوئی بھی جنگ ماضی کے تنازعات سے ٹیکنالوجی کے اعتبار سے مختلف ہوگی",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Sun, 20 Dec 26 14:42:08 +0000",
+      "date": "Mon, 21 Dec 26 10:05:28 +0500",
       "photo": ""
+    },
+    {
+      "title": "UK’s Burnham says he reassured palace over briefings on King Charles in House of Lords row",
+      "link": "https://www.arabnews.com/world/uks-burnham-says-he-reassured-palace-over-briefings-on-king-charles-in-house-of-lords-row-3017281",
+      "description": "UK Prime Minister Andy Burnham reassured Buckingham Palace that criticism of King Charles regarding the House of Lords reform does not reflect the government’s stance. The intervention by King Charles’ spokesperson was considered unusual.",
+      "source": "Arab News",
+      "cat": "Strange",
+      "date": "Mon, 21 Dec 2026 13:14:30 GMT",
+      "photo": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261221/c376fdd974d4-Britain_Politics_48324--2531b.jpg"
     }
   ],
   "sources": [
     {
       "source": "Geo Urdu",
       "added": 0,
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Express Urdu",
@@ -327,7 +267,8 @@
     {
       "source": "Dunya Urdu",
       "added": 0,
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "BBC Urdu",
@@ -336,34 +277,37 @@
     },
     {
       "source": "BBC World",
-      "added": 22,
+      "added": 31,
       "ok": true
     },
     {
       "source": "Arab News",
-      "added": 0,
-      "ok": false,
-      "error": "HTTP Error 403: Forbidden"
+      "added": 35,
+      "ok": true
     },
     {
       "source": "CNN",
-      "added": 35,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Sports Pakistan",
-      "added": 35,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Pakistan Economy",
-      "added": 35,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "source": "Pakistan Crime",
-      "added": 35,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "HTTP Error 503: Service Unavailable"
     }
   ]
 }
