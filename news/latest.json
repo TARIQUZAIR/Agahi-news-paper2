@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T22:21:28.499316+00:00",
-  "count": 33,
+  "generated_at": "2026-12-22T05:23:10.739166+00:00",
+  "count": 29,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -12,16 +12,35 @@
     "Strange": 2
   },
   "shortages": {
-    "Strange": 2
+    "Sports": 5,
+    "Strange": 1
   },
   "items": [
+    {
+      "title": "لاہور میں ٹریکٹر ٹرالی نے موٹرسائیکل سوار کی جان لے لی",
+      "link": "https://www.express.pk/story/2850604/a-tractor-trolley-claimed-the-life-of-a-motorcyclist-in-lahore-2850604",
+      "description": "جاں بحق ہونے والے نوجوان کی شناخت محمد انس ولد امین کے نام سے ہوئی ہے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 22 Dec 26 02:56:21 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، مختلف ٹریفک حادثات میں 2 افراد جاں بحق، ایک زخمی",
+      "link": "https://www.express.pk/story/2850602/karachi-2-people-killed-one-injured-in-various-traffic-accidents-2850602",
+      "description": "دونوں جاں بحق افراد کی شناخت نہیں ہو سکی",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 22 Dec 26 02:18:33 +0500",
+      "photo": ""
+    },
     {
       "title": "طلبہ ریاضی میں کمزور، اوسط کارکردگی صرف 38 فیصد",
       "link": "https://www.express.pk/story/2850592/students-weak-in-mathematics-average-performance-only-38-percent-2850592",
       "description": "پاکستان میں طلبہ کو ریاضی کے تصورات کو عملی طور پر سمجھنے کے مواقع محدود ملتے ہیں",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Mon, 21 Dec 26 22:06:50 +0500",
+      "date": "Mon, 21 Dec 26 17:06:50 +0000",
       "photo": ""
     },
     {
@@ -43,67 +62,49 @@
       "photo": ""
     },
     {
-      "title": "افغانستان سے پوری دنیا میں پھیلتا داعش خراسان کا خطرہ",
-      "link": "https://www.express.pk/story/2850576/afghanistan-se-poori-duniya-mein-phailta-daesh-khorasan-ka-khatra-2850576",
-      "description": "پاکستان عالمی دہشت گردی کے خلاف فیصلہ کُن جنگ لڑ رہا ہے، عالمی برادری کو بھی مصلحتوں سے بالاتر ہوکر پاکستان کا ساتھ دینا چاہیے",
-      "source": "Express Urdu",
+      "title": "پاکستان کا انڈیا پر ریکوڈک حملے کی پشت پناہی کرنے کا الزام: پاکستان کو درپیش سکیورٹی چیلنجز اس کی دیرینہ پالیسیوں کا نتیجہ ہیں، انڈیا کا ردعمل",
+      "link": "https://www.bbc.com/urdu/articles/c6z00757810lo?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستانی حکام نے الزام عائد کیا ہے کہ دسمبر کے آغاز میں بلوچستان میں واقع ریکوڈک مائننگ منصوبے پر حملہ درحقیقت انڈیا کی جانب سے ’سرحد پار دہشت گردی‘ کی ایک کارروائی تھی، جسے افغانستان سے چلایا جا رہا تھا۔ دوسری جانب انڈیا نے اس الزام کے ردعمل میں دعویٰ کیا ہے کہ پاکستان کو جن سکیورٹی چیلنجز کا سامنا ہے، وہ بڑی حد تک اس کی اپنی دیرینہ پالیسیوں کا براہِ راست نتیجہ ہیں۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Mon, 21 Dec 26 19:59:13 +0500",
-      "photo": ""
+      "date": "Mon, 21 Dec 2026 20:40:10 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56dd/live/efbdee50-fd7c-11f1-bba7-8df62552dfa9.jpg"
     },
     {
-      "title": "رانا فضل الرحمٰن محمود ایڈووکیٹ",
-      "link": "https://www.express.pk/story/2850570/rana-fazal-ur-rehman-mehmood-advocate-2850570",
-      "description": "عزم و استقامت، نظریۂ پاکستان سے وابستگی اور مسلم لیگ کی جدوجہد کا ایک درخشاں نام",
-      "source": "Express Urdu",
+      "title": "ریکوڈک پر حملے کے بعد بیرک کا ’فورس میژور‘ نوٹس: کیا پاکستان کے لیے ’گیم چینجر‘ سمجھا جانے والا منصوبہ خطرے میں پڑ گیا ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/cqz0kz3412kmo?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستان کے صوبے بلوچستان میں ریکوڈک کان کُنی منصوبے پر عسکریت پسندوں کے حملے کے بعد اس کے آپریٹر بیرک ریکوڈک ہولڈنگز لمیٹڈ نے غیر معمولی حالات کے باعث معاہداتی ذمہ داریوں کی معطلی (فورس میژور) کا نوٹس جاری کر دیا ہے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Mon, 21 Dec 26 19:24:03 +0500",
-      "photo": ""
+      "date": "Mon, 21 Dec 2026 11:40:32 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0f92/live/42ce6ce0-fd33-11f1-bbf3-2f61110603a9.jpg"
     },
     {
-      "title": "پاکستان قرض دار ممالک کے پلیٹ فارم کو ترقی پذیر ملکوں درمیان تعاون کیلیے تیار ہے، وزیر خزانہ",
-      "link": "https://www.express.pk/story/2850562/pakistan-ready-to-join-debtor-countries-platform-for-cooperation-among-developing-countries-says-finance-minister-2850562",
-      "description": "پلیٹ فارم کی طویل مدتی فعالیت کے لیے ایک مختصر اور مستقل سیکرٹریٹ کے قیام کی اہمیت بھی بیان کی، محمد اورنگزیب",
-      "source": "Express Urdu",
+      "title": "پسنی میں کوسٹ گارڈز پر حملے کے دوران ’مسجد کی چھت سے حملہ آوروں کو روکنے‘ والے حافظ مشتاق کون تھے؟",
+      "link": "https://www.bbc.com/urdu/articles/c50mmnzd8v2mo?at_medium=RSS&at_campaign=rss",
+      "description": "وزیر اعلیٰ بلوچستان میر سرفراز بگٹی کے مطابق حملے کے وقت وہ مسجد میں قرآن کی تلاوت کر رہے تھے، لیکن دھماکے کے فوراً بعد مسجد کی چھت پر پہنچے اور حملہ آوروں کا مقابلہ کرتے ہوئے مارے گئے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Mon, 21 Dec 26 13:13:34 +0000",
-      "photo": ""
+      "date": "Sun, 20 Dec 2026 11:55:26 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8432/live/fc181b80-fc69-11f1-833b-81c7d06cc3f7.jpg"
     },
     {
-      "title": "ملتانی چونسہ آم کے ہر دانے پر شناخت کیلیے کیو آر کوڈز لگانے کا نظام تیار",
-      "link": "https://www.express.pk/story/2850560/a-system-has-been-developed-to-place-qr-codes-on-each-mango-for-identification-2850560",
-      "description": "پاکستان کا مشہور چونسہ آم عالمی سطح پر جغرافیائی شناخت حاصل کرنے کی جانب بڑھ رہا ہے",
-      "source": "Express Urdu",
+      "title": "’خادم! آج رات‘: پاکستانی جنرل کی ڈھاکہ کو ’ملیامیٹ‘ کرنے کی دھمکی اور ’کانپتے ہاتھوں‘ سے ہتھیار ڈالنے کی دستاویز پر دستخط تک",
+      "link": "https://www.bbc.com/urdu/articles/c3vg2x5jwj17o?at_medium=RSS&at_campaign=rss",
+      "description": "16 دسمبر 1971 کو جنرل نیازی نے ڈھاکہ میں ہتھیار ڈالے، لیکن اس سے پہلے مشرقی پاکستان میں کیا کچھ ہو رہا تھا؟ پاکستانی فوجی افسروں کی یادداشتوں کی روشنی میں سیاسی بحران، فوجی قیادت کے اختلافات اور آپریشن سرچ لائٹ کی کہانی۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Mon, 21 Dec 26 17:43:10 +0500",
-      "photo": ""
+      "date": "Wed, 16 Dec 2026 06:29:41 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6311/live/5142fed0-f860-11f1-9530-a1ac7bb3bb16.jpg"
     },
     {
-      "title": "قصور میں فضائی آلودگی کی شرح لاہور، کراچی سے بھی تجاوز کر گئی",
-      "link": "https://www.express.pk/story/2850558/air-pollution-levels-in-kasur-have-surpassed-even-those-in-lahore-and-karachi-2850558",
-      "description": "لاہور میں بھی فضائی آلودگی مسلسل سات روز غیر صحت مند یا اس سے بدتر سطح پر رہی",
-      "source": "Express Urdu",
+      "title": "بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟",
+      "link": "https://www.bbc.com/urdu/watch/cxyvdv7r1083o?at_medium=RSS&at_campaign=rss",
+      "description": "ریکوڈک کے واقعے نے ایک بار پھر یہ سوال کھڑا کر دیا ہے کہ کیا سکیورٹی کے خطرات پاکستان کی اہم معدنیات نکالنے کے لیے بین الاقوامی سرمایہ کاری حاصل کرنے کی کوششوں میں بڑی رکاوٹ بن سکتے ہیں؟ خاص طور پر ایسے وقت میں جب ملک کے وسیع معدنی ذخائر عالمی سرمایہ کاروں کی توجہ کا مرکز بنے ہوئے ہیں۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Mon, 21 Dec 26 17:35:47 +0500",
-      "photo": ""
-    },
-    {
-      "title": "کالعدم بی ایل اے کا بانی رکن اور کمانڈر میڈیا کے سامنے پیش، سنسنی خیز انکشافات",
-      "link": "https://www.express.pk/story/2850557/founding-member-and-commander-of-the-banned-bla-appears-before-the-media-makes-sensational-revelations-2850557",
-      "description": "ایک روز بچیوں نے بیٹھ کر مجھ سے سوال کیا آخر ہمیں کس بات کی سزا مل رہی ہے؟ پھر میں نے پاکستان آنے کا فیصلہ کیا",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Mon, 21 Dec 26 17:33:34 +0500",
-      "photo": ""
-    },
-    {
-      "title": "سینیٹ کمیٹی نے خیبرپختونخوا میں کم عمری کی شادی کی روک تھام کا بل منظور کرلیا",
-      "link": "https://www.express.pk/story/2850556/the-senate-committee-has-approved-a-bill-to-prevent-child-marriage-in-khyber-pakhtunkhwa-2850556",
-      "description": "شادی کی عمر 18 سال مقرر، نکاح سے قبل فریقین کے شناختی کارڈ دیکھنا نکاح خواں پر لازم، کم عمری کی شادی کرانے والوں کو دوسال قید کی تجویز",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Mon, 21 Dec 26 12:18:25 +0000",
-      "photo": ""
+      "date": "Sat, 19 Dec 2026 10:09:13 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4fc8/live/27b85740-fb94-11f1-a1d8-b3d45388d01f.jpg"
     },
     {
       "title": "معاشی ترقی اور ٹیکس سسٹم",
@@ -115,13 +116,22 @@
       "photo": ""
     },
     {
-      "title": "پنجاب میں گنے کی قیمت کا تنازع شدت اختیار کرگیا، کسانوں کا حکومت کو الٹی میٹم",
-      "link": "https://www.express.pk/story/2850564/sugarcane-price-dispute-intensifies-in-punjab-farmers-issue-ultimatum-to-government-2850564",
-      "description": "گنے کی فی من قیمت 425 قبول نہیں بلکہ گنے کی قیمت 400 روپے من کی جائے، ملز مالکان",
-      "source": "Express Urdu",
+      "title": "’صرف 1800 ڈالر اور ایک لیپ ٹاپ سے فلم بنائی جسے ایک ارب سے زیادہ بار دیکھا گیا‘: اے آئی سے فلمیں بنانے والے پاکستانی نوجوان کی کہانی",
+      "link": "https://www.bbc.com/urdu/articles/cwm22nq68dzyo?at_medium=RSS&at_campaign=rss",
+      "description": "زاہد اقبال کا دعویٰ ہے کہ حال ہی میں انھوں نے ہالی وڈ طرز کی ایک ایسی فلم بنائی ہے جسے دنیا بھر میں پذیرائی ملی اور یوٹیوب پر اسے ایک ارب سے زیادہ بار دیکھا جا چکا ہے۔ ان کے مطابق اس فلم کی تیاری پر صرف 1800 امریکی ڈالر خرچ ہوئے اور اسے مکمل کرنے میں ایک ہفتہ لگا۔",
+      "source": "BBC Urdu",
       "cat": "Economy",
-      "date": "Mon, 21 Dec 26 13:26:19 +0000",
-      "photo": ""
+      "date": "Tue, 22 Dec 2026 03:05:31 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dd1f/live/9e641080-fdb2-11f1-be4f-9f71e6ccfbe5.jpg"
+    },
+    {
+      "title": "قصور سرحد پر پاکستانی شہری کی ہلاکت کا تنازع اور انڈین بی ایس ایف کا بیان: ’تین دن بعد پاکستان رینجرز نے تسلیم کیا کہ ہلاک ہونے والا شخص پاکستانی تھا‘",
+      "link": "https://www.bbc.com/urdu/articles/cmlyy9l75zx0o?at_medium=RSS&at_campaign=rss",
+      "description": "انڈین بارڈر سکیورٹی فورس کا دعویٰ ہے کہ قصور سرحد پر ہلاک ہونے والے پاکستانی شہری کی لاش پاکستان رینجرز کے حوالے کر دی گئی ہے۔ بی ایس ایف نے مبینہ طور پر برآمد ہونے والے سامان کی تصاویر بھی جاری کی ہیں۔",
+      "source": "BBC Urdu",
+      "cat": "Economy",
+      "date": "Tue, 22 Dec 2026 03:14:02 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9dae/live/48d75180-fdb3-11f1-be4f-9f71e6ccfbe5.jpg"
     },
     {
       "title": "اوکاڑہ کی سدرہ قاسم اور ’ایٹمز‘: 25 ہزار کی گرانٹ سے امریکہ میں کروڑوں ڈالر کے برانڈ تک کا سفر",
@@ -133,40 +143,40 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/307f/live/88650dc0-fad8-11f1-9a3b-5d1eca5dc5f4.jpg"
     },
     {
-      "title": "Pakistan, Oman agree to deepen economic, security ties, discuss US-Iran conflict - Arab News PK",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQkxUZmZ4ZGotUnlpVFFvWUFtakxmWWNCRkd4ZkhqazJaNmZiX1ZJQ1Z5SnV2M08wQmF3ZkJXWS05dl81V0QyMDJCOHY0bjFRQW9fbGNjSXkyVzdqYU8tSzhtZmd4R01oN094Tmc5c2lLYWtYRTc5Q2J3VmROZDVjS1Vnem1KemhrVkhCZHRYMDNPZkhHcVFXVzFQaW81TGZMR2dySjd6QjYxRGdieFI1QmltR2Q2NzFpN0E?oc=5",
-      "description": "Pakistan, Oman agree to deepen economic, security ties, discuss US-Iran conflict Arab News PK",
+      "title": "Pakistan extends austerity measures amid economic fallout from US-Iran conflict - Arab News PK",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRWlDRUtGYk5MbEltR05XU1IyeTlIQzQtTTRYcEVGdmdWZlZleTFhRDBkSDFXMGtlLWd2Z1BQVFJYME9BVUdHUDRZMUlCRERvSUgxejFBQ1laNjNpcW1ISjk2bEsyMHhVclB6aDN1czV1UW0wSG94ZkR4UXEwZ3U0eEdfTlpTeENIVzI2eXVlVVRUUUVwVU5WTEtjNmtzTF8zVk40am91MHAzQzBmMWhlZ3QwU2tGMW15MjN4Sg?oc=5",
+      "description": "Pakistan extends austerity measures amid economic fallout from US-Iran conflict Arab News PK",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Mon, 21 Dec 2026 15:28:04 GMT",
+      "date": "Tue, 22 Dec 2026 05:09:03 GMT",
       "photo": ""
     },
     {
-      "title": "Pakistan’s self-inflicted economic crisis - Business Recorder",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNUpQbkZsN0xEbDRnTEphTmJmYU9TeE56Q1Jnc28tRzBoZkFXVGpTU1hyUnU2U0hBTmloXy1BYXBLQnVRYlVFeTRDOEJaeW4tUFp2bVVJNDh5Vm1HY21PWEtzTVNWLTBIeFEtenZ2a3NBa2NONTBoX0t0OGNuTE5XTWdOZHRsaTg?oc=5",
-      "description": "Pakistan’s self-inflicted economic crisis Business Recorder",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Mon, 21 Dec 2026 21:20:39 GMT",
-      "photo": ""
-    },
-    {
-      "title": "لاہور؛ کمسن بچی کو کچل کر فرار ہونے والا ہیوی ٹینک ڈرائیور گرفتار",
-      "link": "https://www.express.pk/story/2850566/lahore-driver-of-heavy-tank-arrested-after-running-over-and-killing-a-young-girl-then-fleeing-the-scene-2850566",
-      "description": "بچی اپنی والدہ کے ہمراہ خریداری کے لیے جمو اسٹاپ گول چکر آئی ہوئی تھی کہ ہیوی ٹینک گاڑی کی زد میں آکر جاں بحق ہوگئی",
+      "title": "لاہور؛ کمسن دیور کے ساتھ ہاسٹل میں چوری کرنے والی خاتون گرفتار",
+      "link": "https://www.express.pk/story/2850606/lahore-woman-arrested-for-stealing-from-hostel-with-underage-brother-in-law-2850606",
+      "description": "سی سی ٹی وی فوٹیج کی مدد سے ملزمہ کو شناخت اور ٹریس کیا گیا، پولیس",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Mon, 21 Dec 26 18:38:10 +0500",
+      "date": "Mon, 21 Dec 26 23:29:46 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی میں سیکیورٹی گارڈ کی فائرنگ سے رکشہ ڈرائیور جاں بحق",
-      "link": "https://www.express.pk/story/2850565/rickshaw-driver-killed-by-a-guards-gunfire-in-karachi-2850565",
-      "description": "گلشن اقبال کے ڈی اے مارکیٹ بلاک تھری میں ہوٹل پر تعینات گارڈ نے رکشہ کھڑا کرنے پر فائرنگ کی، ملزم فرار",
+      "title": "کراچی، نارتھ ناظم آباد میں پولیس مقابلہ، زخمی سمیت 2 ڈاکو گرفتار",
+      "link": "https://www.express.pk/story/2850603/police-encounter-in-north-nazimabad-karachi-2-robbers-arrested-including-one-who-was-wounded-2850603",
+      "description": "گرفتار ملزمان کے قبضے سے اسلحہ، موبائل فون، نقد رقم اور موٹرسائیکل برآمد",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Mon, 21 Dec 26 18:28:02 +0500",
+      "date": "Tue, 22 Dec 26 02:23:30 +0500",
       "photo": ""
+    },
+    {
+      "title": "’دروازہ کھولا تو سامنے نقاب پوش مسلح افراد تھے‘: ایران میں قتل ہونے والے پاکستانی شہری کون تھے؟",
+      "link": "https://www.bbc.com/urdu/articles/cr0qqzzp9wqjo?at_medium=RSS&at_campaign=rss",
+      "description": "ایران کی وزارت خارجہ نے کہا ہے کہ ’سکیورٹی اداروں نے واقعے کی تحقیقات، حملے میں ملوث افراد کی شناخت کے لیے تمام ضروری اقدامات کیے ہیں۔‘ لیکن یہ واقعہ کیسے پیش آیا اور ایران میں یہ پاکستانی شہری کیا کام کرتے تھے؟",
+      "source": "BBC Urdu",
+      "cat": "Crime",
+      "date": "Tue, 22 Dec 2026 04:56:21 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/446a/live/cb118990-fdb8-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "title": "کراچی میں دو کمسن بہن بھائیوں کا قتل: ماں پر ’دوسری شادی‘ کے لیے بچوں کو گلا گھونٹ کر مارنے کا الزام",
@@ -187,93 +197,66 @@
       "photo": ""
     },
     {
-      "title": "Punjab records 47pc decline in incidents of various crimes - Business Recorder",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tVThUX0hsSW04RXRNazFXQVJ5RUctZlhwa2hmdGxxeEdNUTVTby1xWW1MQ1owanItNDVGclNBX3c0LWg5RDM0SnhqZzBoN1Nx0gFWQVVfeXFMTTgxdWQ2YTRJejk4NHB5YkNiWnZmMGk3U0xXMTdtNHNuU0xGYm4zVElwdFlhWUJJOGNVci1RM2drbkpIa21xTWU3cDJpYnVXUlJxSGE2cUE?oc=5",
-      "description": "Punjab records 47pc decline in incidents of various crimes Business Recorder",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Sun, 20 Dec 2026 22:12:09 GMT",
-      "photo": ""
-    },
-    {
-      "title": "پاکستان کے مشہور اور معروف ٹیپ بال کرکٹر تیمور مرزا کی والدہ انتقال کر گئیں",
-      "link": "https://www.express.pk/story/2850567/the-mother-of-taimoor-mirza-a-famous-and-well-known-tape-ball-cricketer-from-pakistan-has-passed-away-2850567",
-      "description": "37 سالہ مرزا محمد تیمور اپنی جارحانہ بیٹنگ اور چوکوں چھکوں کی وجہ سے دنیا بھر میں معروف ہیں",
-      "source": "Express Urdu",
-      "cat": "Sports",
-      "date": "Mon, 21 Dec 26 18:53:32 +0500",
-      "photo": ""
-    },
-    {
-      "title": "Pakistan turns to sports science for Olympic push - The Express Tribune",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRzFaaDRKRFFkV0JJLXVZX0RxbTkzRlIzcENjZ1lSQkcycy1xWFJhZTljcWFlZzd3VnJKYzdSbjNTQ29jaEZGNlVwQVA0TnVTMTZMclFfMmVjVTFXR05wZVJpQkZFQUJVRzNOZzQxRVhnbnhrOFZXVGMwcWs1Ml9qTWdCTDRZdGc4eHNtYXplb9IBlwFBVV95cUxNMmNUQkR5U2NidHozNXVERFVSQUtvbXd3ekszdGR5b29WMW01YXA3bXVSa2lDa2tsR2tCaHVMQ0hKVHB0LVozaVpYVFZiajJQSXpOVE5zTlVKRzNoX3RxUS1uQnJ4c0tDbDA3b3NZS1NSd3NUSWEtT2JpY2xCTWlhRV9MaktaY1J5TTgxQXlqYnZTeXZuMllv?oc=5",
-      "description": "Pakistan turns to sports science for Olympic push The Express Tribune",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Mon, 21 Dec 2026 13:08:39 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Pakistan players start (indirect) campaign against pay disparity in PSL - Revsportz",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2J3WTdSTS1ZVFlKUi01QUM0bUQ1bHk5eTBFWkVhM3FkanZjR1d0ZUt0cS1jc0ZIU3RHc2VlRmJ6VjJiVE5JekFaa3pPazZxZWE3aFF4Rk9oTE1COVA5U1V1NnZ3UG1aQXJnLXMyMDFKSlZYZ2U2QnFaLXpwb0hxcHU4RVkzTmwxMTdGV0NVTzlrOXA4dmfSAZ4BQVVfeXFMTlZBcTNYc2Z5VW5WQmFlR1VBT1kwOGF0MlVIZmYtcEt1a1Y1SmtTN3RHY1BTMlVtZHJRbGRXUWNfeTNRYm9FcFJDQ1l2cDZ2NTRXTGxfdlQtQzJBeWl4aXRaNWFYWnlGVzZjY2drU3dWVDBfS0lsUS1jSkZOVkhySjVMeW82Qlpyc3lYeHg3ZFhCVEdJS3JpWGd3V05MQ1E?oc=5",
-      "description": "Pakistan players start (indirect) campaign against pay disparity in PSL Revsportz",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Mon, 21 Dec 2026 09:43:28 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Pakistan players questioning PSL pay disparity: Multan Sultans coach Tim Paine - India Today",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa1lGRGEwMUQ5NmtpM1F6NEl1Wmp0S0YwRmk2bWFlakc0bldDeVMtZlZmUElMeUJuRTBlU1NmeGFoVG5jeUpTQjlYS1NqMTNKVkpPQ2NST3VuYWlNMW55WElhREhSUV9vcVhhYlVRbzVidFplYWl6QXZhZVllWjQ3NjJVVDNhdzAxQ3lvbWwxV1FwT01TSjc5Ny1sanE0NDlKX0RzQVUzUXdRY0Q5NDdXd0V1bkhjeGJDRzlNNll4QXJ3dUNMRDlSSHhHY0lXcmfSAdQBQVVfeXFMTXREMGFOOXItcmFHUzZEZXl2Rl81bndETW9HSS1XRVMwSzhBU3dtQ2hQeUNWNGw0SDl3RnRkdW1xZ2ZobDNGNGpkVkE0YXUzODlVNVpTV013Q3ZyME1mbXl2OGRuRUc2QTJ6Y2JWb3BFZlIzdU04RkRRU2cwV0g2eUZmUEZ0N0t5VF9xN2lUb2NmaEhkSlBKRzBtWHlacGN1c3lDbXVsVDdJRVlnRk9jMzhvQUZUUXhMQkN4QkRUeE1DTFBCOUFBbExISUh4aEJCV1ZtZ0s?oc=5",
-      "description": "Pakistan players questioning PSL pay disparity: Multan Sultans coach Tim Paine India Today",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Mon, 21 Dec 2026 01:49:46 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Mohsin Naqvi, Pakistan Board Chief, Speechless As Reporter Confronts Him Over Fresh Trophy Row - NDTV Sports",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLXlwczFPTWlYNTFxNHAzRkc1WVdPbzUzYXVIcy1QZ3h1eXcxUVNnbVJHRjJhQzdYaUlyNEc4QkJ1WG1jVjBQVjlVcXFYTkZic2ZIVWE4N004SmhNNGhsYUk3ZlZoS1JrYkp2VkZQVVNWQmh4a3c3YWE5R2FzUjBUNjFidDIzVkI2TllHbFA3NnFXSzRGWnB3bnFxZkI2ekh5V1VHR1FRUS1NUVlaVFpaNkhzWExKamJGWTJYcXZ3LXh0VXUySmw3TkFRNm1sZmYyVmUw?oc=5",
-      "description": "Mohsin Naqvi, Pakistan Board Chief, Speechless As Reporter Confronts Him Over Fresh Trophy Row NDTV Sports",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Mon, 21 Dec 2026 02:08:01 GMT",
-      "photo": ""
-    },
-    {
-      "title": "اسٹیٹس کو سیاست کے لیے تباہ کن",
-      "link": "https://www.express.pk/story/2850588/status-quo-siyasat-ke-liye-tabah-kun-2850588",
-      "description": "سیاست ،جمہوریت،آئین اور قانون کی بہتری کا نظام اصلاحات کی بنیاد پر آگے بڑھتا ہے",
+      "title": "مصر میں فرعون رامسیس دوم کے بیٹے کا قدیم مدفن دریافت",
+      "link": "https://www.express.pk/story/2850614/archaeologists-in-egypt-discover-a-burial-shaft-linked-to-son-of-king-ramses-ii-2850614",
+      "description": "تدفینی شافٹ تقریباً 11 میٹر گہرا ہے اور اس کے بعض حصوں تک پہنچنے کے لیے تنگ راستوں سے گزرنا پڑا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 21 Dec 26 21:07:10 +0500",
+      "date": "Tue, 22 Dec 26 05:19:24 +0500",
       "photo": ""
     },
     {
-      "title": "واحد ریلیف بھی ختم",
-      "link": "https://www.express.pk/story/2850585/wahid-relief-bhi-khatam-2850585",
-      "description": "مسلم لیگ (ن) کی حکومت فروری 2024ء میں اتحادی جماعتوں کے تعاون سے بنی تھی اور جنوری میں اس کے اقتدار کو چار سال سے زیادہ ہو جائیں گے۔",
+      "title": "امریکا نے کینیڈا کو 16 بلیک ہاک ہیلی کاپٹروں کی ممکنہ فروخت کی منظوری دے دی",
+      "link": "https://www.express.pk/story/2850612/us-approves-possible-sale-of-16-black-hawk-helicopters-to-canada-for-13-billion-2850612",
+      "description": "کینیڈا اپنی اسپیشل آپریشنز فورسز کی فضائی صلاحیتوں کو جدید بنانے کے لیے نئے ہیلی کاپٹروں کی تلاش میں تھا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 21 Dec 26 20:59:31 +0500",
+      "date": "Tue, 22 Dec 26 05:04:59 +0500",
       "photo": ""
     },
     {
-      "title": "تخلیق کار اور مصنوعی ذہانت!",
-      "link": "https://www.express.pk/story/2850583/takhleeq-kar-aur-masnooi-zehanat-2850583",
-      "description": "ایک امریکی کمپنی نے پینگرام (Pangram) کے نام سے اے آئی سے تیار کردہ تحریروں کی شناخت کرنے والا سافٹ ویئر متعارف کرایا ہے",
+      "title": "راولپنڈی؛ تاریخی گورڈن کالج کو سابق مشنری مالکان کے حوالے کرنے کا فیصلہ کالعدم",
+      "link": "https://www.express.pk/story/2850610/rawalpindi-decision-to-hand-over-historic-gordon-college-to-former-missionary-owners-declared-null-and-void-2850610",
+      "description": "عدالت نے مقدمہ از سر نو سماعت کے لیے ٹرائل کورٹ بھیجنے کا حکم دے دیا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 21 Dec 26 20:54:21 +0500",
+      "date": "Tue, 22 Dec 26 00:01:15 +0000",
       "photo": ""
     },
     {
-      "title": "چراغ کا جن، شتر بے مہار اور 2027 کی دہلیز",
-      "link": "https://www.express.pk/story/2850582/chiragh-ka-jin-shutar-be-mahar-aur-2027-ki-dehleez-2850582",
-      "description": "سائبر سیکیورٹی کے تجزیہ کاروں کے مطابق جدید اے آئی ایجنٹس نے سائبر جرائم کی تکنیکی رکاوٹوں کو تقریباً ختم کر دیا ہے",
+      "title": "جرسی کو پہلی بار ون ڈے انٹرنیشنل کا درجہ حاصل، ورلڈکپ پر نظریں جما لیں",
+      "link": "https://www.express.pk/story/2850609/jersey-get-odi-status-move-closer-to-world-cup-2850609",
+      "description": "جرسی کو بڑی ایسوسی ایٹ کرکٹ ٹیموں کے خلاف کھیلنے اور آئی سی سی سے اضافی فنڈنگ حاصل کرنے کا موقع ملے گا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 21 Dec 26 20:49:02 +0500",
+      "date": "Tue, 22 Dec 26 04:58:26 +0500",
+      "photo": ""
+    },
+    {
+      "title": "ٹرمپ سے ملاقات میں ایران سب سے اہم معاملہ ہوگا، اسرائیلی وزیراعظم کا اعلان",
+      "link": "https://www.express.pk/story/2850607/iran-to-top-agenda-as-israeli-pm-eisenkot-meets-trump-in-florida-2850607",
+      "description": "گادی آئزن کوٹ کا یہ بیان ایسے وقت میں سامنے آیا ہے جب ایران اور امریکا کے درمیان کشیدگی برقرار ہے",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Tue, 22 Dec 26 04:45:28 +0500",
+      "photo": ""
+    },
+    {
+      "title": "ایرانی پاسدارانِ انقلاب کا کویت پر میزائل اور ڈرون حملہ، امریکی پیٹریاٹ سسٹم کو نشانہ بنانے کا دعویٰ",
+      "link": "https://www.express.pk/story/2850605/iran-says-it-targeted-us-patriot-missile-defence-system-at-kuwait-airbase-2850605",
+      "description": "ملک کے فضائی دفاعی نظام دشمن کے میزائل اور ڈرون خطرات کا جواب دے رہے ہیں، کویتی فوج",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Mon, 21 Dec 26 23:27:54 +0000",
+      "photo": ""
+    },
+    {
+      "title": "سعودی وزیر دفاع کا اطالوی فضائیہ کے کمانڈ ہیڈ کوارٹرز کا دورہ، فوجی تعاون بڑھانے پر تبادلہ خیال",
+      "link": "https://www.express.pk/story/2850599/saudi-defense-minister-visits-italian-air-force-command-headquarters-discusses-enhancing-military-cooperation-2850599",
+      "description": "اطالوی وزیر دفاع گائیڈو کروسیٹو نے ان کا باضابطہ استقبال کیا",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Tue, 22 Dec 26 01:50:48 +0500",
       "photo": ""
     },
     {
@@ -286,30 +269,12 @@
       "photo": ""
     },
     {
-      "title": "مسئلہ آزادی نہیں ڈی کالونائزیشن ہے",
-      "link": "https://www.express.pk/story/2850586/masla-azadi-nahi-decolonization-hai-2850586",
-      "description": "فلسطینی مزاحمت اور صیہونیت پر جن گنے چنے اسکالرز کو اتھارٹی مانا جاتا ہے ان میں اسرائیلی مورخ و مدرس ایلان پاپے سرِ فہرست ہیں۔",
+      "title": "ریکوڈک حملہ، پاکستان کی چین کو اضافی سیکیورٹی کی یقین دہانی",
+      "link": "https://www.express.pk/story/2850597/reko-diq-attack-pakistan-assures-china-of-additional-security-2850597",
+      "description": "چین سیاہ ڈک تانبے کی کان کے منصوبے میں بھی بدستور دلچسپی رکھتا ہے، احسن اقبال",
       "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Mon, 21 Dec 26 21:02:03 +0500",
-      "photo": ""
-    },
-    {
-      "title": "ایرانی فوج کا ایک ہی روز میں دوسرا امریکی ڈرون مار گرانے کا دعویٰ",
-      "link": "https://www.express.pk/story/2850572/iran-army-shoots-down-second-us-drone-2850572",
-      "description": "امریکی ساختہ ایم کیو ون ڈرون کو گزشتہ چند گھنٹوں کے دوران آبنائے ہرمز کے مشرق میں فضائی حدود کے اندر نشانہ بنایا گیا",
-      "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Mon, 21 Dec 26 14:42:28 +0000",
-      "photo": ""
-    },
-    {
-      "title": "سکیش چندر شیکھر نے جیکولین کو دھوکا کیسے دیا؟ تفصیلات سامنے آگئیں",
-      "link": "https://www.express.pk/story/2850553/how-did-sukesh-chandrashekhar-deceive-jacqueline-details-have-emerged-2850553",
-      "description": "دستاویزی ڈاکومینٹری میں جیکولین فرنانڈس کو ملنے والے کروڑوں روپے کے تحائف کی تفصیلات بھی شامل ہیں",
-      "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Mon, 21 Dec 26 16:36:50 +0500",
+      "cat": "Strange",
+      "date": "Mon, 21 Dec 26 19:46:12 +0000",
       "photo": ""
     }
   ],
@@ -352,8 +317,9 @@
     },
     {
       "source": "Sports Pakistan",
-      "added": 33,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Pakistan Economy",
