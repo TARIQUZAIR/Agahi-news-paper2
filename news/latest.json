@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T20:39:43.124128+00:00",
-  "count": 34,
+  "generated_at": "2026-12-23T00:58:47.104046+00:00",
+  "count": 35,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,10 +11,62 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {
-    "Strange": 1
-  },
+  "shortages": {},
   "items": [
+    {
+      "title": "ہر 10 میں سے 8 پاکستانی غیر رسمی شعبوں سے روزگار کمانے لگے",
+      "link": "https://www.express.pk/story/2850736/8-out-of-every-10-pakistanis-have-begun-earning-their-livelihood-from-the-informal-sector-2850736",
+      "description": "ڈیجیٹل پلیٹ فارمز آمدن کے نئے ذرائع بن گئے، ساڑھے 23 لاکھ افراد ان شعبوں سے وابستہ",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 22 Dec 26 16:48:27 +0000",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، تجاوزات آپریشن کے دوران پی اے اور ڈرائیور کو نشانہ بنانے والوں کے خلاف مقدمہ درج",
+      "link": "https://www.express.pk/story/2850735/karachi-case-registered-against-those-who-targeted-pa-and-driver-during-encroachment-operation-2850735",
+      "description": "ڈپٹی کمشنر کورنگی کے نائب قاصد کی مدعیت میں مقدمہ درج کیا گیا",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 22 Dec 26 21:24:14 +0500",
+      "photo": ""
+    },
+    {
+      "title": "مستقبل کا تعین کہاں ہوگا؟",
+      "link": "https://www.express.pk/story/2850730/mustaqbil-ka-tayeun-kahan-hoga-2850730",
+      "description": "پاکستان نے اگر اپنے مستقبل کا خود تعین کرنا ہے تو اس کو بنیادی طور پر تین باتوں پر توجہ دینی ہوگی",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 22 Dec 26 20:47:08 +0500",
+      "photo": ""
+    },
+    {
+      "title": "پاکستان اور عمان، شراکت داری کا نیا عہد",
+      "link": "https://www.express.pk/story/2850728/pakistan-aur-oman-shiraakat-daari-ka-naya-ahd-2850728",
+      "description": "سفارتی مذاکرات کی کامیابی کا حقیقی پیمانہ ان کے نتیجے میں سامنے آنے والی عملی پیش رفت ہوتی ہے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 22 Dec 26 20:47:07 +0500",
+      "photo": ""
+    },
+    {
+      "title": "ریکوڈک ، حقائق اور دستاویزی ثبوت",
+      "link": "https://www.express.pk/story/2850727/reko-diq-haqaiq-aur-dastaveezi-saboot-2850727",
+      "description": "پاکستان دہشت گردی کے خلاف اپنی جنگ جیتنے کے عزم پر قائم ہے اور یہی عزم قومی بقا، معاشی استحکام اور روشن مستقبل کی ضمانت ہے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 22 Dec 26 20:44:08 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، کورنگی زمان ٹاؤن میں گھر کے اندر فائرنگ سے نوجوان جاں بحق",
+      "link": "https://www.express.pk/story/2850726/young-man-killed-in-a-shooting-inside-a-house-in-korangi-zaman-town-karachi-2850726",
+      "description": "واقعہ خود کو والد کے پستول سے کنپٹی پر گولی مار کر خودکشی کا معلوم ہوا ہے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Tue, 22 Dec 26 20:37:37 +0500",
+      "photo": ""
+    },
     {
       "title": "کراچی میں بجلی، پانی اور گیس بندش پر شہریوں کے مظاہرے",
       "link": "https://www.express.pk/story/2850716/public-protest-in-karachi-shortage-water-electric-and-gass-2850716",
@@ -31,51 +83,6 @@
       "source": "Express Urdu",
       "cat": "National",
       "date": "Tue, 22 Dec 26 15:39:05 +0500",
-      "photo": ""
-    },
-    {
-      "title": "بلوچستان کی ہوائیں چل پڑیں؛ کراچی میں بدھ کو درجہ حرارت 11 ڈگری تک پہنچنے کا امکان",
-      "link": "https://www.express.pk/story/2850698/temperatures-in-karachi-are-expected-to-reach-11-degrees-on-wednesday-2850698",
-      "description": "منگل کو درجہ حرارت دو ڈگری کمی سے 14 ڈگری ریکارڈ ہوا، جناح ٹرمینل پر 11.8 ڈگری ریکارڈ کیا گیا، شہر میں بدستور بلوچستان کی ہوائیں چلیں گی",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Tue, 22 Dec 26 14:09:38 +0500",
-      "photo": ""
-    },
-    {
-      "title": "سندھ کے علاوہ باقی ملک میں صوبے بنانے کے مؤقف کے حامی نہیں ہیں، چیئرمین پی ٹی آئی",
-      "link": "https://www.express.pk/story/2850691/pti-chairman-says-he-does-not-support-the-creation-of-new-provinces-anywhere-in-the-country-except-sindh-2850691",
-      "description": "پیپلز پارٹی نے ہی ہماری حکومت ختم کی ہے اور خیبرپختونخوا میں قابض ہے، ان سے مذاکرات ہماری مجبوری ہے، بیرسٹر گوہر خان",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Tue, 22 Dec 26 07:55:06 +0000",
-      "photo": ""
-    },
-    {
-      "title": "مولانا فضل الرحمان کا گھر سیل کرنے اور ٹائٹل منسوخی کیخلاف کیس میں سی ڈی اے کو نوٹس جاری",
-      "link": "https://www.express.pk/story/2850689/notice-issued-to-cda-in-case-against-sealing-of-maulana-fazlur-rehmans-house-and-cancellation-of-title-2850689",
-      "description": "اسلام آباد ہائیکورٹ کے جسٹس اعظم خان نے انس محمود اور اسجد محمود کی سی ڈی اے کے خلاف درخواست پر سماعت کی",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Tue, 22 Dec 26 12:22:19 +0500",
-      "photo": ""
-    },
-    {
-      "title": "ریٹائرڈ خاتون کو پینشن اور واجبات کی عدم فراہمی پر پاکستان اسٹیل ملز سے جواب طلب",
-      "link": "https://www.express.pk/story/2850687/pakistan-steel-mills-asked-to-respond-over-non-payment-of-retired-womans-pension-and-dues-2850687",
-      "description": "عدالت نے واجبات کے لیے دائر پاکستان اسٹیل ملز کے ملازمین کی 6 درخواستوں کو ایک ساتھ لگانے کا حکم دے دیا",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Tue, 22 Dec 26 06:56:34 +0000",
-      "photo": ""
-    },
-    {
-      "title": "پاکستان جاپان کا تجارت، سرمایہ کاری میں اضافے کیلئے ادارہ جاتی روابط بڑھانے پر اتفاق",
-      "link": "https://www.express.pk/story/2850686/pakistan-japan-agree-to-enhance-institutional-ties-to-boost-trade-investment-2850686",
-      "description": "پاکستان جاپان اعلیٰ سطح اقتصادی پالیسی مذاکرات کا دسواں اجلاس 22 دسمبر کو ٹوکیو میں منعقد ہوا، وزارت اقتصادی امور",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Tue, 22 Dec 26 06:42:19 +0000",
       "photo": ""
     },
     {
@@ -97,13 +104,13 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8432/live/fc181b80-fc69-11f1-833b-81c7d06cc3f7.jpg"
     },
     {
-      "title": "بدامنی اور شورش، پاکستان اہم معدنیات کے منصوبوں کو کیسے آگے بڑھائے گا؟",
-      "link": "https://www.bbc.com/urdu/watch/cxyvdv7r1083o?at_medium=RSS&at_campaign=rss",
-      "description": "ریکوڈک کے واقعے نے ایک بار پھر یہ سوال کھڑا کر دیا ہے کہ کیا سکیورٹی کے خطرات پاکستان کی اہم معدنیات نکالنے کے لیے بین الاقوامی سرمایہ کاری حاصل کرنے کی کوششوں میں بڑی رکاوٹ بن سکتے ہیں؟ خاص طور پر ایسے وقت میں جب ملک کے وسیع معدنی ذخائر عالمی سرمایہ کاروں کی توجہ کا مرکز بنے ہوئے ہیں۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Sat, 19 Dec 2026 10:09:13 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4fc8/live/27b85740-fb94-11f1-a1d8-b3d45388d01f.jpg"
+      "title": "دنیا میں مہنگی ترین بجلی، ہرآئرش گھرانہ 45 سینٹ یونٹ بل دیتا ہے",
+      "link": "https://www.express.pk/story/2850737/most-expensive-electricity-in-the-world-every-irish-household-pays-45-cents-per-unit-2850737",
+      "description": "200 یونٹ کا بل 25 ہزار پاکستانی روپے، ذمے دار ڈیٹا سینٹر جو 23 فیصد بجلی کھا جاتے ہیں",
+      "source": "Express Urdu",
+      "cat": "Economy",
+      "date": "Tue, 22 Dec 26 22:07:40 +0500",
+      "photo": ""
     },
     {
       "title": "جماعت اسلامی کا پنجاب میں شوگر ملوں کے سامنے کسانوں کے ساتھ دھرنوں کا اعلان",
@@ -112,24 +119,6 @@
       "source": "Express Urdu",
       "cat": "Economy",
       "date": "Tue, 22 Dec 26 11:00:28 +0000",
-      "photo": ""
-    },
-    {
-      "title": "پاکستان اور عمان کے درمیان تجارت 4 ارب ڈالر تک بڑھانے کا عزم، 15 مفاہمتی یادداشتوں پر دستخط",
-      "link": "https://www.express.pk/story/2850693/commitment-to-increase-trade-between-pakistan-and-oman-to-4-billion-15-memorandums-of-understanding-mous-signed-2850693",
-      "description": "وزیراعظم کا مختلف شعبوں میں نمایاں خدمات انجام دینے والے بیرون ملک پاکستانیوں کو ایوارڈز دینے کا اعلان، اسحاق ڈار کو کمیٹی بنانے کی ہدایت",
-      "source": "Express Urdu",
-      "cat": "Economy",
-      "date": "Tue, 22 Dec 26 08:20:44 +0000",
-      "photo": ""
-    },
-    {
-      "title": "تھرپارکر میں بڑے آر او پلانٹس کی بحالی کے لیے 24 کروڑ روپے فراہم کرنے کا اعلان",
-      "link": "https://www.express.pk/story/2850684/rs240-million-announced-for-restoration-of-major-ro-plants-in-tharparkar-2850684",
-      "description": "وزیراعلیٰ سندھ کے زیر صدارت اجلاس میں مزید 300 پلانٹس کی دیکھ بھال کے لیے 7 کروڑ روپے منظور",
-      "source": "Express Urdu",
-      "cat": "Economy",
-      "date": "Tue, 22 Dec 26 11:24:25 +0500",
       "photo": ""
     },
     {
@@ -151,21 +140,21 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dd1f/live/9e641080-fdb2-11f1-be4f-9f71e6ccfbe5.jpg"
     },
     {
+      "title": "قصور سرحد پر پاکستانی شہری کی ہلاکت کا تنازع اور انڈین بی ایس ایف کا بیان: ’تین دن بعد پاکستان رینجرز نے تسلیم کیا کہ ہلاک ہونے والا شخص پاکستانی تھا‘",
+      "link": "https://www.bbc.com/urdu/articles/cmlyy9l75zx0o?at_medium=RSS&at_campaign=rss",
+      "description": "انڈین بارڈر سکیورٹی فورس کا دعویٰ ہے کہ قصور سرحد پر ہلاک ہونے والے پاکستانی شہری کی لاش پاکستان رینجرز کے حوالے کر دی گئی ہے۔ بی ایس ایف نے مبینہ طور پر برآمد ہونے والے سامان کی تصاویر بھی جاری کی ہیں۔",
+      "source": "BBC Urdu",
+      "cat": "Economy",
+      "date": "Tue, 22 Dec 2026 03:14:02 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9dae/live/48d75180-fdb3-11f1-be4f-9f71e6ccfbe5.jpg"
+    },
+    {
       "title": "کراچی میں سرکاری پلاٹ پر قبضہ چھڑوانے کیلیے آپریشن کے دوران مشتعل افراد کی ہنگامہ آرائی",
       "link": "https://www.express.pk/story/2850706/karachi-hangama-arrai-bufferzone-operation-2850706",
       "description": "مشتعل افراد نے ہنگامہ آرائی کرتے ہوئے پولیس اور انسداد تجاوزات کے عملے پر پتھراؤ کیا",
       "source": "Express Urdu",
       "cat": "Crime",
       "date": "Tue, 22 Dec 26 15:30:20 +0500",
-      "photo": ""
-    },
-    {
-      "title": "لاہور؛ کم عمر لڑکی سے شادی کی تقریب، دلہا گرفتار",
-      "link": "https://www.express.pk/story/2850685/lahore-groom-arrested-at-wedding-ceremony-for-marrying-underage-girl-2850685",
-      "description": "کمسن لڑکی کی شادی کروانے پر نکاح خواں قاری محمد بلال بھی مقدمہ میں شامل ہیں",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Tue, 22 Dec 26 06:34:38 +0000",
       "photo": ""
     },
     {
@@ -194,6 +183,15 @@
       "cat": "Crime",
       "date": "Mon, 21 Dec 2026 15:12:09 GMT",
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cf4f/live/61781430-fd4b-11f1-846a-eb263a05727a.jpg"
+    },
+    {
+      "title": "Punjab CM Maryam gives zero-crime rate target to police - Dawn",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDQjdNU0Y5TklTbWJhQ2xSNE5BOEdhUGlNR3ZNUEdmMWpXNGlNYVdoZUE1dTJHcnNrcThVX0RDZDl2X05zZnNObg?oc=5",
+      "description": "Punjab CM Maryam gives zero-crime rate target to police Dawn",
+      "source": "Pakistan Crime",
+      "cat": "Crime",
+      "date": "Mon, 21 Dec 2026 01:41:00 GMT",
+      "photo": ""
     },
     {
       "title": "پی ایس ایل اور آئی پی ایل کی ٹیموں کا ایک دوسرے پر طنز، معاملات ’اگنورڈ‘ اور ’فیکو‘ سپر لیگ تک پہنچ گئے",
@@ -241,6 +239,33 @@
       "photo": ""
     },
     {
+      "title": "کالا پانی کی کہانی (دوسری قسط)",
+      "link": "https://www.express.pk/story/2850734/kala-pani-ki-kahani-doosri-qist-2850734",
+      "description": "’’ہند کے جیل خانوں میں دیسی قیدیوں کو بڑی مشکل ہے، نہ کھانے اور پہننے کا بندوبست ہے اور نہ پیشاب پاخانے کا۔ رات کو ہر موسم میں مثل جانوروں کے بند کردیتے ہیں‘‘",
+      "source": "Express Urdu",
+      "cat": "World",
+      "date": "Tue, 22 Dec 26 21:02:35 +0500",
+      "photo": ""
+    },
+    {
+      "title": "عورت کو جینے دو",
+      "link": "https://www.express.pk/story/2850732/aurat-ko-jeene-do-2850732",
+      "description": "فرانس کے شہر لیون میں مسلمان خاتون وکیل ہیگر منصوری کے ساتھ پیش آنے والا واقعہ اسی بنیادی انسانی اور فکری مسئلے کو ہمارے سامنے لے آیا ہے",
+      "source": "Express Urdu",
+      "cat": "World",
+      "date": "Tue, 22 Dec 26 20:47:09 +0500",
+      "photo": ""
+    },
+    {
+      "title": "نئے صوبے سیاسی مصلحتوں کا کھیل",
+      "link": "https://www.express.pk/story/2850729/naye-subay-siyasi-maslihaton-ka-khail-2850729",
+      "description": "ہمارے وزیر داخلہ جناب محسن نقوی نئے صوبوں یا انتظامی یونٹس کے قیام کے لیے سیاسی اتفاقِ رائے پر زور دے رہے ہیں",
+      "source": "Express Urdu",
+      "cat": "World",
+      "date": "Tue, 22 Dec 26 20:47:08 +0500",
+      "photo": ""
+    },
+    {
       "title": "اسکاٹ لینڈ: ساحل پر ریت سے انسانی جبڑا برآمد، وائکنگ دور سے تعلق کا شبہ",
       "link": "https://www.express.pk/story/2850724/human-jawbone-on-scottish-beach-2850724",
       "description": "66 سالہ ریٹائرڈ ٹیچر نے یہ دریافت ساحل پر چہل قدمی کے دوران کی",
@@ -250,30 +275,12 @@
       "photo": ""
     },
     {
-      "title": "نئے صوبوں کا قیام آئینی طریقے سے ہونا چاہیے، ریفرنڈم کے ذریعے صوبے نہیں بن سکتے، محمد علی درانی",
-      "link": "https://www.express.pk/story/2850723/mohammad-ali-durrani-advise-new-province-2850723",
-      "description": "نئے صوبوں کا قیام آئین کے مطابق ہونا چاہیے، صوبے بنانے کے تین طریقے ہیں، سابق وفاقی وزیر",
+      "title": "پولیو ورکرز کی شہادتیں",
+      "link": "https://www.express.pk/story/2850731/polio-workers-ki-shahadatein-2850731",
+      "description": "جب عالمی ادارہ صحت نے پولیو کو خطرناک مرض قرار دیا اور پاکستان کو ان ممالک میں شامل کیا گیا تھا جن ممالک میں پولیو خطرناک مرض کی حیثیت اختیار کرگیا تھا",
       "source": "Express Urdu",
-      "cat": "World",
-      "date": "Tue, 22 Dec 26 14:16:52 +0000",
-      "photo": ""
-    },
-    {
-      "title": "سال 2026 مہنگائی کے اعتبار سے 2 سالوں سے زیادہ مشکل ثابت",
-      "link": "https://www.express.pk/story/2850722/2026-is-proving-to-be-more-difficult-than-the-preceding-two-years-in-terms-of-inflation-2850722",
-      "description": "وفاقی اداریہ شماریات نے اعداد و شمار جاری کردیے، 20 کلو آٹے کا تھیلا 2700 روپے سے بڑھ کر 3900 کا ہوگیا",
-      "source": "Express Urdu",
-      "cat": "World",
-      "date": "Tue, 22 Dec 26 14:03:15 +0000",
-      "photo": ""
-    },
-    {
-      "title": "عظیم فٹبالر میراڈونا کی موت کا معاملہ، ذاتی معالج کو 10 سال قید",
-      "link": "https://www.express.pk/story/2850721/maradonas-doctor-jailed-2850721",
-      "description": "میراڈونا 2020 میں 60 سال کی عمر میں دل کا دورہ پڑنے کے باعث انتقال کر گئے تھے",
-      "source": "Express Urdu",
-      "cat": "World",
-      "date": "Tue, 22 Dec 26 18:52:23 +0500",
+      "cat": "Middle East",
+      "date": "Tue, 22 Dec 26 20:47:09 +0500",
       "photo": ""
     },
     {
@@ -282,7 +289,7 @@
       "description": "ایران اس وقت اپنی بقا کی جنگ لڑ رہا ہے حالانکہ ہم نے ان کے خلاف براہ راست جنگ نہیں لڑرہے ہیں، امریکی صدر",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Tue, 22 Dec 26 20:24:06 +0500",
+      "date": "Tue, 22 Dec 26 15:24:06 +0000",
       "photo": ""
     },
     {
@@ -304,13 +311,13 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0076/live/ff26d390-fc94-11f1-8610-e764a7a3660d.jpg"
     },
     {
-      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-      "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "description": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-      "source": "BBC World",
-      "cat": "Middle East",
-      "date": "Tue, 22 Dec 2026 14:07:48 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg"
+      "title": "پانی نایاب مگر سالانہ بڑھتے واٹر بل",
+      "link": "https://www.express.pk/story/2850733/pani-nayab-magar-salana-barhtay-water-bills-2850733",
+      "description": "کراچی میں بدامنی، رہائشی مسائل، بنیادی سہولتوں کے فقدان، کراچی آنے والوں کی تعداد کم ہوئی ہے",
+      "source": "Express Urdu",
+      "cat": "Strange",
+      "date": "Tue, 22 Dec 26 21:02:22 +0500",
+      "photo": ""
     },
     {
       "title": "’ایران ہتھیار ڈالنا یا معاہدہ کرنا چاہتا ہے‘، صدر ٹرمپ کا اسرائیلی وزیر اعظم سے ملاقات سے قبل دعویٰ",
@@ -345,7 +352,7 @@
     },
     {
       "source": "BBC World",
-      "added": 29,
+      "added": 30,
       "ok": true
     },
     {
