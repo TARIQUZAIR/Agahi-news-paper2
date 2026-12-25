@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T18:15:37.566605+00:00",
-  "count": 34,
+  "generated_at": "2026-12-25T01:01:57.778165+00:00",
+  "count": 33,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -12,9 +12,81 @@
     "Strange": 2
   },
   "shortages": {
-    "Strange": 1
+    "Strange": 2
   },
   "items": [
+    {
+      "title": "کراچی، گلستان جوہر میں فائرنگ سے نوجوان زخمی",
+      "link": "https://www.express.pk/story/2851077/young-man-injured-in-a-shooting-in-karachis-gulistan-e-johar-2851077",
+      "description": "مضروب کی شناخت 25 سالہ علی کے نام سے کی گئی",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 24 Dec 26 22:37:08 +0500",
+      "photo": ""
+    },
+    {
+      "title": "رونا ہمیشہ عوام کا مقدر کیوں؟",
+      "link": "https://www.express.pk/story/2851072/rona-hamesha-awam-ka-muqaddar-kyun-2851072",
+      "description": "سندھ و کے پی کو شکایت ہے کہ پنجاب گندم نہیں دے رہا اور پنجاب حکومت کہہ رہی ہے کہ ہم اپنی ضرورت پوری کریں",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 24 Dec 26 20:49:08 +0500",
+      "photo": ""
+    },
+    {
+      "title": "قائداعظم تیرا احسان،پاکستان",
+      "link": "https://www.express.pk/story/2851071/quaid-e-azam-tera-ehsan-pakistan-2851071",
+      "description": "قائدِاعظم کا دیا ہوا سب سے بڑا تحفہ یہ ہے کہ آج ہم اپنی زبان، اپنے عقیدے اور اپنے فیصلوں میں آزاد ہیں",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 24 Dec 26 20:49:08 +0500",
+      "photo": ""
+    },
+    {
+      "title": "پاکستان کی دفاعی بصیرت اور سفارتی وسعت",
+      "link": "https://www.express.pk/story/2851069/pakistan-ki-difai-baseerat-aur-safarti-wusat-2851069",
+      "description": "قومی سلامتی کی اسی جامع سوچ کا ایک اہم پہلو پاکستان کی خارجہ پالیسی اور علاقائی تعلقات بھی ہیں",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 24 Dec 26 20:42:21 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، صدر لکی اسٹار کے قریب ٹریفک حادثے میں موٹر سائیکل سوار جاں بحق",
+      "link": "https://www.express.pk/story/2851068/motorcyclist-killed-in-a-traffic-accident-near-lucky-star-saddar-karachi-2851068",
+      "description": "حادثہ نامعلوم گاڑی کی ٹکر سے پیش آنے کا بتایا جا رہا ہے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 24 Dec 26 20:40:08 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، بلدیہ میں گیس لیکیج سے جھلس کر زخمی کمسن لڑکا دم توڑ گیا",
+      "link": "https://www.express.pk/story/2851066/in-karachis-baldia-area-a-young-boy-who-had-sustained-burn-injuries-due-to-a-gas-leak-has-succumbed-to-his-injuries-2851066",
+      "description": "کمسن لڑکا گھر میں گیس لیکیج کی وجہ جھلس کر شدید زخمی ہوا تھا",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 24 Dec 26 20:35:48 +0500",
+      "photo": ""
+    },
+    {
+      "title": "مراد علی شاہ کی مسیحی برادری کو کرسمس کی مبارکباد، سرکاری ملازمین کو تنخواہیں ادا",
+      "link": "https://www.express.pk/story/2851065/murad-ali-shah-congratulates-christian-community-on-christmas-pays-salaries-to-government-employees-2851065",
+      "description": "سندھ امن، مذہبی رواداری، بھائی چارے اور بین المذاہب ہم آہنگی کی سرزمین ہے، وزیر اعلیٰ سندھ",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 24 Dec 26 15:07:44 +0000",
+      "photo": ""
+    },
+    {
+      "title": "وزیراعظم سے برونائی کے وزیر سیکیورٹی کی ملاقات، مختلف شعبوں میں تعاون بڑھانے پر اتفاق",
+      "link": "https://www.express.pk/story/2851062/prime-minister-meets-bruneis-security-minister-agrees-to-expand-cooperation-in-various-sectors-2851062",
+      "description": "وزیراعظم نے کہا کہ پاکستان اور برونائی کے درمیان تجارت اور سرمایہ کاری کے فروغ کے وسیع امکانات موجود ہیں",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 24 Dec 26 14:14:49 +0000",
+      "photo": ""
+    },
     {
       "title": "کراچی؛ رہنما ایم کیو ایم امین الحق بورڈنگ کے بعد آف لوڈ، بیرون ملک جانے سے روک دیا گیا",
       "link": "https://www.express.pk/story/2851055/karachi-mqm-leader-aminul-haque-offloaded-after-boarding-barred-from-travelling-abroad-2851055",
@@ -32,78 +104,6 @@
       "cat": "National",
       "date": "Thu, 24 Dec 26 16:23:36 +0500",
       "photo": ""
-    },
-    {
-      "title": "تمام سیاسی جماعتیں عوام سے صوبے کے قیام کا وعدہ کرچکی ہیں، وفاقی وزیر",
-      "link": "https://www.express.pk/story/2851047/all-political-parties-have-promised-the-people-the-establishment-of-the-province-says-federal-minister-2851047",
-      "description": "جنوبی پنجاب کو سب سے پہلے صوبہ بنایا جائے، وفاقی وزیر اورنگزیب کھچی",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 24 Dec 26 16:16:52 +0500",
-      "photo": ""
-    },
-    {
-      "title": "الخدمت فاؤنڈیشن کا کرسمس کے موقع پر مستحق مسیحی خاندانوں کے لیے خصوصی اقدام",
-      "link": "https://www.express.pk/story/2851046/al-khidmat-foundation-special-initiative-for-christian-families-on-the-occasion-of-christmas-2851046",
-      "description": "الخدمت فاؤنڈیشن پاکستان نے کرسمس کے موقع پر ملک بھر میں 16 ہزار مستحق مسیحی خاندانوں کو فوڈ پیکجز فراہم کیے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 24 Dec 26 16:10:34 +0500",
-      "photo": ""
-    },
-    {
-      "title": "بانی پاکستان کا 150 واں یوم پیدائش، یادگاری سکہ جاری",
-      "link": "https://www.express.pk/story/2851035/commemorative-coin-issued-on-quaid-e-azams-150th-birth-anniversary-2851035",
-      "description": "ادگاری سکہ 28 دسمبر سے اسٹیٹ بینک بینکنگ سروسز کارپوریشن کے فیلڈ دفاتر کے ایکسچینج کاؤنٹرز پر دستیاب ہوگا",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 24 Dec 26 09:58:24 +0000",
-      "photo": ""
-    },
-    {
-      "title": "باڑہ دھماکا؛ کور کمانڈر پشاور کا شہدا کے ورثا کو ایک کروڑ، زخمی کو 25 لاکھ دینے کا اعلان",
-      "link": "https://www.express.pk/story/2851018/bara-blast-peshawar-corps-commander-announces-rs-10-million-for-the-families-of-the-martyrs-and-rs-25-million-for-the-injured-2851018",
-      "description": "کور کمانڈر پشاور نے فرنٹیئر کور ٹیچنگ اسپتال کا دورہ کیا، باڑہ جنازہ خودکش دھماکے میں زخمیوں کی عیادت کی",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 24 Dec 26 12:05:29 +0500",
-      "photo": ""
-    },
-    {
-      "title": "نئے صوبوں کے بجائے بلدیاتی نظام مضبوط کیا جائے، سابق سینیٹر مشتاق احمد اور سابق گورنر سندھ محمد زبیر",
-      "link": "https://www.express.pk/story/2851014/strengthen-the-local-government-system-instead-of-creating-new-provinces-say-former-senator-mushtaq-ahmed-and-former-governor-of-sindh-muhammad-zubair-2851014",
-      "description": "جماعت اسلامی اور ایم کیو ایم دونوں اسٹیبلشمنٹ کی حامی ہیں، مشتاق احمد خان",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 24 Dec 26 06:49:36 +0000",
-      "photo": ""
-    },
-    {
-      "title": "’ٹیسلا نے حادثے سے 11 سیکنڈ پہلے ٹرک کی نشاندہی کر لی تھی لیکن بریک نہیں لگائی‘: پاکستانی نژاد ڈاکٹر کی بیوہ کا کمپنی کے خلاف مقدمہ",
-      "link": "https://www.bbc.com/urdu/articles/c9vgg474kgmlo?at_medium=RSS&at_campaign=rss",
-      "description": "امریکہ میں ٹیسلا کی ایک گاڑی کے حادثے میں ہلاک ہونے والے 44 سالہ ڈاکٹر سید امام کے خاندان نے کمپنی کے خلاف مقدمہ دائر کرتے ہوئے الزام لگایا ہے کہ گاڑی کے آٹو پائلٹ سسٹم نے حادثے سے 11 سیکنڈ پہلے سامنے آنے والے ٹرک کی نشاندہی کر لی تھی، لیکن نہ بریک لگائی اور نہ ہی ڈرائیور کو خبردار کیا۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Thu, 24 Dec 2026 08:06:28 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4c85/live/4a44bbe0-ff6e-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "title": "الزامات، سرحدی جھڑپوں اور فضائی حملوں کے بعد کیا پاکستان اور افغانستان اب بڑی محاذ آرائی کی جانب بڑھ رہے ہیں؟",
-      "link": "https://www.bbc.com/urdu/articles/cq2eekykv0rlo?at_medium=RSS&at_campaign=rss",
-      "description": "پاکستان کی جانب سے افغانستان کے ضلع برمل میں کیے گئے تازہ فضائی حملے اور افغان طالبان کی جانب سے شمالی وزیرستان میں جوابی فضائی کارروائی کے دعوے کے بعد اہم سوال یہ ہے کہ کیا دونوں ممالک مزید فوجی تصادم کی طرف بڑھ رہے ہیں یا کابل اور اسلام آباد کے درمیان مذاکرات کی گنجائش اب بھی باقی ہے؟",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Thu, 24 Dec 2026 06:07:03 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f96/live/e1963690-ff5f-11f1-8de5-2ba8ee922aa0.jpg"
-    },
-    {
-      "title": "انڈیا کے چھ ملاح گذشتہ آٹھ مہینوں سے کراچی کی بندرگاہ پر کیوں پھنسے ہیں؟",
-      "link": "https://www.bbc.com/urdu/articles/cm62293xg7l5o?at_medium=RSS&at_campaign=rss",
-      "description": "کراچی کی بندرگاہ کے پارکنگ ایریا میں موجود بحری جہاز ایم وی کیور کے عملے کے اہلخانہ کا کہنا ہے کہ جہاز پر خوراک کی قلت ہے، عملے کو اندھیرے میں رہنا پڑ رہا ہے، مچھروں سے بچاؤ کا کوئی انتظام نہیں اور ان کا مستقبل بھی غیر یقینی کی صورتحال سے دوچار ہے۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Thu, 24 Dec 2026 04:04:20 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0570/live/79efb030-fef5-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
       "title": "’صرف 1800 ڈالر اور ایک لیپ ٹاپ سے فلم بنائی جسے ایک ارب سے زیادہ بار دیکھا گیا‘: اے آئی سے فلمیں بنانے والے پاکستانی نوجوان کی کہانی",
@@ -142,12 +142,21 @@
       "photo": ""
     },
     {
-      "title": "IMF Gives An India Example, Shehbaz Admits We Are Far Behind: Pakistan Economy Gets A Reality Check - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeVNfaG00TXdkczdsQllSSWdBMW5XWnUtd0VXSS03Wld1d2hraTIzRm9aVXc3SWF5UUwxdjl1NWh5VGtHNDBxSWtMMFpKMnY2ZDEzZ0dwMWFFNkZ5YWc5UGdrQzJQT3NrMTZHaUVuMEJ4amlvT0NOS0lZWHJnaHdYZEhDd0d2cWNrWnFhTzRiQmh1WEpNeDNuQjhaSVZ2RFJIQTlIWnVJRExpX2Ywd2ttYXBnc05NM1NqTW4xUVNleGprUkpidjR6a1VxNGxITkxXQkRoZEtFV3BPNE0tcUxxWExfRy1TeVdQSGFqd096b2RXY2xFMkxWSFltLXRfQ3lVbVNDQjRn0gGLAkFVX3lxTE5DajFtMnYtNGtZSXVtMFg3ZkNjNEVYTy1vYzlWZlZrRDdBUDFFU0hoMlVzbVRxVVBscEVveEExaEFNZ0owcl9GOHZEbVZXZDdRY09XdUhLd1FNaGdjSTMxVWJLdUczc0p4QkZvMnY4SXpEN1VfQUIwcjhreWFpUXcwNVYzcHRaMmtkcF94OEkwYUNHX3NCbE1ua212d296c2VqT2dSOF9kbTRNME00azNUYUladGNLdTMyVFhfQzZsR0s3QVd6emdwYUdFaFUzWllrV0tOVmVjaFlGdi1uRFhkdTdFQTVVS0NQa1RGYUN4Y1VGN1FyU1d3VlN1V3R1eGJiQmlRYXZYTmlvWQ?oc=5",
-      "description": "IMF Gives An India Example, Shehbaz Admits We Are Far Behind: Pakistan Economy Gets A Reality Check The Times of India",
+      "title": "Indicators show an economy on the upturn - Pakistan Today",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBERUktYUZ0dG5IcGRUNG9hWUM4bEdKekNIMXBOVHdFbzNoU2NkRWUyblNoVUdBVkljY0ozUHduR0Z6OXRrRHZGZkw0SjZkWVFWNzUxWWp2YmVGS1IyLVBYWmZIaVdOMEtZdlJSNQ?oc=5",
+      "description": "Indicators show an economy on the upturn Pakistan Today",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Thu, 24 Dec 2026 13:08:00 GMT",
+      "date": "Thu, 24 Dec 2026 18:41:23 GMT",
+      "photo": ""
+    },
+    {
+      "title": "لاہور میں کرسمس پر فول پروف سکیورٹی، پولیس ہائی الرٹ",
+      "link": "https://www.express.pk/story/2851076/foolproof-security-on-christmas-in-lahore-police-on-high-alert-2851076",
+      "description": "پولیس آپریشنز ونگ کے ایس پیز، ایس ڈی پی اوز اور ایس ایچ اوز بھی نفری کے ہمراہ فیلڈ میں موجود ہیں",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Thu, 24 Dec 26 17:31:10 +0000",
       "photo": ""
     },
     {
@@ -169,24 +178,6 @@
       "photo": ""
     },
     {
-      "title": "خیبرپختونخوا؛ پولیس کی اورکزئی میں کارروائی، فتنۃ الخوارج کا دہشتگرد ہلاک",
-      "link": "https://www.express.pk/story/2851034/kp-police-operation-in-orakzai-fitnatul-khwarij-terrorist-killed-2851034",
-      "description": "ہلاک دہشت گرد فتنۃ الخوارج ٹی ٹی پی کا سرگرم رکن تھا، آپریشن کے دوران 4 دہشت گرد زخمی ہوئے ہیں، پولیس",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Thu, 24 Dec 26 14:40:17 +0500",
-      "photo": ""
-    },
-    {
-      "title": "لاہور: غیر ملکی خواتین گینگ ریپ کیس میں اہم پیشرفت، ملزم رضا ڈار کی ضمانت منظور",
-      "link": "https://www.express.pk/story/2851020/lahore-significant-development-in-the-gang-rape-case-involving-foreign-women-bail-granted-to-accused-raza-dar-2851020",
-      "description": "ایڈیشنل سیشن جج نے ملزم رضا ڈار کی ضمانت منظور کی",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Thu, 24 Dec 26 07:49:31 +0000",
-      "photo": ""
-    },
-    {
       "title": "باڑہ میں نمازِ جنازہ کے دوران خودکش حملے میں21 افراد ہلاک: ’آج برقمبر خیل میں قیامت تھی، جیسے ہی سلام پھیرا دھماکہ ہو گیا‘",
       "link": "https://www.bbc.com/urdu/articles/cwyvv7n9p4mno?at_medium=RSS&at_campaign=rss",
       "description": "صوبہ خیبر پختونخوا کے ضلع خیبر کی تحصیل باڑہ کے علاقے برقمبر خیل میں نماز جنازہ کے دوران ہونے والے ایک خودکش حملے کے نتیجے میں کم از کم 21 افراد ہلاک جبکہ 50 سے زائد زخمی ہوئے ہیں۔ ایک عینی شاہد نے بی بی سی کو بتایا کہ دھماکہ اُس وقت ہوا جب مقامی افراد 23 دسمبر کو قتل ہونے والے دو نوجوانوں کی نماز جنازہ کی ادائیگی میں مصروف تھے۔",
@@ -194,6 +185,15 @@
       "cat": "Crime",
       "date": "Thu, 24 Dec 2026 15:46:12 GMT",
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/69f0/live/feacf1f0-ffb0-11f1-8339-b1ccc0a8b0b9.jpg"
+    },
+    {
+      "title": "راولپنڈی کے 23 سالہ لاپتہ نوجوان کی اسلام آباد سے بیگ میں بند لاش برآمد: پولیس دو خواجہ سرا ملزمان تک کیسے پہنچی؟",
+      "link": "https://www.bbc.com/urdu/articles/ck300p3ydqmvo?at_medium=RSS&at_campaign=rss",
+      "description": "راولپنڈی میں کینٹ کے علاقے سے تعلق رکھنے والے 23 سالہ سرکاری ملازم محمد سعد کی بیگ میں بند لاش 22 دسمبر کی شام وفاقی دارالحکومت کے علاقے کاک پُل میں سڑک کنارے سے برآمد ہوئی تھی۔",
+      "source": "BBC Urdu",
+      "cat": "Crime",
+      "date": "Thu, 24 Dec 2026 03:08:25 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8dc5/live/d7d67ac0-fefb-11f1-b2da-2b3f653cd9b4.jpg"
     },
     {
       "title": "کراچی کنگز نے فاسٹ بولر حسن علی کو پی ایس ایل 12 کیلیے ریٹین کر لیا",
@@ -205,12 +205,21 @@
       "photo": ""
     },
     {
-      "title": "پاکستان کو بین الاقوامی کھیلوں میں بہت بڑی کامیابی مل گئی",
-      "link": "https://www.express.pk/story/2851028/pakistan-has-achieved-a-major-success-in-international-sports-2851028",
-      "description": "ورلڈ اسکواش فیڈریشن نےدوسری عالمی انڈر 23 اسکواش چیمپین شپ2027 کی میزبانی پاکستان کو دے دی",
-      "source": "Express Urdu",
+      "title": "Karachi Kings retain Hasan Ali for PSL 2027 - Business Recorder",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxaTREYlFGbFFCOHdKUVQ3cnhMSXc5YnZCZy00MEVLTnctN3lETmdYMVh2c204cGRscnkzS19hbzBLYVVWZTQ3WGZud0ZBTzBUTjh2cGlR0gFWQVVfeXFMUDFpNERiUUZsUUI4d0pRVDdyeExJdzlidkJnLTQwRUtOdy03eUROZ1gxWHZzbThwZGxyeTNLX2FvMEthVVZlNDdYZm53RkFPMFROOHZwaVE?oc=5",
+      "description": "Karachi Kings retain Hasan Ali for PSL 2027 Business Recorder",
+      "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Thu, 24 Dec 26 13:48:49 +0500",
+      "date": "Thu, 24 Dec 2026 11:27:24 GMT",
+      "photo": ""
+    },
+    {
+      "title": "'Sounding arrogant leads to karma': Former Pakistan spinner takes dig at PSL owners, says IPL is in a different league - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVo4OVAxUFozaTlrRjlTYTdZRXBtQ0c5QjNWVnRPbVN0UDdrTkFlcTU2Q0FPUWFHdW01SDFObV93dVRBeVo0SUFvRVFxMUpWeVZiZmpJbFNacC05UVNFd09KREgtUUFhYld3YU5UMTBxd2poU3hkZ2ppekFTczl0QS1BQkw5OWc2cmFPMTdwbTVZa1RSLUNXRg?oc=5",
+      "description": "'Sounding arrogant leads to karma': Former Pakistan spinner takes dig at PSL owners, says IPL is in a different league Yahoo Sports",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Thu, 24 Dec 2026 18:57:00 GMT",
       "photo": ""
     },
     {
@@ -232,48 +241,48 @@
       "photo": ""
     },
     {
-      "title": "Karachi Kings retain Hasan Ali for PSL 2027 - Business Recorder",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxaTREYlFGbFFCOHdKUVQ3cnhMSXc5YnZCZy00MEVLTnctN3lETmdYMVh2c204cGRscnkzS19hbzBLYVVWZTQ3WGZud0ZBTzBUTjh2cGlR0gFWQVVfeXFMUDFpNERiUUZsUUI4d0pRVDdyeExJdzlidkJnLTQwRUtOdy03eUROZ1gxWHZzbThwZGxyeTNLX2FvMEthVVZlNDdYZm53RkFPMFROOHZwaVE?oc=5",
-      "description": "Karachi Kings retain Hasan Ali for PSL 2027 Business Recorder",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Thu, 24 Dec 2026 11:27:24 GMT",
+      "title": "مسیحی برادری آج ملک بھر میں کرسمس جوش وخروش سے منا رہی ہے",
+      "link": "https://www.express.pk/story/2851081/the-christian-community-across-the-country-is-celebrating-christmas-with-great-enthusiasm-today-2851081",
+      "description": "کرسمس کی تقریبات کا باقاعدہ آغاز آج شب سے تمام گرجا گھروں میں دعائیہ تقریبات کا سلسلہ شروع ہوگیا ہے",
+      "source": "Express Urdu",
+      "cat": "World",
+      "date": "Thu, 24 Dec 26 18:52:27 +0000",
       "photo": ""
     },
     {
-      "title": "گئے وقتوں کے اشتہارات کی تشہیر",
-      "link": "https://www.express.pk/story/2851057/guzray-waqton-ke-ishtiharaat-ki-tashheer-2851057",
-      "description": "اشتہارات اخبارات کی آمدنی کا ایک بڑا ذریعہ تھے اور ’آج بھی ہیں",
+      "title": "مسیحی برادری کی قربانیاں قومی فخر ہیں، کرسمس پر وزیراعظم کا پیغام",
+      "link": "https://www.express.pk/story/2851079/sacrifices-of-the-christian-community-are-a-source-of-national-pride-prime-ministers-message-on-christmas-2851079",
+      "description": "بحیثیت مسلمان ہم حضرت عیسیٰ علیہ السلام کی تعلیمات سے عقیدت رکھتے ہیں، شہباز شریف",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 24 Dec 26 17:30:35 +0500",
+      "date": "Thu, 24 Dec 26 18:04:57 +0000",
       "photo": ""
     },
     {
-      "title": "اداکار عادی خان نے نکاح کرلیا، تصاویر وائرل",
-      "link": "https://www.express.pk/story/2851056/actor-aadi-khan-gets-married-photos-go-viral-2851056",
-      "description": "نکاح کی تصاویر سامنے آتے ہی مداحوں اور شوبز شخصیات کی جانب سے مبارک باد اور نیک تمناؤں کا سلسلہ شروع ہوگیا",
+      "title": "سوشل میڈیا استعمال پر 138 افسروں کو نوٹسز جاری، اکاؤنٹس بند اور پوسٹس حذف کرنے کا حکم",
+      "link": "https://www.express.pk/story/2851078/notices-issued-to-138-officers-for-social-media-use-accounts-closed-and-posts-deleted-2851078",
+      "description": "پرسنل برانڈنگ، سرکاری اکاؤنٹس پر ذاتی تشہیر یا سرکاری کام دکھانا ممنوع قرار",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 24 Dec 26 17:27:41 +0500",
+      "date": "Thu, 24 Dec 26 17:47:38 +0000",
       "photo": ""
     },
     {
-      "title": "اگلے چار روز کے لیے پیٹرولیم مصنوعات کی نئی قیمتوں کا اعلان",
-      "link": "https://www.express.pk/story/2851051/prices-of-petroleum-products-2851051",
-      "description": "نئی قیمتیں 28 دسمبر تک نافذ العمل رہیں گی، اوگرا",
+      "title": "بنگلہ دیش اور بھارت میں کشیدگی کی صورتحال",
+      "link": "https://www.express.pk/story/2851075/bangladesh-aur-bharat-mein-kashidgi-ki-soorat-e-haal-2851075",
+      "description": "بنگلہ دیش اور بھارت کے درمیان آج کل کشیدگی عروج پر ہے۔ دونوں ملک کے درمیان جنگ کا بھی ماحول ہے۔ بارڈر پر تنائو ہے۔",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 24 Dec 26 11:48:07 +0000",
+      "date": "Thu, 24 Dec 26 21:05:34 +0500",
       "photo": ""
     },
     {
-      "title": "اگلے سال یوم مہاجر ثقافت اپنے صوبے میں منائیں گے، میئر اور وزیراعلیٰ اسی مجمع سے بنے گا، فاروق ستار",
-      "link": "https://www.express.pk/story/2851049/next-mohajir-cultural-day-will-celebrate-our-own-province-farooq-sattar-2851049",
-      "description": "ریلی میں ملک میں نئے صوبے بنانے کی قرارداد مںظور، ریلی کا آغاز اور اختتام قومی ترانے پر ہوا",
+      "title": "لبنان میں وجود کے دفاع کی تحریک",
+      "link": "https://www.express.pk/story/2851070/lebnan-mein-wujood-ke-difaa-ki-tehreek-2851070",
+      "description": "لبنان میں مسلسل کئی روز سے احتجاج کرنے والوں کا کہنا ہے کہ اس اقتدار کے سامنے دو آپشنزہیں یا تو اپنے فیصلوں سے پیچھے ہٹے اور ہوش میں آئے",
       "source": "Express Urdu",
-      "cat": "World",
-      "date": "Thu, 24 Dec 26 11:24:27 +0000",
+      "cat": "Middle East",
+      "date": "Thu, 24 Dec 26 20:49:07 +0500",
       "photo": ""
     },
     {
@@ -302,24 +311,6 @@
       "cat": "Middle East",
       "date": "Thu, 24 Dec 2026 12:37:52 GMT",
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d969/live/4ce70940-ff67-11f1-9898-dd7b9c3a0ba8.jpg"
-    },
-    {
-      "title": "محمود شاہ حبیبی: ایمن الظواہری کی ہلاکت کے بعد کابل سے لاپتہ امریکی شہری کی موت کی ڈی این اے ٹیسٹ سے تصدیق",
-      "link": "https://www.bbc.com/urdu/articles/c3d3ln51zxvo?at_medium=RSS&at_campaign=rss",
-      "description": "سنہ 2022 میں افغانستان کے دارالحکومت کابل سے لاپتہ ہونے والے افغان نژاد امریکی شہری محمود شاہ حبیبی کی موت کی تصدیق ڈی این اے ٹیسٹ کے ذریعے ہو گئی ہے۔ حبیبی کے خاندان کے ایک فرد نے خبر رساں ادارے روئٹرز کو بتایا کہ ان کی موت کی تصدیق ڈی این اے ٹیسٹ کے نتائج کی بنیاد پر کی گئی ہے۔",
-      "source": "BBC Urdu",
-      "cat": "Middle East",
-      "date": "Thu, 24 Dec 2026 06:24:56 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8642/live/0b2fb100-953b-11f1-91d1-0d6f2475b38a.jpg"
-    },
-    {
-      "title": "قائد اعظم کی 150 سے زائد نایاب تصاویر پر مبنی کتاب کا اجرا",
-      "link": "https://www.express.pk/story/2851033/book-based-on-more-than-150-rare-photographs-of-quaid-e-azam-launched-2851033",
-      "description": "کتاب میں قائداعظم کے نایاب پورٹریٹس، تاریخی دستاویزات، اہم مقامات اور ذاتی یادگاروں کو یکجا کیا گیا ہے",
-      "source": "Express Urdu",
-      "cat": "Strange",
-      "date": "Thu, 24 Dec 26 14:38:27 +0500",
-      "photo": ""
     }
   ],
   "sources": [
@@ -356,8 +347,9 @@
     },
     {
       "source": "CNN",
-      "added": 35,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Sports Pakistan",
@@ -371,7 +363,7 @@
     },
     {
       "source": "Pakistan Crime",
-      "added": 34,
+      "added": 35,
       "ok": true
     }
   ]
