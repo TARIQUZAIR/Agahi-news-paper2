@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T10:47:50.840774+00:00",
-  "count": 34,
+  "generated_at": "2026-12-28T21:56:24.571239+00:00",
+  "count": 33,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -12,89 +12,62 @@
     "Strange": 2
   },
   "shortages": {
-    "Strange": 1
+    "Strange": 2
   },
   "items": [
     {
-      "title": "جاپان اور پاکستان کے درمیان سفارتی تعلقات کے قیام کی 75ویں سالگرہ کا باضابطہ لوگو جاری",
-      "link": "https://www.express.pk/story/2851527/official-logo-released-to-mark-75-years-of-diplomatic-relations-between-japan-and-pakistan-2851527",
-      "description": "لوگو کا ڈیزائن پاکستان کے رہائشی محمد علی نے تیار کیا ہے",
+      "title": "گلوبل ہنگر انڈیکس، 16.1 فیصد پاکستانی غذائی قلت کا شکار",
+      "link": "https://www.express.pk/story/2851599/global-hunger-index-161-of-pakistanis-suffer-from-undernourishment-2851599",
+      "description": "122ملکوں میں پاکستان کا 106ویں نمبر، بچوں میں غذائی قلت تشویشناک قرار",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Mon, 28 Dec 26 04:44:35 +0000",
+      "date": "Mon, 28 Dec 26 16:04:05 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی: سال 2026 کے دوران سندھ میں خسرہ سے اموات اور کیسز میں اضافہ",
-      "link": "https://www.express.pk/story/2851526/karachi-increase-in-measles-deaths-and-cases-in-sindh-during-2026-2851526",
-      "description": "گزشتہ سال خسرہ سے سندھ میں 67 اموات ہوئی تھیں، رواں سال تعداد 77 ہوگئی",
+      "title": "ماہ نور صفدر کے ولیمے کی تقریب، وزیراعلیٰ پنجاب ایک بار پھر توجہ کا مرکز",
+      "link": "https://www.express.pk/story/2851589/mahnoor-safdar-valima-reception-2851589",
+      "description": "ولیمے کی تقریب میں وزیراعظم، ن لیگ کے قائد سمیت دیگر سیاسی معززین اور رشتے داروں نے شرکت کی",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Mon, 28 Dec 26 09:40:40 +0500",
+      "date": "Mon, 28 Dec 26 19:11:21 +0500",
       "photo": ""
     },
     {
-      "title": "صدر مملکت سے استعفے کا مطالبہ، ترجمان سندھ حکومت کا خالد مقبول کی پریس کانفرنس پر سخت ردعمل",
-      "link": "https://www.express.pk/story/2851521/sindh-government-spokesperson-reacts-strongly-to-khalid-maqbools-press-conference-calls-for-presidents-resignation-2851521",
-      "description": "صدرِ مملکت نے آئین کی بالادستی اور پاکستان کی وحدانیت کی بات کی ہے، ترجمان صوبائی حکومت سعدیہ جاوید",
+      "title": "پیپلز پارٹی خودمختاری کی دعوے دار ہے تو کراچی کو بااختیار بنانے میں کیا مسئلہ ہے؟ حافظ نعیم",
+      "link": "https://www.express.pk/story/2851573/if-the-peoples-party-champions-autonomy-then-what-is-the-problem-with-empowering-karachi-hafiz-naeem-2851573",
+      "description": "کراچی کے عوام کا کیا قصور ہے کہ یہاں سے وزیراعلیٰ نہیں بن سکتا؟",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Mon, 28 Dec 26 03:22:58 +0000",
+      "date": "Mon, 28 Dec 26 10:48:35 +0000",
       "photo": ""
     },
     {
-      "title": "پاکستانی فلم ساز کی اے آئی سے تیار کردہ فینٹسی فلم ’بلڈ آف دی ڈریگنز‘ ریلیز",
-      "link": "https://www.express.pk/story/2851509/pakistan-ai-film-blood-of-the-dragons-released-2851509",
-      "description": "علی این کے کی تحریر و ہدایت کاری میں بننے والی فلم یوٹیوب پر پیش کردی گئی",
+      "title": "پاکستان کا افغان حکومت سے دہشت گردوں کے خلاف قابلِ تصدیق کارروائی کا مطالبہ",
+      "link": "https://www.express.pk/story/2851561/pakistan-demands-concrete-and-verifiable-action-against-terrorists-from-afghan-government-2851561",
+      "description": "افغان طالبان حکومت نے خود بھی افغان سرزمین دہشت گردی کے لیے استعمال نہ ہونے دینے کا وعدہ کیا تھا، دفتر خارجہ",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Mon, 28 Dec 26 07:11:43 +0500",
+      "date": "Mon, 28 Dec 26 09:20:54 +0000",
       "photo": ""
     },
     {
-      "title": "ای او بی آئی کنٹری بیوشن وصولی سے متعلق اسلام آباد ہائی کورٹ کا بڑا فیصلہ",
-      "link": "https://www.express.pk/story/2851507/major-ruling-by-the-islamabad-high-court-regarding-the-collection-of-eobi-contributions-2851507",
-      "description": "آجر ادارے کم از کم اجرت کے قانونی معیار کے مطابق ای او بی آئی کنٹری بیوشن ادا کرنے کے پابند ہوں گے۔",
+      "title": "کراچی پورٹ پر ٹریفک مینجمنٹ کا نیا نظام، 500 ٹرکوں کے لیے ہولڈنگ ایریا قائم کرنے کا فیصلہ",
+      "link": "https://www.express.pk/story/2851558/new-traffic-management-system-at-karachi-port-decision-taken-to-establish-a-holding-area-for-500-trucks-2851558",
+      "description": "ایسٹ اور ویسٹ وہارف کو ملانے والا کنیکٹیویٹی پل مئی 2027 تک فعال کرنے کا بھی فیصلہ",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Mon, 28 Dec 26 06:54:51 +0500",
+      "date": "Mon, 28 Dec 26 08:50:24 +0000",
       "photo": ""
     },
     {
-      "title": "موسم کی خرابی یا کچھ، ایئر بلیو کی کراچی سےاسلام آباد کی پرواز چار گھنٹے سے زائد تاخیر کا شکار",
-      "link": "https://www.express.pk/story/2851506/airblues-flight-from-karachi-to-islamabad-has-been-delayed-by-more-than-four-hours-2851506",
-      "description": "مسافروں نے لاونج میں ائیر لائن عملے سے احتجاج کیا",
-      "source": "Express Urdu",
+      "title": "وزیرِ اعلیٰ پنجاب کو ’مریم نواز دی گریٹ‘ کا خطاب دینے کی سفارش کیوں کی جا رہی ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/cmqjjvxl75vxo?at_medium=RSS&at_campaign=rss",
+      "description": "مسلم لیگ ن کے رہنما فیلبوس کرسٹوفر کہتے ہیں کہ یہ قرارداد پنجاب اسمبلی کے آئندہ اجلاس میں پیش کی جائے گی اور یہ آسانی سے منظور ہو جائے گی کیونکہ اسمبلی میں جماعت کو اکثریت حاصل ہے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Mon, 28 Dec 26 01:52:42 +0000",
-      "photo": ""
-    },
-    {
-      "title": "لاہور چڑیا گھر اور سفاری زو میں 2026 کے دوران جانوروں کی تعداد میں اضافہ",
-      "link": "https://www.express.pk/story/2851503/increase-in-the-number-of-animals-at-lahore-zoo-and-safari-zoo-during-2026-2851503",
-      "description": "لاہور سفاری زو اور لاہور چڑیاگھر میں جانوروں کی شرح اموات میں نمایاں کمی ریکارڈ",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Mon, 28 Dec 26 06:47:17 +0500",
-      "photo": ""
-    },
-    {
-      "title": "این سی سی آئی اے کراچی نے یوٹیوبر شہزاد غیاث شیخ کونوٹس جاری کردیا",
-      "link": "https://www.express.pk/story/2851502/nccia-karachi-releases-youtuber-shehzad-ghayas-sheikhs-connotations-2851502",
-      "description": "شہزاد غیاث کے ہمراہ موجود دیگر افراد کو بھی کال اپ نوٹسز جاری ہونگے",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Mon, 28 Dec 26 06:40:13 +0500",
-      "photo": ""
-    },
-    {
-      "title": "لاہور میں عالمی یوم اطفال پر پانچ کلومیٹر میراتھن کا انعقاد",
-      "link": "https://www.express.pk/story/2851501/lahore-world-childrens-day-marathon-2851501",
-      "description": "دوڑ میں بچوں اور شہریوں کی شرکت، نمایاں کارکردگی دکھانے والوں میں گولڈ میڈلز ودیگر انعامات تقسیم",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Mon, 28 Dec 26 06:35:39 +0500",
-      "photo": ""
+      "date": "Mon, 28 Dec 2026 12:32:16 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ed3/live/63e7f5c0-02bc-11f2-8f7a-674c63c71558.png"
     },
     {
       "title": "’پاکستانی لڑکا انڈین لڑکیوں کے دل چُرا رہا ہے‘: شہریار منور کا انٹرویو، ’لو جہاد‘ کا الزام اور انڈین صحافی کو پاکستان منتقل ہونے کا مشورہ",
@@ -106,22 +79,31 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4928/live/70671130-0287-11f2-a653-03741b38f2e3.jpg"
     },
     {
-      "title": "خیبرپختونخوا؛ سیکیورٹی فورسز کے آپریشن میں 3 دہشت گرد ہلاک، متعدد زخمی",
-      "link": "https://www.express.pk/story/2851505/khyber-pakhtunkhwa-3-terrorists-killed-several-injured-in-security-forces-operation-2851505",
-      "description": "ہلاک دہشت گردوں کے قبضے سے بھاری مقدار میں اسلحہ اور گولہ بارود بھی برآمد کیا گیا، سیکیورٹی ذرائع",
-      "source": "Express Urdu",
-      "cat": "Economy",
-      "date": "Mon, 28 Dec 26 01:48:06 +0000",
-      "photo": ""
+      "title": "’یہ فوج کے وڈیرے ہیں‘: سقوط ڈھاکہ کے بعد بھٹو کو اقتدار میں لانے والی فوجی بغاوت اور جرنیلوں کی برطرفی کی کہانی",
+      "link": "https://www.bbc.com/urdu/articles/ck0jjnvj4yp3o?at_medium=RSS&at_campaign=rss",
+      "description": "یہ پہلا موقع تھا کہ جونیئر افسران نے فوجی قیادت میں تبدیلی کروائی۔ مجموعی طور پر بری فوج، بحریہ اور فضائیہ کے 44 سینیئر افسران کو برطرف کر دیا گیا۔ پاکستان کی تاریخ میں ایک ساتھ اتنی بڑی تعداد میں اعلیٰ فوجی قیادت کی برطرفی کی کوئی اور نظیر نہیں ملتی۔ اقتدار کی اس منتقلی کی وجہ بننے والی فوجی بغاوت کیسے ہوئی؟",
+      "source": "BBC Urdu",
+      "cat": "National",
+      "date": "Mon, 28 Dec 2026 04:18:05 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9f46/live/75a1aff0-0270-11f2-b462-6bbda1ac84cb.png"
     },
     {
-      "title": "مالی مشکلات میں پھنسی ضلع خیبر کی 100 نرسنگ طالبات کی امتحانی فیس ادا کر دی گئی",
-      "link": "https://www.express.pk/story/2851499/exam-fees-paid-for-100-nursing-students-facing-financial-hardship-in-khyber-district-2851499",
-      "description": "امتحانی فیس ادا نہ کرنے والی 100 طالبات کو 22 لاکھ روپے کی مالی معاونت فراہم کی گئی",
-      "source": "Express Urdu",
-      "cat": "Economy",
-      "date": "Mon, 28 Dec 26 01:32:40 +0000",
-      "photo": ""
+      "title": "’ہاتھ کٹوا دوں گا مگر دستخط نہیں کروں گا‘: سندھ کی تقسیم پر صدر زرداری کا سخت موقف کیا معنی رکھتا ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/c6744eqv9kzgo?at_medium=RSS&at_campaign=rss",
+      "description": "اس تقریر کا اہم حصہ آخر میں آیا جب صدر زرداری نے اپنے ایک ہاتھ کی طرف اشارہ کرتے ہوئے کہا کہ ’اینڈ آف دی ڈے، سٹارٹنگ آف دی ڈے، اس قلم نے دستخط کرنے ہیں اور یہ قلم جو ہے ہاتھ تو کٹوا دے گا مگر آپ کے خلاف دستخط نہیں کرے گا۔‘",
+      "source": "BBC Urdu",
+      "cat": "National",
+      "date": "Sun, 27 Dec 2026 17:05:55 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5475/live/09cb52d0-0217-11f2-bd56-651598cca0c5.jpg"
+    },
+    {
+      "title": "الزامات، سرحدی جھڑپوں اور فضائی حملوں کے بعد کیا پاکستان اور افغانستان اب بڑی محاذ آرائی کی جانب بڑھ رہے ہیں؟",
+      "link": "https://www.bbc.com/urdu/articles/cq2eekykv0rlo?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستان کی جانب سے افغانستان کے ضلع برمل میں کیے گئے تازہ فضائی حملے اور افغان طالبان کی جانب سے شمالی وزیرستان میں جوابی فضائی کارروائی کے دعوے کے بعد اہم سوال یہ ہے کہ کیا دونوں ممالک مزید فوجی تصادم کی طرف بڑھ رہے ہیں یا کابل اور اسلام آباد کے درمیان مذاکرات کی گنجائش اب بھی باقی ہے؟",
+      "source": "BBC Urdu",
+      "cat": "National",
+      "date": "Thu, 24 Dec 2026 06:07:03 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/2f96/live/e1963690-ff5f-11f1-8de5-2ba8ee922aa0.jpg"
     },
     {
       "title": "بلوچستان کی تشہیر کے لیے 10 لاکھ کی پیشکش کا دعویٰ، ٹک ٹاکر ندیم نانی والا کے خلاف مقدمہ اور گھر پر چھاپہ",
@@ -142,21 +124,48 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/569b/live/016fe280-ffb1-11f1-8339-b1ccc0a8b0b9.jpg"
     },
     {
-      "title": "Pakistan Better Positioned to Sustain Economic Growth Without Compromising Stability: SBP Governor - Energy Update",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSkdXMUQzYmpMLTd3TG1DTGNtazZSZ29TQ2VaX2pjSXVhTDBWT2VCMVlrT1ZyOVc0clpUenBuUTlLX1hwQS05QUhtZ1J6S2pnTnRpcXQyd2hWUUpjX0dfZmVaeU1tWHBzRVJhNllDamVRd1pVSnFrbWh6NHlYclJQRkhKdnYxZWoxbDNuejFzc0JnRTJJekYxa2JjOVZMUDFRa2tUSWRzWGVoTFJrSkNheTVEUUx1RjVnR3FjXzlrcVdiR3hVRXM1WUhn?oc=5",
-      "description": "Pakistan Better Positioned to Sustain Economic Growth Without Compromising Stability: SBP Governor Energy Update",
+      "title": "Pakistan Economy Better Placed for Sustainable Growth: SBP Governor | Dawn News English - Dawn",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYWVoY2xPcUk2bHhZek5sdzNGRDRSOVc3STZMWkREazg1TzZvMTdMQmJLdmtZdTFySklVQmxZT0EyUGo0RUdkVzNUaGViZ3h2cFdMMHkwSlBWUW1KQ01mak1WM3hmcU1PejN1Qk44YmYxOUlkbGlhdlNOMTFvNlpMLW9YYTV1YlU0RGdyVkhjSXkySXcwNGE1VHFPT1h6UDladDRmbjFNUVlGYk1UQ095V0tGdWJWTDVUMmc?oc=5",
+      "description": "Pakistan Economy Better Placed for Sustainable Growth: SBP Governor | Dawn News English Dawn",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Mon, 28 Dec 2026 07:35:54 GMT",
+      "date": "Mon, 28 Dec 2026 11:57:06 GMT",
       "photo": ""
     },
     {
-      "title": "کراچی سے لاہور آنے والی علامہ اقبال ایکسپریس ٹرین کے انجن پر پتھراؤ، شیشہ ٹوٹ گیا",
-      "link": "https://www.express.pk/story/2851533/stone-pelting-damages-engine-window-of-allama-iqbal-express-on-karachi-lahore-route-2851533",
-      "description": "ایسے واقعات کی روک تھام کے لیے ٹرین ڈرائیور کے ساتھ ریلوے پولیس اہلکار کی ڈیوٹی لگانے کی ہدایت کی گئی تھی",
+      "title": "How did Pakistan's economy survive 2026? - Mettis Global",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40LWdNbW50LVFLdk84cWJrTUNWWUpJa1NjZUZBOFkwVGw2d0lwdExkcEdObU9VazZ3Zlh6R21rcDJEVWwxN0FqVTNRdGFtZWt1dnlUUmM5NV9yeTN6TjBsa3docU5UQ3hVWVpfektHejV6ZXVNY3VJOWtR?oc=5",
+      "description": "How did Pakistan's economy survive 2026? Mettis Global",
+      "source": "Pakistan Economy",
+      "cat": "Economy",
+      "date": "Mon, 28 Dec 2026 11:00:00 GMT",
+      "photo": ""
+    },
+    {
+      "title": "How did Pakistan's economy survive 2026? - Investify",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZG1Wa2dqM24yRDkwZ3NDeTJDYndIZHV4ZTlITlBBbFFDcmJGU3AwRU1Qei1wQ2VCQVpBTlh3ZFh4Rng2Sm5FOWJhTktic0wybmNMVjE4eUZpeEVGV3dKZXBwX3Y3WDdUdVBnYU42T1VlbnVDUkJTQl8xYkY2S1Yzc1VxanljQU1oZHc?oc=5",
+      "description": "How did Pakistan's economy survive 2026? Investify",
+      "source": "Pakistan Economy",
+      "cat": "Economy",
+      "date": "Mon, 28 Dec 2026 11:24:08 GMT",
+      "photo": ""
+    },
+    {
+      "title": "کراچی : گھر سے 79 لاکھ کے زیورات اور نقدی لے کر بھاگنے والا نوجوان پشاور میں پکڑا گیا",
+      "link": "https://www.express.pk/story/2851588/karachi-a-young-man-who-fled-with-jewelry-and-cash-worth-79-million-rupees-has-been-caught-in-peshawar-2851588",
+      "description": "ریلوے پولیس نے نوجوان کو پشاور میں تلاش کرکے اہل خانہ کے حوالے کردیا، تمام سامان بھی سپرد",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Mon, 28 Dec 26 05:03:01 +0000",
+      "date": "Mon, 28 Dec 26 18:27:25 +0500",
+      "photo": ""
+    },
+    {
+      "title": "بلوچستان سے کراچی منشیات کی ترسیل ناکام، میاں بیوی 3 ملزمان گرفتار",
+      "link": "https://www.express.pk/story/2851584/attempt-to-transport-drugs-from-balochistan-to-karachi-foiled-three-suspects-including-a-married-couple-arrested-2851584",
+      "description": "گرفتار جوڑا برآمد کی گئی منشیات پسنی بلوچستان سے لے کر مسافر بس کے ذریعے کراچی پہنچا تھا",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Mon, 28 Dec 26 12:44:47 +0000",
       "photo": ""
     },
     {
@@ -169,15 +178,6 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/6029/live/61e85d60-0289-11f2-8600-cf8e94688b59.png"
     },
     {
-      "title": "لاہور میں تین سالہ بچے کے قتل اور ریپ کے جرم میں سوتیلے باپ کو دو بار سزائے موت",
-      "link": "https://www.bbc.com/urdu/articles/c6077gydn9p3o?at_medium=RSS&at_campaign=rss",
-      "description": "لاہور کی ایک عدالت نے تین سالہ بچے کے قتل، ریپ اور اس پر تشدد کے مقدمے میں مقتقل کے سوتیلے باپ خبیب الرحمان کو مجرم قرار دیتے ہوئے دو بار سزائے موت اور تین سال قید کی سزا سنائی ہے۔",
-      "source": "BBC Urdu",
-      "cat": "Crime",
-      "date": "Sun, 27 Dec 2026 04:00:39 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/837d/live/49ca2100-0158-11f2-857b-116d6e26972c.jpg"
-    },
-    {
       "title": "’دروازہ کھولا تو سامنے نقاب پوش مسلح افراد تھے‘: ایران میں قتل ہونے والے پاکستانی شہری کون تھے؟",
       "link": "https://www.bbc.com/urdu/articles/cr0qqzzp9wqjo?at_medium=RSS&at_campaign=rss",
       "description": "اس واقعے میں چار پاکستانی ہلاک ہوئے تھے اور پاکستانی حکام کے مطابق ان کی لاشوں کو پہلے ایران سے گوادر منتقل کیا گیا اور اس کے بعد کراچی پہنچایا گیا ہے۔ جبکہ دو زخمی افراد ایران میں ہی زیرِ علاج ہیں۔",
@@ -188,11 +188,29 @@
     },
     {
       "title": "Karachi’s street crime intensifies amid widening security concerns - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQld0OVl0RTQySVpOTzRKUXhoSWRtdjhlWUpXdVZhRkppczQ2TmdyM3FIbDRYb3NKVGhLbzI3OTYzWUw4Vy1aMm1uWnFDbnE1Z1JJVzNtNlpzdk5ybk1hODNWUzd6bDl1RWtuUFkxZmdQRTkwb2JTYlpYdVVhcFA1Z0NJdDVGN3lnazBEQ0lIbVlxOGVQR2hYYlFaXzI4d3I5YmVRRkFZSm54R0NPYnR0LUVTaGp0TUlacVUxOUxoVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOTBHTC0td2lOaENFaEFKYWZDMzVMSW5OR0VGN0huMVBZV2hYNHh0a3k2OUZaMUd3a0FQNEQydV8wYTVTbEE0eXhBOWd1OXdmQjcyQmhlMmNJZXhXTHdTYm8tekdHLVB3U0V2eHA0R1pKZWZXRWxEbVdZRk1mbDJMSklwQlRUZkdFTkRKQzZobVRMVEtBOUlwdnZpSmVIVDdQamlkYXZuNnowWVIxOW0yNDdBcHhwV2VVUDZXOHhoUUU?oc=5",
       "description": "Karachi’s street crime intensifies amid widening security concerns ANI News",
       "source": "Pakistan Crime",
       "cat": "Crime",
       "date": "Mon, 28 Dec 2026 09:30:00 GMT",
+      "photo": ""
+    },
+    {
+      "title": "پی ایس ایل 12: اسلام آباد یونائیٹڈ کا شاداب خان کو کپتان برقرار رکھنے کا اعلان",
+      "link": "https://www.express.pk/story/2851571/isb-united-announce-shadab-khan-as-captain-2851571",
+      "description": "فرنچائز نے 7 کروڑ روپے میں شاداب خان کے ساتھ رواں سیزن کیلیے معاہدہ کرلیا",
+      "source": "Express Urdu",
+      "cat": "Sports",
+      "date": "Mon, 28 Dec 26 15:40:31 +0500",
+      "photo": ""
+    },
+    {
+      "title": "بن قاسم میں پانی کے ٹینک میں گر کر اکلوتا کم سن بچہ جاں بحق",
+      "link": "https://www.express.pk/story/2851559/only-infant-child-dies-after-drowning-in-an-underground-water-tank-in-bin-qasim-2851559",
+      "description": "والدہ کپڑے دھو رہی تھیں، ٹینک کا ڈھکن ہٹا ہوا تھا بچہ قریب کھیل رہا تھا کہ ٹینک میں گرگیا، رواں برس کراچی میں ٹینک میں گرنے سے 22 ہلاکتیں ہوئیں",
+      "source": "Express Urdu",
+      "cat": "Sports",
+      "date": "Mon, 28 Dec 26 13:50:56 +0500",
       "photo": ""
     },
     {
@@ -219,106 +237,79 @@
       "description": "Pakistan Challenges ECB & IPL as PSL's Spending Comes Under Focus | First Sports With Rupha Ramani Firstpost",
       "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Mon, 28 Dec 2026 09:38:46 GMT",
+      "date": "Mon, 28 Dec 2026 16:04:13 GMT",
       "photo": ""
     },
     {
-      "title": "Babar Azam gears up for World Cup year with century in Pakistan's domestic cricket - India Today",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPenFfSFFDSjk0T1NwMVlSTXF0SGpmV2k4dXBVY3p3ejFmX3dvcEFxTnUzUGU1ZXdfaGJyTzJBYTB0RTRkNk44b00tazBCbUZzamw5cmI3c3ZzbW9PVEYwMkdyV1pPVHpCeFpkei1Wa01jNEJEc25UNXhrZ2pab0wtZFh5ZnlRM09rMElLb1ZLVEhHck1pbUl0UHRITXlORGNiUTBGbzk0cHlpdWtYTmsteTk5eEQtZXZxWDY1XzgyOVpuVV94UGVQRzhRa0hhd9IB0wFBVV95cUxONUhLUlBQUVl4Z3p3akNQRDNTTnR5S3JaU2pGTDlSaC1WX3I0OEc4eGV0eFVWUWNHYlZrUV9FMERWVGdLUGNYMElQYU1CWUFJaFVfc2tEN1NHRVNjM01wQ3I3clBqSGJ5X0gzZGpqOS1adTE2cURJSkJ6RWlUVVdXNkEyLXYtc3FDZDFZeVcydXhYbXdxN0Y4N2J4SEFvanFzdFJ1TGZmTXdwR1BEYjgzN3VWYzJzT1h1NWVuSkNQX2d1dFk0NTE4bGZ1Uk9QVkdpTnJZ?oc=5",
-      "description": "Babar Azam gears up for World Cup year with century in Pakistan's domestic cricket India Today",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Mon, 28 Dec 2026 09:59:39 GMT",
-      "photo": ""
-    },
-    {
-      "title": "ECB Questions PSL Spending as Pakistan Defends Its Cricket Ambitions |First Sports With Rupha Ramani - Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeXplcVc3QkxQeUlpblMzT2FHcXhBWjlEWXZNVTFMZ0psZXNfMEtOdnR3LVJEWVZpZjBabFNSa21HUkZzMlpfc0dmVzdpSDVUU1I0bXczVzRvejQwdFVnZTNFSTN4c0htT0JVQnpGQUFwRkZjWVRTMkZ5ZndzRWh1bWZiQV9sb0FrclZrb2psbElDd3hvU1R3aFFxZGNnXzFIVWxmQ2FwcDMyRzFuOTFRUklFWjJfMHdtRTZWQV9PTFV5d0swbEhkWUh0QlJlaGExaHRCOEVUZlFsTXNxZTNaSVlMY3NfaGRXeEtRY1NBUm9VNjNjeHJhdmNHRQ?oc=5",
-      "description": "ECB Questions PSL Spending as Pakistan Defends Its Cricket Ambitions |First Sports With Rupha Ramani Firstpost",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Mon, 28 Dec 2026 10:22:54 GMT",
-      "photo": ""
-    },
-    {
-      "title": "سی ایس ایس کے تحریری امتحانات کا شیڈول جاری",
-      "link": "https://www.express.pk/story/2851540/schedule-for-css-written-examinations-announced-2851540",
-      "description": "اختیاری مضامین کے امتحانات 2 سے 7 فروری تک منعقد ہوں گے",
+      "title": "پرویز الٰہی کی پی پی 32 کے ٹربیونل فیصلے کیخلاف اپیل مسترد",
+      "link": "https://www.express.pk/story/2851603/pervez-elahis-appeal-against-the-tribunals-decision-regarding-pp-32-rejected-2851603",
+      "description": "سپریم کورٹ نے ایاز صادق کی انتخابی اپیل پر سماعت 4 جنوری تک ملتوی کر دی",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 28 Dec 26 05:32:33 +0000",
+      "date": "Mon, 28 Dec 26 21:38:23 +0500",
       "photo": ""
     },
     {
-      "title": "سوڈان نے ایتھوپیا کو ’جارح ریاست‘ قرار دے دیا، دونوں ممالک میں جنگ کا خطرہ بڑھ گیا",
-      "link": "https://www.express.pk/story/2851535/sudan-has-declared-ethiopia-an-aggressor-state-increasing-the-risk-of-war-between-the-two-countries-2851535",
-      "description": "ایتھوپیا آر ایس ایف کو تربیتی مراکز، فوجی سازوسامان، ڈرونز اور رسد کی سہولت فراہم کررہا ہے",
+      "title": "مقامی حکومتوں کا سیاسی مستقبل",
+      "link": "https://www.express.pk/story/2851601/maqami-hakoomaton-ka-siyasi-mustaqbil-2851601",
+      "description": "مقامی حکومتوں کے نظام کو عمومی طور پر جمہوریت کی نرسری کے طور پر پیش کیا جاتا ہے۔",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 28 Dec 26 10:14:04 +0500",
+      "date": "Mon, 28 Dec 26 21:04:28 +0500",
       "photo": ""
     },
     {
-      "title": "سرکاری اہلکاروں کو تقرر و تبادلوں کا جھانسہ دے کر رقم بٹورنے والا گروہ گرفتار",
-      "link": "https://www.express.pk/story/2851531/gang-that-extorted-money-from-government-officials-by-promising-them-appointments-and-transfers-has-been-arrested-2851531",
-      "description": "مرکزی ملزم شہریار ماضی میں ایک اعلیٰ سرکاری دفتر میں ملازمت کرچکا ہے, پولیس",
+      "title": "پنگھٹ اور می ٹو",
+      "link": "https://www.express.pk/story/2851597/panghat-aur-me-too-2851597",
+      "description": "بہت کٹھن ہے ڈگر پنگھٹ کی کیسے بھرلاؤں میں مدھیرا کی مٹکی",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 28 Dec 26 04:55:20 +0000",
+      "date": "Mon, 28 Dec 26 20:56:04 +0500",
       "photo": ""
     },
     {
-      "title": "100 روزہ پروگرام؛ وزیراعظم آزاد کشمیر نے ’نکھرا مظفر آباد، ستھرا آزاد کشمیر‘ منصوبوں کا افتتاح کردیا",
-      "link": "https://www.express.pk/story/2851530/100-day-program-pm-azad-kashmir-inaugurates-nikhra-muzaffarabad-suthra-azad-kashmir-projects-2851530",
-      "description": "مظفرآباد اور میرپور میں ’کشمیر ایکسپریس الیکٹرک بس سروس‘ کا اجرا بھی کیا جا چکا ہے",
+      "title": "سنجیدہ مسائل اور تفریح",
+      "link": "https://www.express.pk/story/2851596/sanjeeda-masail-aur-tafreeh-2851596",
+      "description": "نیل پوسٹ مین کا شمار ان مغربی دانشوروں میں ہوتا ہے جنھوں نے ٹیلی ویژن کے سماجی کردار پر انتہائی اہم سوالات اٹھائے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Mon, 28 Dec 26 04:55:14 +0000",
+      "date": "Mon, 28 Dec 26 20:56:04 +0500",
       "photo": ""
     },
     {
-      "title": "جانبدارانہ رپورٹنگ پر الجزیرہ کو متعدد ممالک میں پابندیوں کا سامنا",
-      "link": "https://www.express.pk/story/2851523/al-jazeera-faces-sanctions-in-several-countries-over-biased-reporting-2851523",
-      "description": "اسرائیل سے تعلقات بحال کرنے والے ممالک عرب امارات اور بحرین بھی الجزیرہ پر پابندی لگا چکے ہیں",
+      "title": "پنجاب اسمبلی، تین سال میں قانون سازی کی ڈبل سنچری",
+      "link": "https://www.express.pk/story/2851602/punjab-assembly-double-century-of-legislation-in-three-years-2851602",
+      "description": "مجموعی237 بلز میں158 سرکاری، 79نجی بل شامل، 207 کی منظوری دی گئی",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Mon, 28 Dec 26 08:27:31 +0500",
+      "date": "Mon, 28 Dec 26 16:27:48 +0000",
       "photo": ""
     },
     {
-      "title": "امریکا اور ایران کے درمیان براہِ راست مذاکرات کی امید، عالمی منڈی میں تیل کی قیمتوں میں کمی",
-      "link": "https://www.express.pk/story/2851510/hopes-of-us-iran-negotiations-weigh-on-global-crude-oil-prices-2851510",
-      "description": "براہِ راست مذاکرات کی اس پیشکش نے خطے میں کشیدگی کم ہونے کی امید پیدا کی ہے",
+      "title": "ایک واحد طاقت کا راز",
+      "link": "https://www.express.pk/story/2851600/aik-wahid-taqat-ka-raaz-2851600",
+      "description": "غزہ میں سترہ ہزار بچے والدین کے سائے سے محروم ہو چکے ہیں، صرف یہی نہیں بچوں اور ماؤں کو ادویات کی کمی کے باعث زندگیاں دشوار ہوگئی ہیں",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Mon, 28 Dec 26 07:13:45 +0500",
+      "date": "Mon, 28 Dec 26 21:04:22 +0500",
       "photo": ""
     },
     {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "description": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "source": "BBC World",
-      "cat": "Middle East",
-      "date": "Sun, 27 Dec 2026 17:51:10 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg"
-    },
-    {
-      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-      "description": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "source": "BBC World",
-      "cat": "Middle East",
-      "date": "Sun, 27 Dec 2026 09:13:58 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg"
-    },
-    {
-      "title": "شوکت یوسفزئی کا صدر زرداری اور بلاول بھٹو کی تقریر پر دلچسپ تبصرہ",
-      "link": "https://www.express.pk/story/2851534/shaukat-yousafzais-interesting-commentary-on-the-speeches-of-president-zardari-and-bilawal-bhutto-2851534",
-      "description": "باپ بیٹے کی تقاریر پر اتنا کہوں گا کہ ہاتھی کے دانت کھانے کے اور دکھانے کے اور ہیں، سیکرٹری اطلاعات پی ٹی آئی خیبر پختونخوا",
+      "title": "غزہ کے خونی ملبے کے یورپی خریدار",
+      "link": "https://www.express.pk/story/2851598/gaza-ke-khooni-malbe-ke-europi-kharidar-2851598",
+      "description": "یورو میڈ ہیومین رائٹس مونیٹر نامی سرکردہ ویب سائٹ نے اس سانحے کی تفصیلی چھان بین کی ہے",
       "source": "Express Urdu",
-      "cat": "Strange",
-      "date": "Mon, 28 Dec 26 05:03:28 +0000",
+      "cat": "Middle East",
+      "date": "Mon, 28 Dec 26 20:56:04 +0500",
+      "photo": ""
+    },
+    {
+      "title": "جنگی عزائم اور عالمی امن کا مستقبل",
+      "link": "https://www.express.pk/story/2851592/jangi-azm-aur-aalmi-aman-ka-mustaqbil-2851592",
+      "description": "ایران کی جانب سے متحارب فریقوں کو تحمل کا مظاہرہ کرنے کی اپیل ایک مثبت سفارتی اشارہ ہے",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Mon, 28 Dec 26 20:41:28 +0500",
       "photo": ""
     }
   ],
@@ -345,7 +336,7 @@
     },
     {
       "source": "BBC World",
-      "added": 22,
+      "added": 23,
       "ok": true
     },
     {
