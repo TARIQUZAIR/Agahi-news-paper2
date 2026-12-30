@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T13:36:53.921050+00:00",
-  "count": 35,
+  "generated_at": "2026-12-30T21:01:58.387864+00:00",
+  "count": 34,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,79 +11,81 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {},
+  "shortages": {
+    "Economy": 1
+  },
   "items": [
     {
-      "title": "جماعت اسلامی نے نارتھ ناظم آباد میں مفت جدید کلینک قائم کر دیا",
-      "link": "https://www.express.pk/story/2851825/jamaat-e-islami-establishes-free-modern-clinic-in-north-nazimabad-karachi-2851825",
-      "description": "کراچی کے عوام بنیادی صحت، پانی، بجلی اور ٹرانسپورٹ جیسی سہولیات سے محروم ہیں، امیر جماعت اسلامی",
+      "title": "سستی توانائی، خوشحال پاکستان کا خواب",
+      "link": "https://www.express.pk/story/2851878/sasti-tawanai-khushhal-pakistan-ka-khwab-2851878",
+      "description": "پاکستان کو اس وقت سیاسی اختلافات سے بالاتر ہوکر قومی معاشی اہداف کے گرد یکجا ہونے کی ضرورت ہے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Wed, 30 Dec 26 06:48:28 +0000",
+      "date": "Wed, 30 Dec 26 20:49:50 +0500",
       "photo": ""
     },
     {
-      "title": "وادی سندھ کی مہروں پر پراسرار یونیکورن، حقیقت یا ہزاروں سال پرانا تصور؟",
-      "link": "https://www.express.pk/story/2851824/the-mysterious-unicorn-on-indus-valley-seals-2851824",
-      "description": "لاہور عجائب گھر کی انڈس گیلری میں محفوظ ان مہروں پر مختلف جانوروں کی تصاویر کے ساتھ قدیم رسم الخط بھی کندہ ہے",
+      "title": "1 لاکھ طلبا کو ای بائیکس ملیں گی، پنجاب جیسی عزت بچوں کو کہیں نہیں ملتی، مریم نواز",
+      "link": "https://www.express.pk/story/2851877/children-receive-nowhere-else-the-kind-of-respect-they-get-in-punjabmaryam-nawaz-2851877",
+      "description": "پنجاب ترقیاتی منصوبوں میں آگے نکل چکا، دوسرے صوبوں میں کرپشن بڑھ رہی ہے جبکہ پنجاب میں کم ہورہی ہے، وزیراعلیٰ",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Wed, 30 Dec 26 06:47:15 +0000",
+      "date": "Wed, 30 Dec 26 14:51:58 +0000",
       "photo": ""
     },
     {
-      "title": "صوبائی اکائیوں کو کمزور کرنے سے وفاق بھی کمزور ہوگا، سینیئر رہنما پی پی شازیہ مری",
-      "link": "https://www.express.pk/story/2851818/weakening-provinces-will-also-weaken-the-federation-says-ppps-shazia-marri-2851818",
-      "description": "نئے صوبوں کے قیام کے حوالے سے پاکستان پیپلز پارٹی کا مؤقف بالکل واضح ہے، سینیئر رہنما پی پی",
+      "title": "سال 2026 میں طیاروں سے پرندے ٹکرانے کے 123 واقعات رپورٹ، لاہور سرفہرست",
+      "link": "https://www.express.pk/story/2851863/123-incidents-of-birds-colliding-with-aircraft-reported-in-2026-lahore-tops-the-list-2851863",
+      "description": "برڈ اسٹرائیک کے واقعات میں اسلام آباد دوسرے جبکہ کراچی تیسرے نمبر پر رہا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Wed, 30 Dec 26 05:46:58 +0000",
+      "date": "Wed, 30 Dec 26 12:29:07 +0000",
       "photo": ""
     },
     {
-      "title": "2026ء؛ پاکستان کی دفاعی شعبے میں تاریخی کامیابیاں، عالمی سطح پر بھرپور پذیرائی",
-      "link": "https://www.express.pk/story/2851816/2026-pakistans-historic-achievements-in-the-defense-sector-widespread-global-acclaim-2851816",
-      "description": "2026 میں پاکستان نے جدید میزائل ٹیکنالوجی، مضبوط بحری و فضائی صلاحیت اورعالمی دفاعی شراکت داری کے ذریعے دفاعی قوت کا لوہا منوایا",
+      "title": "کراچی، ناتھا خان پل کی ازسرنو تعمیر کا فیصلہ",
+      "link": "https://www.express.pk/story/2851860/karachi-decision-taken-to-reconstruct-natha-khan-bridge-2851860",
+      "description": "چار بیم کاٹنے سے پل کو نقصان، مرمت میں ایک ماہ لگنے کا امکان، نشے کے عادی افراد کے خلاف گرینڈ آپریشن کی تیاری",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Wed, 30 Dec 26 05:31:31 +0000",
+      "date": "Wed, 30 Dec 26 17:11:04 +0500",
       "photo": ""
     },
     {
-      "title": "سندھ حکومت کا کراچی کی 31 خطرناک تاریخی عمارتیں مسمار کرنے کا فیصلہ",
-      "link": "https://www.express.pk/story/2851814/sindh-government-decides-to-demolish-31-dangerous-historic-buildings-in-karachi-2851814",
-      "description": "خطرناک تاریخی عمارتیں مسمار ہوں گی، تاہم متعلقہ پلاٹس کی تاریخی ورثے کی حیثیت برقرار رہے گی",
+      "title": "خیبرپختونخوا میں گورنر راج کے خلاف پارٹی کارکنان کے احتجاج پر بلاول بھٹو کا نوٹس، 3 رکنی کمیٹی قائم",
+      "link": "https://www.express.pk/story/2851857/bilawal-notice-ppp-workers-protest-against-kpk-governor-rule-2851857",
+      "description": "تین رکنی کمیٹی احتجاج کرنے والوں کی رائے سینٹرل ایگزیکٹو کمیٹی کے اگلے اجلاس میں پیش کرے، بلاول کی ہدایت",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Wed, 30 Dec 26 05:10:24 +0000",
+      "date": "Wed, 30 Dec 26 11:38:05 +0000",
       "photo": ""
     },
     {
-      "title": "بلاول بھٹو کی تقریر کی تشریح کرنے سے پہلے فاروق ستار اپنا سیاسی قد دیکھیں، ترجمان سندھ حکومت",
-      "link": "https://www.express.pk/story/2851811/sindh-govt-spokesperson-reaction-on-farooq-sattar-statement-2851811",
-      "description": "قومی یکجہتی اور صوبوں کے حقوق کی بات کرنا دھمکی کیسے بن گئی؟، گنہور خان اسران",
+      "title": "سندھ کے بلدیاتی نظام کو مزید بااختیار بنانے بلاول بھٹو متحرک",
+      "link": "https://www.express.pk/story/2851855/bilawal-bhutto-mobilizes-to-further-empower-sindhs-local-government-system-2851855",
+      "description": "تمام سیاسی جماعتوں، اسٹیک ہولڈرز سے ملاقات اور تجاویز لینے پر بھی اتفاق",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Wed, 30 Dec 26 04:51:07 +0000",
+      "date": "Wed, 30 Dec 26 11:01:37 +0000",
       "photo": ""
     },
     {
-      "title": "سندھ ہائیکورٹ کے آئینی بینچ کا غیر قانونی تعمیرات کیخلاف کیسز میں بڑا فیصلہ",
-      "link": "https://www.express.pk/story/2851807/sindh-high-courts-constitutional-bench-issues-major-ruling-in-cases-against-illegal-constructions-2851807",
-      "description": "غیر قانونی تعمیرات کے خلاف کارروائی کے لیے مجاز اتھارٹی سندھ بلڈنگ کنٹرول اتھارٹی ہے، عدالت",
-      "source": "Express Urdu",
+      "title": "شیخ حسینہ کی انڈیا اور بنگلہ دیش سرحد پر آمد، پاکستان کا ردعمل: ’کسی ملک کی سرزمین دوسرے کو غیر مستحکم کرنے کے لیے استعمال نہ ہو‘",
+      "link": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستان کے دفتر خارجہ کے ترجمان نے ایک بیان میں کہا کہ ’ہم اس بات پر پختہ یقین رکھتے ہیں کہ کسی بھی ملک کی سرزمین دوسرے خودمختار ملک کو غیر مستحکم کرنے کی سرگرمیوں کے لیے استعمال نہیں ہونی چاہیے۔‘ ترجمان نے مزید کہا کہ پاکستان بنگلہ دیش کے عوام کی امن، خوشحالی اور علاقائی استحکام کی خواہشات کی حمایت کرتا ہے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Wed, 30 Dec 26 04:18:43 +0000",
-      "photo": ""
+      "date": "",
+      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f668/live/a6691e80-046d-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "بچوں کی شادی پر گھر میں نئے کمرے بننے سے گھر نہیں ٹوٹتا، سندھ بھی نہیں ٹوٹے گا، مصطفیٰ کمال",
-      "link": "https://www.express.pk/story/2851802/building-new-rooms-for-childrens-weddings-doesnt-break-up-a-house-nor-will-sindh-break-apart-mustafa-kamal-2851802",
-      "description": "اس عمل کو روکنے والوں کے گھر ٹوٹ جاتے ہیں، ہمیں فوری طور پر نئے انتظامی یونٹس بنانے چاہئیں، وفاقی وزیر صحت",
-      "source": "Express Urdu",
+      "title": "نفٹاک: نیکٹا کا ’نیشنل انٹیلیجنس سینٹر‘ وزارت داخلہ کا ماتحت ادارہ بننے کے بجائے آئی ایس آئی کے حوالے",
+      "link": "https://www.bbc.com/urdu/articles/c6782dgr8l77o?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستانی حکومت نے مختلف اداروں کے درمیان انٹیلیجنس معلومات کے تبادلے اور سکیورٹی خطرات کے تجزیے میں اہم کردار ادا کرنے والے نیشنل انٹیلیجنس فیوژن اینڈ تھریٹ اسیسمنٹ سینٹر (نفٹاک) کو نیشنل کاؤنٹر ٹیررازم اتھارٹی (نیکٹا) سے لے کر انٹر سروسز انٹیلیجنس (آئی ایس آئی) کے حوالے کر دیا ہے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Wed, 30 Dec 26 07:54:14 +0500",
-      "photo": ""
+      "date": "Wed, 30 Dec 2026 14:09:28 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d8ab/live/03664b30-045a-11f2-b858-7d969661e661.jpg"
     },
     {
       "title": "نو سال قبل صوابی سے لاپتہ ہونے والا نوجوان جو افغانستان میں کابل کی سڑک سے ملا",
@@ -95,7 +97,7 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7d3/live/b407bd80-03a5-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "ایزی پیسہ، جاز کیش سمیت بینکنگ ایپس متاثر ہونے پر سٹیٹ بینک کی وضاحت: ’صارفین کی بینکوں میں جمع رقم محفوظ ہے‘",
+      "title": "’ہر جگہ ٹرانزیکشن ناکام‘: پاکستان میں ایزی پیسہ، جاز کیش سمیت کئی بینکنگ ایپس کی سروسز متاثر، صارفین پریشان",
       "link": "https://www.bbc.com/urdu/articles/cwlyy633vqyvo?at_medium=RSS&at_campaign=rss",
       "description": "پاکستان میں منگل کے دن ڈیجیٹل مالیاتی خدمات فراہم کرنے والے مختلف اداروں، بشمول ایزی پیسہ اور جاز کیش، کی ایپس میں تعطل اور لین دین میں مشکلات کی شکایات سامنے آنے کے بعد وزیر اعظم شہباز شریف کی جانب سے سائبر سکیورٹی ٹاسک فورس کی تشکیل کا اعلان کیا گیا ہے۔",
       "source": "BBC Urdu",
@@ -104,22 +106,22 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c923/live/53e72f90-039f-11f2-ac2c-63cc85dabc94.jpg"
     },
     {
-      "title": "پاکستان اور ایشیائی ترقیاتی بینک کے 46 کروڑ 80 لاکھ ڈالر رعایتی قرضوں کے معاہدوں پر دستخط",
-      "link": "https://www.express.pk/story/2851837/pakistan-adb-sign-468-million-oncessional-loan-agreements-signed-2851837",
-      "description": "پنجاب میں سیلاب سے تحفظ اور کے پی میں آب پاشی کے نظام کی بہتری کے منصوبوں کی مالی معاونت کی جائےگی، وزارت اقتصادی امور",
+      "title": "سندھ طاس معاہدہ بدستور نافذالعمل ہے، پاکستان کے مفادات کا ہر قیمت پر تحفظ کیا جائےگا، سروسز چیفس",
+      "link": "https://www.express.pk/story/2851843/the-indus-waters-treaty-remains-in-force-and-pakistans-interests-will-be-protected-at-all-costs-service-chiefs-2851843",
+      "description": "سروسز چیفس کانفرنس میں دہشت گردی کے نیٹ ورکس، بیرونی سرپرستوں کے خلاف کارروائیاں جاری رکھنے کے عزم کا اظہار کیا گیا",
       "source": "Express Urdu",
       "cat": "Economy",
-      "date": "Wed, 30 Dec 26 08:14:16 +0000",
+      "date": "Wed, 30 Dec 26 09:10:03 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی سیف سٹی منصوبہ؛ مزید 18 ایمرجنسی رسپانس گاڑیاں خریدنے، ٹھیکہ این آر ٹی سی کو دینے کی منظوری",
-      "link": "https://www.express.pk/story/2851819/karachi-safe-city-project-purchase-of-18-more-emergency-response-vehicles-and-award-of-contract-to-nrtc-approved-2851819",
-      "description": "ایمرجنسی گاڑیوں پر 10 کروڑ 80 لاکھ روپے لاگت آئے گی، گاڑیاں این آر ٹی سی فراہم کرے گی",
-      "source": "Express Urdu",
+      "title": "عمران خان کا دستخط شدہ بیٹ تقریباً 18 کروڑ روپے میں نیلام، کراچی میں شوکت خانم کا افتتاح اور سٹیج پر ’خالی کرسی‘",
+      "link": "https://www.bbc.com/urdu/articles/ckqxx4j4zp3yo?at_medium=RSS&at_campaign=rss",
+      "description": "عمران خان نے اپنی والدہ شوکت خانم کی کینسر سے وفات کے بعد پاکستان میں کینسر کے علاج کے لیے ہسپتال قائم کرنے کا منصوبہ شروع کیا تھا۔ تین دہائیوں سے زیادہ عرصے کے دوران یہ منصوبہ لاہور اور پشاور کے بعد اب کراچی تک پھیل چکا ہے۔",
+      "source": "BBC Urdu",
       "cat": "Economy",
-      "date": "Wed, 30 Dec 26 06:03:06 +0000",
-      "photo": ""
+      "date": "Wed, 30 Dec 2026 15:22:38 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/301d/live/4b205b90-0460-11f2-bf77-69cfcc2b6d8b.jpg"
     },
     {
       "title": "’اب اچھی خبریں آنا شروع ہو جائیں گی‘: پاکستان اور خلیج تعاون کونسل کے درمیان ’فری ٹریڈ معاہدہ‘ کیوں اہم ہے؟",
@@ -140,21 +142,39 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/569b/live/016fe280-ffb1-11f1-8339-b1ccc0a8b0b9.jpg"
     },
     {
-      "title": "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDJ0cmZEcWJzYlRBVUVCNkNpa2tHZFRoN0lwcmpEd1lITUdVYnJ2Q3BTT0IyNWdBQnRTWEIwQ2prZEdrVHpHaEJTWW1Oc3NkSWdTbmpNbTlhYlE1R0hTeE94dVl6dXE0VTZkalZ4SHRDdXhxcC1ORWFSWUQzVmpVWGZHMW1JWmRTdG0wblNJMzB2eE1TVTlwWjZVY3o0Sy11UlhvaTJ0WmRUOWlPM0haa0hGQQ?oc=5",
-      "description": "Pakistan Economy Grows Faster Than Expected as Recovery Builds Bloomberg.com",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Wed, 30 Dec 2026 10:26:38 GMT",
+      "title": "کراچی: سال نو کے موقع پر ٹریفک پولیس نے خصوصی انتظامات جاری کر دیے",
+      "link": "https://www.express.pk/story/2851871/karachi-traffic-police-have-announced-special-arrangements-for-the-new-year-2851871",
+      "description": "ترجمان ٹریفک پولیس کراچی کے مطابق سی ویو کے اطراف ٹریفک کو متبادل راستوں سے گزارا جائے گا",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Wed, 30 Dec 26 18:44:45 +0500",
       "photo": ""
     },
     {
-      "title": "بھارت سے 25 سال قبل شادی کرکے پاکستان آنے والی خاتون کو ہراساں کرنے پر 3 ملزمان گرفتار",
-      "link": "https://www.express.pk/story/2851804/three-arrested-for-harassing-woman-who-moved-to-pakistan-from-india-25-years-ago-after-marriage-2851804",
-      "description": "شوہر کے انتقال کے بعد سسرالی رشتہ دار گھر سے بے دخل کرنے کے لیے ہراساں کر رہے ہیں، متاثرہ خاتون",
+      "title": "کراچی میں جعلی ایس ایس پی اصل پولیس کے ہتھے چڑ گیا",
+      "link": "https://www.express.pk/story/2851868/in-karachi-a-fake-ssp-has-fallen-into-the-hands-of-the-real-police-2851868",
+      "description": "تھانہ ڈیفنس پولیس نے ملزم کے خلاف مقدمہ درج کے گرفتار کر کے تفتیش شروع کردی",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Wed, 30 Dec 26 08:15:40 +0500",
+      "date": "Wed, 30 Dec 26 18:35:12 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کراچی میں غلط پارکنگ اور رانگ وے پر فوری ای چالان کا نظام متعارف",
+      "link": "https://www.express.pk/story/2851862/instant-e-challan-system-introduced-for-illegal-parking-and-wrong-way-driving-in-karachi-2851862",
+      "description": "اس مقصد کے لیے ٹریفک پولیس اہلکاروں کو خصوصی تربیت بھی دی گئی ہے",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Wed, 30 Dec 26 12:17:15 +0000",
+      "photo": ""
+    },
+    {
+      "title": "اسلام آباد میں بین الاقوامی منشیات اسمگلنگ نیٹ ورک پکڑا گیا، 6 نائیجیرین باشندے گرفتار",
+      "link": "https://www.express.pk/story/2851852/international-drug-smuggling-network-busted-in-islamabad-6-nigerian-nationals-arrested-2851852",
+      "description": "گروہ ہر ماہ تقریباً 40 سے 50 ہزار ڈالر مالیت کی منشیات منگواتا تھا اور اسے دیگر ممالکت بھیجتا تھا، ایس پی سٹی",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Wed, 30 Dec 26 10:39:22 +0000",
       "photo": ""
     },
     {
@@ -167,39 +187,21 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20c3/live/60545890-0389-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "title": "Punjab IGP reports declining heinous crime and a 98pc recove - Pakistan Today",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdDZCbF9UUExJQ2RqT2xiYk9OZzhmREt0TFBNMW1mZjZ0bUdmY0pSNWtoV2RnR2VOTmRmTkdpSzNKUUl6eUFxS0pnYUstYUNZempHZW9IZUpYUkg0aEJmQUtla1B0UXFHZkhCOVJzR1ZHUWZ0dXE3WlhSSU9yNzJiNTNlZmlSdGVDdnVJQmZOSGF3UGtOQ1hYRTBvVlItUG5ZTE1ueHU0ay1rN2Vxa2w1NDlhTjVYUDBrZTM1ZkNLT3dtRVJhWHNfYmsxeHg?oc=5",
-      "description": "Punjab IGP reports declining heinous crime and a 98pc recove Pakistan Today",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Mon, 28 Dec 2026 18:12:25 GMT",
-      "photo": ""
-    },
-    {
-      "title": "nccia-pakistan-cybercrime-investigation.webp - Balochistan Pulse",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQSTYzQURZR2psRF9vTXUxLVh1c3FCNHhueExHTGFfUHliWmtqQnBrRVNpTGV2SnprQjZjaDg2T0E4bnBERXJ3QjlpQWpiNTdNcVhkekFVTW5QM2dpWTJEU25xYVM4WE52aWF6a0U2R2RLQ01SLW9QVk8wTkNpYzNHSmpMWml4R0tfODRiTjlDN2pYLV8yMGhSYzJQcmNLZTctNVFaQVN5R2tnM3dYTndBdld0VXpNdTJqMjVkRzR4OFhoa0pGVDZ6UEotNDJyV1RNbGMyX1VfTm1iWWJTUlZ1YWtWNUp5cDczTFNuZ3RHVVA2UQ?oc=5",
-      "description": "nccia-pakistan-cybercrime-investigation.webp Balochistan Pulse",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Mon, 28 Dec 2026 19:56:09 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Punjab Police cracks ISI, gangster Shahzad Bhatti network over attacks in state, MP - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTjcyVUN0REs3OVpTaXpNS1lPRmhCTTZIa182NldxeEk5enRfMEpqQ2ZXOHItWEdOWnFJcVdHMGxOR2hGdnlYY3JnMThJblEyU0VSZHc4OTRYTi0xbklMYTRJMndrLVNObjBhTVVRdUdIRFBHYjE5dm9MR3ZIY3lvaks1emdod211dm13NEJDRmRWdjd5X2FFejFrX1VWYUlMUnpBck9HR0dFMlkxQUw0ZjhuaS12TGtXQXRmYUdmNVZjanBlRFRTRjRoV2FrU0p6cWNyVS1jRdIB5AFBVV95cUxNVktRa3JGUzNtazZzdUMySTN3a05kMVM4bkZZeHpnYnljcEFVUTZVdGRGa2FpcC1PSkJhaWRtUXdxY2JfZm5aSXNGUVN6VE5aR1FHMVJnU2M3c3dpQ1JfejRyQ3piNHAtVkhUcmFCTkZ2TUlqdnBfc0w5VDNVdERoVjhWOGlIYW1ISVlLcUtmZGRwM1pCLVcycUdHenpQMkdxUXBadGRlUGFidzRZbnM3U1J3RlRBNEhpR1pidFh2VVZZOEJMcjF1ME96aXFMbGZmLXhqR2tnRXN4VWtxWHhwOGp5MGo?oc=5",
-      "description": "Punjab Police cracks ISI, gangster Shahzad Bhatti network over attacks in state, MP The New Indian Express",
-      "source": "Pakistan Crime",
-      "cat": "Crime",
-      "date": "Mon, 28 Dec 2026 13:42:35 GMT",
-      "photo": ""
-    },
-    {
-      "title": "پاکستان کی اسکاٹش جونیئر اوپن اسکواش چیمپئن شپ میں شاندار کارکردگی، 6 کھلاڑی فائنل میں پہنچ گئے",
-      "link": "https://www.express.pk/story/2851815/scotish-junior-open-squash-championship-2851815",
-      "description": "سیمی فائنل مقابلوں میں پاکستان کے خاتون کھلاڑی دامیہ خان سمیت 3 کھلاڑیوں کو ناکامی کا سامنا کرنا پڑا",
+      "title": "پاکستانی کھلاڑیوں نے اسکاٹش جونیئر اوپن اسکواش چیمپین شپ میں 4 ٹائٹل جیت لیے",
+      "link": "https://www.express.pk/story/2851858/pakistani-players-won-4-titles-at-the-scottish-junior-open-squash-championship-2851858",
+      "description": "پاکستان کے 6 کھلاڑی 5 ایونٹس کے فائنل میں پہنچے تھے",
       "source": "Express Urdu",
       "cat": "Sports",
-      "date": "Wed, 30 Dec 26 10:10:52 +0500",
+      "date": "Wed, 30 Dec 26 16:38:23 +0500",
+      "photo": ""
+    },
+    {
+      "title": "Nathan Smith, with another fifer, overtakes Pakistan's Mohammad Abbas in 2026 Test wicket race - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWpOV2h5empYakV4ekdNSEtNMFE5cUFsQmtxWHNLOTJOSUJNQUV4V0w2LUN5ZkpsWnROb21XMHRpbGtzMFNsb2RqajQ2MmZwVFlSSzU1SFJSWUh5T0RERE1OeEVCYnNCTWp1RWUxRVVHWEdxZDIyUUNSV0VJSTJHdUhvMGJOdGhIN1phaEQ2ci0wSjlSdm95bw?oc=5",
+      "description": "Nathan Smith, with another fifer, overtakes Pakistan's Mohammad Abbas in 2026 Test wicket race Yahoo Sports",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Wed, 30 Dec 2026 10:35:00 GMT",
       "photo": ""
     },
     {
@@ -221,15 +223,6 @@
       "photo": ""
     },
     {
-      "title": "Former Pakistan cricketer Sikander Bakht relives his India memories - Mumbai Mirror",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTJwS25MTkV1STUwVzgtYk1FcEltMGJHbld0RERsVXZVWnNqQ1pmS2paVXlEa1locEFnY09LUmhrUmxZampBUXdSbXBKWkxZUktoRHZHRDVHdUFSdzY3MEp4akE1d3lKc1p4bXYtNUFRX0wxUzY2MHBxR01YV2ZMLXJYSzZfV2Y1am05Z3VCWjBiQVhoNmsxM2RVcTZkR214Z2E3c2F6X3YydVA0ZUs4dQ?oc=5",
-      "description": "Former Pakistan cricketer Sikander Bakht relives his India memories Mumbai Mirror",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Tue, 29 Dec 2026 22:56:10 GMT",
-      "photo": ""
-    },
-    {
       "title": "Pakistan fans avoid watching India matches as defeats ruin their mood: Wasim Akram - India Today",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSko1TjktMUh6V002WHQzMTJ6eEdCWEdzMFBKc011aGpqLUE5MGI0czVmT1dyblNGUU1wZ2FRbW1PdzY0WmVXTHk0X1ZjT1ZTdWJMa0NSLXMyNlBRamN3ZE1DY1N5S1Y1bTZIbVFVWE92QkV1THJ6OWdzOXNYU3dkMkN5ZnZYclJ1M2RvcnVESXU1WVZ5ajlUVWtkUHNNeFBRaEY2SHhLN1p3R0FqdXFkY0xIZk5QMHJVcnJNeUYycllKajVGbGs0TtIBzgFBVV95cUxQNWpUX1pYUnV0U0s1MzhEY0FpSFhsVTRyT084clk0VzNlaGp3ZnNhbWR1WTk5RTM1LS14cmxhcGxQYndtaEFQYWdrSTVGbHZfcU54VnNBODhMT0FrSmZiMXdhaFJIdmRmenprdXFUUTdVb3E3encxYkxQcE9lWjFzTHpvbTZvSDlLSDJUNWdNR2RPa1VlS1U3SldDYVJaTEF4Q193NGdpZ0tMVjZRMXlxU2RyeHRyQS1MREh3YjVMc2wwOEF2R1ZVS0NnNnBwdw?oc=5",
       "description": "Pakistan fans avoid watching India matches as defeats ruin their mood: Wasim Akram India Today",
@@ -239,94 +232,94 @@
       "photo": ""
     },
     {
-      "title": "انٹرمیڈیٹ کے طلبا کی حاضری کیلیے آن لائن سسٹم شروع کرنے کا فیصلہ",
-      "link": "https://www.express.pk/story/2851835/decision-to-launch-online-system-for-attendance-of-intermediate-students-2851835",
-      "description": "طلباء و طالبات کی حاضری یقینی بنانے کے لیے چہرے کی شناخت پر مبنی حاضری کا نظام شروع کرنے کا فیصلہ کیا گیا ہے",
+      "title": "سخت سردی اور ریاستی امداد",
+      "link": "https://www.express.pk/story/2851880/sakht-sardi-aur-riyasati-imdad-2851880",
+      "description": "میں دیکھ رہا تھا، ایک عمارت کے بڑے احاطے میں رضائیوں کا ڈھیر لگا ہوا تھا۔ ایک فلاحی تنظیم کے کارکن ضرورت مندوں میں رضائی تقسیم کر رہے تھے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Wed, 30 Dec 26 07:58:47 +0000",
+      "date": "Wed, 30 Dec 26 20:55:22 +0500",
       "photo": ""
     },
     {
-      "title": "ریفرنڈم عوام سے رہنمائی لینے کا نام ہے، اس میں کوئی برائی نہیں ہے، رانا ثنا اللہ",
-      "link": "https://www.express.pk/story/2851834/referendum-is-a-way-of-seeking-guidance-from-the-people-there-is-nothing-wrong-with-it-rana-sanaullah-2851834",
-      "description": "پیپلزپارٹی کی قیادت نے جلسے میں ایک بات کہی ہے، جلسوں میں ایسی باتیں ہوتی ہیں، مشیر وزیراعظم",
+      "title": "یاد اور فریاد",
+      "link": "https://www.express.pk/story/2851879/yaad-aur-fariyaad-2851879",
+      "description": "اب نزع کا عالم ہے مجھ پر تم اپنی محبت واپس لو جب کشتی ڈوبنے لگتی ہے تو بوجھ اُتاراکرتے ہیں",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Wed, 30 Dec 26 07:48:52 +0000",
+      "date": "Wed, 30 Dec 26 20:55:22 +0500",
       "photo": ""
     },
     {
-      "title": "آئی سی سی رینکنگ: صاحبزادہ فرحان نے بھارتی بیٹر ابھیشیک شرما سے پہلی پوزیشن چھین لی",
-      "link": "https://www.express.pk/story/2851833/icc-rankings-sahibzada-farhan-snatches-the-top-spot-from-indian-batter-abhishek-sharma-2851833",
-      "description": "ٹیسٹ بولرز کی رینکنگ میں انگلینڈ کے اولی رابنسن پہلے نمبر پر برقرار ہیں",
+      "title": "سال 2026 میں 4 ہزار 813 دہشت گرد ہلاک، افغانستان میں 871 مارے گئے، وزارت اطلاعات",
+      "link": "https://www.express.pk/story/2851875/more-than-77000-anti-terrorism-operations-in-2026-4813-terrorists-killed-2851875",
+      "description": "افغانستان میں دہشت گردوں کے ٹھکانوں کے خلاف بھی 163 انٹیلی جنس بنیادوں پر کارروائیاں کی گئیں، وزارت اطلاعات",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Wed, 30 Dec 26 12:45:27 +0500",
+      "date": "Wed, 30 Dec 26 14:46:30 +0000",
       "photo": ""
     },
     {
-      "title": "فلم ’’کنگ‘‘ میں مسلمانوں کو دہشت گرد دکھانے کا الزام، ایف آئی آر درج کرنے کا مطالبہ",
-      "link": "https://www.express.pk/story/2851831/allegations-of-portraying-muslims-as-terrorists-in-the-film-king-2851831",
-      "description": "خدشہ ظاہر کیا ہے کہ ایسے مناظر معاشرے میں پہلے سے موجود منفی تصورات اور تعصبات کو مزید تقویت دے سکتے ہیں",
+      "title": "انسٹاگرام پر ریاست مخالف پروپیگنڈے میں ملوث ملزم گرفتار، پیکا کے تحت مقدمہ درج",
+      "link": "https://www.express.pk/story/2851874/accused-involved-in-anti-state-propaganda-on-instagram-arrested-case-registered-under-peca-2851874",
+      "description": "ملزم کی شناخت فرہاد شاہد کے نام سے ہوئی، موبائل فون بھی برآمد",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Wed, 30 Dec 26 12:41:47 +0500",
+      "date": "Wed, 30 Dec 26 14:37:52 +0000",
       "photo": ""
     },
     {
-      "title": "پی ٹی آئی کے اسیر رہنماؤں کی نئے صوبوں پر ریفرنڈم کی حمایت، لاڑکانہ تقاریر پر شدید تنقید",
-      "link": "https://www.express.pk/story/2851832/pti-prisoners-leaders-letter-regrading-new-province-2851832",
-      "description": "صوبوں کے معاملے کو پارلیمنٹ میں زیر بحث لایا جائے اور شفاف ریفرنڈم کے ذریعے عوام کی رائے حاصل کی جائے، خط",
+      "title": "سعودی اتحاد کا جازان میں حوثیوں کا پروجیکٹائل گرنے، کروز میزائل تباہ کرنے کا دعویٰ",
+      "link": "https://www.express.pk/story/2851876/saudi-led-coalition-claims-houthi-projectile-landed-in-jazan-two-cruise-missiles-destroyed-2851876",
+      "description": "سعودی اتحاد کے ترجمان ترکی المالکی نے بتایا کہ حوثیوں کی جانب سے داغا گیا پروجیکٹائل جنوب مغربی علاقے جازان میں گرا",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Wed, 30 Dec 26 07:43:26 +0000",
+      "date": "Wed, 30 Dec 26 14:47:29 +0000",
       "photo": ""
     },
     {
-      "title": "دبئی میں ہمایوں سعید اور نیتو کپور کی گلوکاری، ویڈیو وائرل",
-      "link": "https://www.express.pk/story/2851828/humayun-saeed-and-neetu-kapoors-singing-in-dubai-video-goes-viral-2851828",
-      "description": "پاک بھارت کشیدگی کے دوران دونوں ممالک کے فنکاروں کو ایک ساتھ دیکھنا بھی سوشل میڈیا پر موضوع بحث بن گیا۔",
+      "title": "اسرائیل نے تہران میں کار دھماکے کے ذریعے ایرانی سائنسدان کو قتل کردیا، ایرانی میڈیا",
+      "link": "https://www.express.pk/story/2851861/israel-assassinated-iranian-scientist-in-tehran-car-explosion-report-2851861",
+      "description": "اسرائیل کی جانب سے نشانہ بنائے گئے سائنس دان پاسداران انقلاب کی پیراملٹری فورس بسیج سے منسلک تھے، ایرانی میڈیا",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Wed, 30 Dec 26 12:28:41 +0500",
+      "date": "Wed, 30 Dec 26 12:11:31 +0000",
       "photo": ""
     },
     {
-      "title": "ٹرمپ کی رہائش گاہ مارالاگو ایرانی ڈرونز کے نشانے پر ہے، اسرائیلی انٹیلی جنس کا دعویٰ",
-      "link": "https://www.express.pk/story/2851813/israeli-intelligence-allegedly-warned-trump-of-iranian-drones-in-cuba-2851813",
-      "description": "امریکی محکمہ خارجہ کی جولائی 2026 میں جاری ہونے والی ایک رپورٹ میں بھی اس معاملے پر تشویش ظاہر کی گئی تھی",
+      "title": "دبئی میں ہمایوں سعید اور نیتو کپور کی ملاقات، ساتھ مل کر گانا بھی گایا",
+      "link": "https://www.express.pk/story/2851842/humayun-saeed-and-neetu-kapoor-meet-in-dubai-they-even-sang-a-song-together-2851842",
+      "description": "وائرل ویڈیو میں دونوں فنکار پاکستانی ڈرامے ’’میرے پاس تم ہو‘‘ کا مقبول ٹائٹل سانگ گاتے دکھائی دیے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Wed, 30 Dec 26 09:53:35 +0500",
+      "date": "Wed, 30 Dec 26 14:08:06 +0500",
       "photo": ""
     },
     {
-      "title": "آزاد تجارتی معاہدے پر دستخط کی منظوری، وزیراعظم کا سعودی ولی عہد سے اظہار تشکر",
-      "link": "https://www.express.pk/story/2851808/pm-thanks-saudi-crown-prince-for-approving-signing-of-free-trade-agreement-with-gcc-countries-2851808",
-      "description": "پاکستان اور سعودی عرب سمیت برادر ممالک کے لیے یہ ایک بڑا اور قابلِ فخر سنگِ میل ہے، شہباز شریف",
-      "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Wed, 30 Dec 26 04:38:19 +0000",
-      "photo": ""
-    },
-    {
-      "title": "میلبورن ٹیسٹ ڈرا ہونے سے ورلڈ ٹیسٹ چیمپئن شپ فائنل کی دوڑ مزید دلچسپ",
-      "link": "https://www.express.pk/story/2851803/rain-impacts-new-zealand-wtc-final-race-2851803",
-      "description": "بارش کے باعث میچ ڈرا ہونے سے آسٹریلیا اور نیوزی لینڈ کو 4، 4 پوائنٹس مل گئے",
-      "source": "Express Urdu",
-      "cat": "Strange",
-      "date": "Wed, 30 Dec 26 08:08:14 +0500",
-      "photo": ""
-    },
-    {
-      "title": "’نوجوانوں کو سیاست کی طرف راغب کرنا چاہتی ہوں‘: زیرِ جامہ میں اپنے فوٹو شوٹ کا دفاع کرنے والی جاپانی سیاستدان",
-      "link": "https://www.bbc.com/urdu/articles/cxzddny9y24zo?at_medium=RSS&at_campaign=rss",
-      "description": "جاپان کی 33 سالہ سیاستدان کانا شندو کا خیال ہے کہ سیاستدانوں کو اپنی روایتی شناخت سے ہٹ کر بھی لوگوں تک پہنچنے کی کوشش کرنی چاہیے، خصوصاً ان نوجوانوں تک جو سیاسی معاملات میں زیادہ دلچسپی نہیں رکھتے۔",
+      "title": "دبئی: ایرانی میزائلوں سے متاثر ’دنیا کے محفوظ‘ شہر کی کہانی جسے جنگ کا حصہ نہیں بننا تھا",
+      "link": "https://www.bbc.com/urdu/articles/ck7vvzl2v0vdo?at_medium=RSS&at_campaign=rss",
+      "description": "’دبئی میں سب کچھ پہلے جیسا ہے، سوائے اس احساس کے کہ یہاں کچھ نہیں ہو سکتا۔۔‘ دبئی کے بعض علاقوں میں ہوٹل کے کمروں اور رہائشی مکانات کے کرایوں میں تقریباً 15 سے 20 فیصد کمی آئی ہے، مگر کیا اب بھی دبئی محفوظ ہے؟",
       "source": "BBC Urdu",
+      "cat": "Middle East",
+      "date": "Wed, 30 Dec 2026 09:50:00 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4622/live/60d0b380-0394-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "title": "نئے سال کی آمد پر واٹس ایپ کا صارفین کے لیے دلچسپ سرپرائز",
+      "link": "https://www.express.pk/story/2851859/whatsapp-adds-a-new-year-2851859",
+      "description": "فیچر اینڈرائیڈ اور آئی فون صارفین کے لیے مرحلہ وار جاری کیا جارہا ہے",
+      "source": "Express Urdu",
       "cat": "Strange",
-      "date": "Tue, 29 Dec 2026 12:59:27 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0ed5/live/c2ba6880-0375-11f2-b462-6bbda1ac84cb.jpg"
+      "date": "Wed, 30 Dec 26 17:00:44 +0500",
+      "photo": ""
+    },
+    {
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "description": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+      "source": "BBC World",
+      "cat": "Strange",
+      "date": "Wed, 30 Dec 2026 19:17:46 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg"
     }
   ],
   "sources": [
@@ -343,7 +336,8 @@
     {
       "source": "Dunya Urdu",
       "added": 0,
-      "ok": true
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "BBC Urdu",
@@ -352,7 +346,7 @@
     },
     {
       "source": "BBC World",
-      "added": 35,
+      "added": 29,
       "ok": true
     },
     {
@@ -363,8 +357,9 @@
     },
     {
       "source": "CNN",
-      "added": 35,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Sports Pakistan",
@@ -373,8 +368,9 @@
     },
     {
       "source": "Pakistan Economy",
-      "added": 35,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Pakistan Crime",
