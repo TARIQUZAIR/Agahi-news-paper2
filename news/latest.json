@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T05:11:01.123053+00:00",
-  "count": 31,
+  "generated_at": "2027-01-01T14:26:54.089385+00:00",
+  "count": 34,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -12,107 +12,106 @@
     "Strange": 2
   },
   "shortages": {
-    "Sports": 3,
     "Strange": 1
   },
   "items": [
     {
-      "title": "مریم نواز نے 2027 کو پنجاب میں اے آئی کا سال قرار دے دیا",
-      "link": "https://www.express.pk/story/2852073/maryam-nawaz-new-year-message-2027-2852073",
-      "description": "وزیراعلیٰ پنجاب کا نئے سال پر پیغام، 2027 میں ترقی اور عوامی خدمت کے نئے ریکارڈ قائم کرنے کے عزم کا اظہار",
+      "title": "پوڈ کاسٹ میں غیر اخلاقی گفتگو، علی گل پیر سمیت 3 میزبانوں کو عارضی ریلیف",
+      "link": "https://www.express.pk/story/2852159/immoral-conversation-in-podcast-temporary-relief-for-3-hosts-including-ali-gul-pir-2852159",
+      "description": "سندھ ہائی کورٹ نے این سی سی آئی اے کو پوڈکاسٹ میزبانوں کو حراست میں لینے اور ہراساں کرنے سے روک دیا",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Fri, 01 Jan 27 04:43:32 +0500",
+      "date": "Fri, 01 Jan 27 12:23:42 +0500",
       "photo": ""
     },
     {
-      "title": "لاہور ہائیکورٹ نے سال 2026 کی کارکردگی رپورٹ جاری کردی",
-      "link": "https://www.express.pk/story/2852072/lahore-high-court-performance-report-2026-2852072",
-      "description": "چیف جسٹس عالیہ نیلم کی قیادت میں 2026 کے دوران ایک لاکھ 81 ہزار سے زائد مقدمات نمٹائے گئے",
+      "title": "پاکستان کا چین پر مالیاتی انحصار میں تبدیلی کا تاثر بے بنیاد ہے، وزارت خزانہ",
+      "link": "https://www.express.pk/story/2852158/the-impression-of-a-shift-in-pakistans-financial-reliance-on-china-is-baseless-says-the-ministry-of-finance-2852158",
+      "description": "ایک تجارتی مالیاتی فیصلے کو پاک چین تعلقات میں تبدیلی سے جوڑنا حقائق کے منافی ہے",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 31 Dec 26 23:43:27 +0000",
+      "date": "Fri, 01 Jan 27 07:02:02 +0000",
       "photo": ""
     },
     {
-      "title": "خوش آمدید 2027؛ کراچی، لاہور، اسلام آباد تک نئے سال کا پہلا سورج نئی امیدوں اور دعاؤں کے ساتھ طلوع",
-      "link": "https://www.express.pk/story/2852070/welcome-2027-the-first-sun-of-the-new-year-rises-from-karachi-to-lahore-with-new-hopes-and-prayers-2852070",
-      "description": "مساجد میں ملکی سلامتی، ترقی، خوشحالی اور امن کے لیے خصوصی دعائیں کی گئیں",
+      "title": "جامعہ کراچی میں نیو ٹیچرز فلیٹس کے قریب جھاڑیوں میں اچانک آگ بھڑک اٹھی",
+      "link": "https://www.express.pk/story/2852153/fire-near-karachi-university-2852153",
+      "description": "دو فائر ٹینڈرز کی مدد سے آگ پر بروقت قابو پالیا گیا، ریسکیو حکام",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 31 Dec 26 21:18:04 +0000",
+      "date": "Fri, 01 Jan 27 11:33:18 +0500",
       "photo": ""
     },
     {
-      "title": "قطب شمالی کی سرد ہواؤں کا پاکستان پر وار، کراچی میں بھی شدید سردی کا امکان",
-      "link": "https://www.express.pk/story/2852065/cold-winds-from-the-north-pole-hit-pakistan-severe-cold-likely-in-karachi-too-2852065",
-      "description": "نیا سلسلہ کراچی سمیت دیہی سندھ میں سرما کی بارشوں کا سبب بن سکتا ہے",
+      "title": "پاکستان نے افغانستان میں انسداد دہشتگردی آپریشن سے متعلق بھارتی بیان مسترد کردیا",
+      "link": "https://www.express.pk/story/2852139/pakistan-state-department-weekly-media-breifing-2852139",
+      "description": "افغانستان کے ساتھ دوستانہ تعلقات چاہتے ہیں لیکن ملکی سلامتی پر کوئی سمجھوتہ نہیں ہوسکتا، ترجمان دفتر خارجہ",
       "source": "Express Urdu",
       "cat": "National",
-      "date": "Thu, 31 Dec 26 18:38:59 +0000",
+      "date": "Fri, 01 Jan 27 05:24:38 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی، ڈی ایچ اے فیز 8 میں رہائشی عمارت میں لگی آگ پر قابو پا لیا گیا",
-      "link": "https://www.express.pk/story/2852064/a-fire-that-broke-out-in-a-residential-building-in-dha-phase-8-karachi-has-been-brought-under-control-2852064",
-      "description": "رہائشی عمارت خالی تھی، جس کے باعث کوئی جانی نقصان نہیں ہوا، ریسکیو حکام",
-      "source": "Express Urdu",
+      "title": "پاکستان کا افغانستان میں 163 حملوں کا دعویٰ، بڑھتی شدت پسندی اور حکومتی حکمت عملی پر اٹھتے سوال: کیا اسلام آباد کو ’کابل پالیسی‘ بدلنا ہو گی؟",
+      "link": "https://www.bbc.com/urdu/articles/crwyy6w4xx82o?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستان نے سنہ 2026 میں افغانستان کے اندر 163 حملوں اور 871 شدت پسندوں کی ہلاکت کا دعویٰ کیا ہے، جبکہ افغان طالبان کا کہنا ہے کہ ان کارروائیوں میں بڑی تعداد میں عام شہری مارے گئے۔ بلوچستان میں بڑھتے شدت پسند حملوں کے درمیان سوال یہ ہے کہ کیا سرحد پار فوجی کارروائیوں سے پاکستان کو مطلوبہ نتائج ملے یا اب اسلام آباد کو اپنی حکمتِ عملی بدلنے کی ضرورت ہے؟",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Thu, 31 Dec 26 23:11:37 +0500",
-      "photo": ""
+      "date": "Fri, 01 Jan 2027 11:45:03 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/599c/live/edc17c00-05d5-11f2-8284-810c579fb08b.jpg"
     },
     {
-      "title": "اتحادیوں کا دباؤ، پنجاب کے سیاسی منظر نامے میں دراڑیں واضح",
-      "link": "https://www.express.pk/story/2852059/pressure-from-allies-cracks-in-punjabs-political-landscape-become-clear-2852059",
-      "description": "مریم پر طیارے پر تنقید، بیٹی کو مہنگی مرسڈیز کا تحفہ، حمزہ کی فعال سیاست میں واپسی",
-      "source": "Express Urdu",
+      "title": "’ایسی بیان بازی سے انڈیا، افغانستان یا کسی دوسرے دشمن کو فائدہ پہنچ سکتا ہے‘: امت شاہ کے بیان پر خواجہ آصف اور پیپلز پارٹی آمنے سامنے",
+      "link": "https://www.bbc.com/urdu/articles/cw3dd4vgjnrxo?at_medium=RSS&at_campaign=rss",
+      "description": "انڈیا کے وزیرِ داخلہ امت شاہ کے پاکستان کی تقسیم سے متعلق بیان پر پاکستان کے وزیرِ دفاع خواجہ آصف کے ردعمل نے حکمران اتحاد میں ایک نیا سیاسی تنازع کھڑا کر دیا ہے۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Thu, 31 Dec 26 22:17:57 +0500",
-      "photo": ""
+      "date": "Fri, 01 Jan 2027 13:08:59 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/01fc/live/a90c0900-05e3-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "2026اور2027کے امکانات",
-      "link": "https://www.express.pk/story/2852051/2026-aur-2027-ke-imkanaat-2852051",
-      "description": "جہاں تک پاکستان کی سیکیورٹی اور اس سے جڑی دہشت گردی کے خاتمہ کا تعلق ہے یہ چیلنج اگلے برس بھی ختم نہیں ہوگا",
-      "source": "Express Urdu",
+      "title": "’پاکستان کوئی فوجی ریاست نہیں، فوج کا کردار آئین کے تحت متعین ہے‘: ڈی جی آئی ایس پی آر",
+      "link": "https://www.bbc.co.uk/urdu/live/cqm22e4kr17yt?at_medium=RSS&at_campaign=rss",
+      "description": "امریکی صحافی کیٹلن ڈورنبس کو دیے گئے ایک انٹرویو میں ڈی جی آئی ایس پی آر نے پاکستان اور افغانستان کے تعلقات، انڈیا کے ساتھ ممکنہ فوجی کشیدگی، دہشت گردی، امریکہ اور چین کے ساتھ تعلقات اور پاکستان میں فوج کے کردار سمیت مختلف امور پر بات کی۔ ڈی جی آئی ایس پی آر نے الزام عائد کیا کہ افغانستان میں موجود بعض مسلح گروہ انڈیا کی پشت پناہی سے پاکستان میں دہشت گردی کر رہے ہیں۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Thu, 31 Dec 26 20:58:30 +0500",
-      "photo": ""
+      "date": "",
+      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/83f3/live/d68c7ff0-05dd-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "الوداع 2026: پاکستان نئی امیدوں اور عزم کے ساتھ سال 2027 میں داخل",
-      "link": "https://www.express.pk/story/2852042/pakistan-step-forward-and-welcome-new-year-2027-2852042",
-      "description": "کراچی، لاہور، پشاور، اسلام آباد سمیت دیگر علاقوں میں نئے سال پر شاندار آتشبازی، آسمان رنگ و نور سے جگمگا اٹھا",
-      "source": "Express Urdu",
+      "title": "’یہاں ابوبکر ملے نہ ملے، زریاب والا وائرل لباس ملے گا‘: نئے تنازعات اور پابندیوں کے باوجود پاکستان اور انڈیا کو قریب لانے والی ’سافٹ پاور‘",
+      "link": "https://www.bbc.com/urdu/articles/c9n77xl34n08o?at_medium=RSS&at_campaign=rss",
+      "description": "انڈیا میں لڑکیاں درنجات کے ’ابوبکر‘ کو پسند کرتی ہیں، تو پاکستان میں انڈین فلم ’دھورندر‘ کے گانے شادیوں میں بج رہے ہیں۔۔۔ ایک طرف پابندیاں اور سیاسی کشیدگی، دوسری طرف سرحد پار ڈراموں، فلموں اور موسیقی کا جنون!",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Thu, 31 Dec 26 14:10:42 +0000",
-      "photo": ""
+      "date": "Fri, 01 Jan 2027 08:53:03 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1779/live/a034d2b0-0522-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "title": "جامعہ کراچی سنڈیکیٹ اجلاس، ڈائریکٹوریٹ آف ایفیلیٹڈ کالجز کے قیام کی منظوری دے دی گئی",
-      "link": "https://www.express.pk/story/2852040/ku-2852040",
-      "description": "اجلاس میں یہ بھی فیصلہ کیا گیا ہے کہ تدریسی عملے کی بھرتیوں کے لیے ایک جامع پالیسی مرتب کی جائے گی",
-      "source": "Express Urdu",
+      "title": "بڑھتی ہوئی فوجی طاقت، پاکستان کی حمایت اور انڈیا سے تعلقات: پنٹاگون کی چین پر رپورٹ میں کیا انکشافات کیے گئے ہیں؟",
+      "link": "https://www.bbc.com/urdu/articles/ckzdd3v25jn1o?at_medium=RSS&at_campaign=rss",
+      "description": "پاکستان اور انڈیا کے بارے میں امریکی رپورٹ میں کیا کہا گیا ہے اور چین نے کون سی نئی فوجی صلاحیتیں حاصل کی ہیں؟",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Thu, 31 Dec 26 17:57:50 +0500",
-      "photo": ""
+      "date": "Thu, 31 Dec 2026 04:49:59 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bd4d/live/25104db0-04d4-11f2-a95c-9f28714ffc97.png"
     },
     {
-      "title": "لاہور میں ایم کیو ایم نہیں اس لیے وہ کراچی سے زیادہ ترقی یافتہ ہے، وزیر بلدیات سندھ",
-      "link": "https://www.express.pk/story/2852039/nasir-hussain-shah-taunt-mqm-compare-karachi-and-lahore-2852039",
-      "description": "لاہور بھی ہمارا شہر ہے اور وہاں ترقیاتی کام ہونے پر ہمیں خوشی ہوتی ہے، ناصر حسین شاہ",
-      "source": "Express Urdu",
+      "title": "نو سال قبل صوابی سے لاپتہ ہونے والا نوجوان جو افغانستان میں کابل کی سڑک سے ملا",
+      "link": "https://www.bbc.com/urdu/articles/c5lyyn423d7do?at_medium=RSS&at_campaign=rss",
+      "description": "ابراہیم ان نو برسوں میں کہاں رہے، وہ صوابی سے کابل کیسے پہنچے اور پھر اُن کے ساتھ کیا کچھ ہوا، یہ سوال ابراہیم کے پاکستان پہنچنے کے باوجود اب بھی جواب طلب ہیں۔",
+      "source": "BBC Urdu",
       "cat": "National",
-      "date": "Thu, 31 Dec 26 12:41:00 +0000",
-      "photo": ""
+      "date": "Wed, 30 Dec 2026 03:53:10 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e7d3/live/b407bd80-03a5-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "title": "دفاعِ وطن، قومی یکجہتی اور قومی سلامتی",
-      "link": "https://www.express.pk/story/2852047/difa-e-watan-qaumi-yakjehti-aur-qaumi-salamti-2852047",
-      "description": "پاکستان ایک طویل عرصے سے دہشت گردی کے خلاف بھاری قیمت ادا کرتا آیا ہے",
+      "title": "لاہور:حکومت شہر میں ایل پی جی کی سرکاری قیمت پر فروخت کرانے میں ناکام",
+      "link": "https://www.express.pk/story/2852148/lahore-government-fails-to-ensure-sale-of-lpg-at-official-price-in-the-city-2852148",
+      "description": "مارکیٹ ذرائع نے کہا کہ ایل پی جی کی سرکاری قیمت 308 روپے ہے",
       "source": "Express Urdu",
       "cat": "Economy",
-      "date": "Thu, 31 Dec 26 20:46:26 +0500",
+      "date": "Fri, 01 Jan 27 05:56:55 +0000",
       "photo": ""
     },
     {
@@ -134,157 +133,184 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7224/live/dae0a780-041f-11f2-a84e-25f0ef83c790.png"
     },
     {
-      "title": "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDJ0cmZEcWJzYlRBVUVCNkNpa2tHZFRoN0lwcmpEd1lITUdVYnJ2Q3BTT0IyNWdBQnRTWEIwQ2prZEdrVHpHaEJTWW1Oc3NkSWdTbmpNbTlhYlE1R0hTeE94dVl6dXE0VTZkalZ4SHRDdXhxcC1ORWFSWUQzVmpVWGZHMW1JWmRTdG0wblNJMzB2eE1TVTlwWjZVY3o0Sy11UlhvaTJ0WmRUOWlPM0haa0hGQQ?oc=5",
-      "description": "Pakistan Economy Grows Faster Than Expected as Recovery Builds Bloomberg.com",
+      "title": "Pakistan’s Economy Grows 3.84%, Beating Forecasts as Agriculture Drives Recovery - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE05LUc4SVpRazdKYWs3NEc4NzRCeUcwMi1yUlVCZGoxLVVlSzlMeW55VjI5NjZPSE9xYzlj?oc=5",
+      "description": "Pakistan’s Economy Grows 3.84%, Beating Forecasts as Agriculture Drives Recovery Howl.Link",
+      "source": "Sports Pakistan",
+      "cat": "Economy",
+      "date": "Thu, 31 Dec 2026 06:29:55 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Pakistan economy fails to take off amid Mideast war, energy shocks in 2026 - Business Recorder",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNnVkeUVja1ZpZkZqdnFoQ1hhMWpNMzlrdnlDRklLSEtHUk9oNjNJTGZSVzRhVmtteVFhV052d1l4NHllRmN0RC1FWlVvMEdMM0VKZTZvN1VnUE1Xa3RqZnpxNjFqUzNUUXJoWTdVVklIOG5FQ18xR01Md1JkajRJSzcxOGtxNjJ0bGN6WmZiNDNFMTROaFpVZG5lcjBnRy16Y2ppNDBlVTF5azUxVVd0UHY5d9IBVkFVX3lxTFBTU2liVXZvM1JCZm5oNUxjd21IaUs3Nkw0ZWxRZXRLaUptaGhOd0EtMDNnXzZRRXpOR3U4MlJXMEJhbDVTMWxld2tQVTduMkdabVhyc1dR?oc=5",
+      "description": "Pakistan economy fails to take off amid Mideast war, energy shocks in 2026 Business Recorder",
       "source": "Pakistan Economy",
       "cat": "Economy",
-      "date": "Wed, 30 Dec 2026 10:26:38 GMT",
+      "date": "Fri, 01 Jan 2027 13:41:25 GMT",
       "photo": ""
     },
     {
-      "title": "Pakistan Economy 2027 Hope, Risks and Rising Debt Concerns | News Insight with Amir Zia - Aaj TV",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IMElfMUVWZ3FuM21MMWdjd25GWjJyQUtfenktLUhHQllhMngwcXo2dUI1NWRWZEc3QzM1UGtOVXlXNEYxTEd3MlNpRU3SAUxBVV95cUxOSDBJXzFFVmdxbjNtTDFnY3duRloyckFLX3p5LS1IR0JZYTJ4MHF6NnVCNTVkVmRHN0MzNVBrTlV5VzRGMUxHdzJTaUVN?oc=5",
-      "description": "Pakistan Economy 2027 Hope, Risks and Rising Debt Concerns | News Insight with Amir Zia Aaj TV",
-      "source": "Pakistan Economy",
-      "cat": "Economy",
-      "date": "Thu, 31 Dec 2026 17:52:03 GMT",
-      "photo": ""
-    },
-    {
-      "title": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 2 ملزمان زخمی حالت میں گرفتار",
-      "link": "https://www.express.pk/story/2852069/karachi-police-encounters-in-various-parts-of-the-city-2-suspects-arrested-in-injured-condition-2852069",
-      "description": "زخمی ملزمان کو طبی امداد کے لیے اسپتال منتقل کر دیا گیا",
+      "title": "لاہور میں اسکوٹی سوار لڑکی پر تشدد کی ویڈیو وائرل، برطانوی شہریت کا حامل ملزم گرفتار",
+      "link": "https://www.express.pk/story/2852151/video-of-girl-assaulted-while-riding-scooter-in-lahore-goes-viral-british-national-arrested-2852151",
+      "description": "ملزم نے لڑکی کو بالوں سے پکڑ کر اسکوٹی سے نیچے گرایا، گالیاں دیں اور مکے و تھپڑ مارے",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Fri, 01 Jan 27 01:51:10 +0500",
+      "date": "Fri, 01 Jan 27 06:16:49 +0000",
       "photo": ""
     },
     {
-      "title": "کراچی میں ہوائی فائرنگ سے 13 سالہ بچے کی ہلاکت، ملزم اسلحے سمیت گرفتار",
-      "link": "https://www.express.pk/story/2852067/13-year-old-boy-killed-in-aerial-firing-in-karachi-suspect-arrested-with-weapons-2852067",
-      "description": "ملزم سے ہوائی فائرنگ میں استعمال ہونے والا اسلحہ بھی برآمد کرگیا، پولیس",
+      "title": "کراچی: سول اسپتال کے قریب رکشے سے گر کر پولیس سب انسپکٹر جاں بحق",
+      "link": "https://www.express.pk/story/2852136/police-officer-died-in-karachi-2852136",
+      "description": "والد کی طبیعت رات سے ناساز تھی، اسپتال جاتے ہوئے دل کا دورہ پڑنے سے موت ہوئی، بیٹا",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Thu, 31 Dec 26 19:07:46 +0000",
+      "date": "Fri, 01 Jan 27 10:00:12 +0500",
       "photo": ""
     },
     {
-      "title": "کراچی، سال نو کے موقع پر ہوائی فائرنگ میں پولیس افسر بھی ملوث نکلا",
-      "link": "https://www.express.pk/story/2852062/karachi-police-officer-found-to-be-involved-in-aerial-firing-on-new-years-eve-2852062",
-      "description": "پولیس افسر کے قبضے سے 30 بور پستول بھی برآمد کرلیا گیا ہے",
-      "source": "Express Urdu",
+      "title": "برقمبر میں جنازے پر خودکش حملہ: انسانی سر کی شناخت کا معمہ اور ایک روز قبل دو افراد کی ’ٹارگٹ کلنگ‘",
+      "link": "https://www.bbc.com/urdu/articles/cmx2206e5777o?at_medium=RSS&at_campaign=rss",
+      "description": "خیبر پختونخوا کے ضلع خیبر میں 24 دسمبر کو ایک جنازے کے دوران ہونے والے خودکش حملے کی تحقیقات جاری ہیں اور پولیس حکام کے مطابق جائے وقوعہ سے ملنے والے انسانی سر کی شناخت ممکن نہیں ہو سکی ہے۔",
+      "source": "BBC Urdu",
       "cat": "Crime",
-      "date": "Thu, 31 Dec 26 17:55:36 +0000",
-      "photo": ""
+      "date": "Fri, 01 Jan 2027 03:38:56 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8f95/live/03b09ef0-053c-11f2-8e14-a1e28a27d465.jpg"
     },
     {
-      "title": "کراچی میں سال نو کی آمد پر ہوائی فائرنگ سے دو بچے جاں بحق، خواتین سمیت 26 شہری زخمی",
-      "link": "https://www.express.pk/story/2852046/20-citizens-including-women-and-two-children-injured-by-aerial-firing-in-karachi-on-the-arrival-of-the-new-year-2852046",
-      "description": "کراچی کے مختلف علاقوں سے ہوائی فائرنگ کے الزام میں 110 سے زائد ملزمان اسلحے سمیت گرفتار",
-      "source": "Express Urdu",
+      "title": "اسلام آباد میں ملنے والی جلی ہوئی لاش، خون کے قطرے اور بوتل کا ڈھکن: پولیس ملزمان تک کیسے پہنچی؟",
+      "link": "https://www.bbc.com/urdu/articles/cm3667k13dwyo?at_medium=RSS&at_campaign=rss",
+      "description": "اس مقدمے کے تفتیشی افسر اور تھانہ ترنول کے سٹیشن ہاؤس افسر (ایس ایچ او) عامر حیات نے بی بی سی کو بتایا کہ پولیس کو اطلاع ملی تھی کہ پنڈ پڑیاں کے قریب ایک خالی جگہ پر لاش پڑی ہوئی ہے۔ ان کے مطابق جب پولیس موقع پر پہنچی تو لاش مکمل طور پر جل چکی تھی اور اس کی حالت ایسی تھی کہ یہ شناخت کرنا بھی ممکن نہیں تھا کہ لاش کسی مرد کی ہے یا عورت کی۔",
+      "source": "BBC Urdu",
       "cat": "Crime",
-      "date": "Thu, 31 Dec 26 15:22:15 +0000",
-      "photo": ""
+      "date": "Thu, 31 Dec 2026 14:19:10 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e279/live/a62729e0-0525-11f2-99bc-6bc8f8b395ce.jpg"
     },
     {
-      "title": "لاہور میں سال 2026 کا آخری اور 2027 کا پہلا مقدمہ کس کے خلاف کیوں درج ہوا؟",
-      "link": "https://www.express.pk/story/2852045/against-whom-and-for-what-reason-was-the-last-case-of-2026-and-the-first-case-of-2027-registered-in-lahore-2852045",
-      "description": "پولیس نے ملزمان کو گرفتار کرکے حوالات میں بند کر دیا ہے",
-      "source": "Express Urdu",
+      "title": "Safe City cameras traced 2,500 vehicles, helped arrest 91 criminals in Karachi: Sindh CM - Dawn",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQmdaZnhldERYOWRVTUZzekVnZHJqWE9vMHBBWnBkX0g3QlBEaUZoUUgtckJhTWoyQnR4S3pFWlJvY0dKUWx0QXc0c29DMTJ3ZXlFM2xzSDlCRldEWGQ2V0pzcGFJY3VhVjE0cS15Ti11QjlYVFBYcVphMXcxSmN3WEJ1bHRxaEpEMXFOdkhZTzBZTFZYaDhxcUZfSnJHc1ZQejFTWQ?oc=5",
+      "description": "Safe City cameras traced 2,500 vehicles, helped arrest 91 criminals in Karachi: Sindh CM Dawn",
+      "source": "Pakistan Crime",
       "cat": "Crime",
-      "date": "Thu, 31 Dec 26 19:58:25 +0500",
+      "date": "Fri, 01 Jan 2027 00:57:32 GMT",
       "photo": ""
     },
     {
-      "title": "بابر اعظم سال 2026 میں سب سے زیادہ ٹیسٹ رنز بنانیوالے پاکستانی کھلاڑی بن گئے",
-      "link": "https://www.express.pk/story/2852035/babar-azam-has-become-the-pakistani-player-with-the-most-test-runs-in-the-year-2026-2852035",
-      "description": "فاسٹ بولر محمد عباس نے سب سے زیادہ 39 وکٹیں حاصل کیں جبکہ صاحبزادہ فرحان نمبر 1 ٹی ٹونٹی بیٹر بنے",
+      "title": "ایشین کرکٹ کونسل کے صدر محسن نقوی نے 2026 کو یادگار سال قرار دے دیا",
+      "link": "https://www.express.pk/story/2852150/acc-president-mohsin-naqvi-declares-2026-a-memorable-year-for-asian-cricket-2852150",
+      "description": "بھارت اے اور پاکستان شاہینز کا میچ ٹورنامنٹ کا سب سے زیادہ دیکھا جانے والا میچ تھا، محسن نقوی",
       "source": "Express Urdu",
       "cat": "Sports",
-      "date": "Thu, 31 Dec 26 16:00:26 +0500",
+      "date": "Fri, 01 Jan 27 11:15:21 +0500",
       "photo": ""
     },
     {
-      "title": "سندھ گیمز: کراچی کے زبیر منیر اور حفصہ نوید تیز ترین ایتھلیٹس بن گئے",
-      "link": "https://www.express.pk/story/2852034/karachis-zubair-munir-and-hafsa-naveed-have-become-the-fastest-athletes-in-sindh-2852034",
-      "description": "سندھ گیمز میں مجموعی طور پر 48 کھیلوں کے مقابلے جاری ہیں",
-      "source": "Express Urdu",
+      "title": "Highest individual scores in List A cricket listed: Saim Ayub equals Rohit Sharma's tally, scripts Pakistan record - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmUwQ0RWZkhrSFFXcHhBMlFucWN0cVBYcW03YXVKcllZeW5KUWRfbjJ5SUt5UTBjQkpzVlU5enlHX1hEa2xiem9TRzY3c3FZc1pZdU1PMHJRMUZBQW5SLVAtN2pOcVh1SWV2VzdxVU92c3VFQl9KUjBDSUItdk1aX2hLVHlNV1Y2T0Q1R1hSRjNjc2gzMDhHU29ISQ?oc=5",
+      "description": "Highest individual scores in List A cricket listed: Saim Ayub equals Rohit Sharma's tally, scripts Pakistan record Yahoo Sports",
+      "source": "Sports Pakistan",
       "cat": "Sports",
-      "date": "Thu, 31 Dec 26 15:55:54 +0500",
+      "date": "Fri, 01 Jan 2027 11:38:24 GMT",
       "photo": ""
     },
     {
-      "title": "پیٹرولیم مصنوعات کی قیمتوں کے تعین کا اعلان، نوٹیفکیشن جاری",
-      "link": "https://www.express.pk/story/2852066/announcement-regarding-the-determination-of-petroleum-product-prices-notification-issued-2852066",
-      "description": "نئی قیمتوں کا اطلاق یکم جنوری 2027 رات 12 بجے تک کے لیے ہوگا",
+      "title": "Pakistan’s Olympic sports face a systemic crisis - The Express Tribune",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVJ4ZFZITGNFYzZwcW96MzV2cXlKY0dqNDFJc2R4MXpPVVpxQzM0MWo0OUdsaDgxWGIwbElCR1Z3bHZrT1ljTHliY2s5WDhDT3NnUWkxcGlvaktmT3puWThJcGhKWFZqQVRmcUxBZ1c0U2NMTE1DanVJZjFxaTU1anNWT3dUZEw3YV9tT9IBlAFBVV95cUxOT0RmZEZtQ01QdldFbjA2b3Z0LWZmUVh2MGY0dVB2ZTk3TTM0d0tYdTFKTWc1ZVRfVXlZWXpreXRldHVIUjZab2s1LVoxOC1oenpCdUp5UFlEdXlPWE0yS3NyZ09SRmhDRVRMNWhkMTBiNnlNVWNLZXM2ajdITWh1MzQtYU1IZHRJQ0VORWJCRGZPR1Ni?oc=5",
+      "description": "Pakistan’s Olympic sports face a systemic crisis The Express Tribune",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Thu, 31 Dec 2026 13:27:18 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Pakistan debutant leads charge - Fox Sports",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT0V4YnRzSHZlTlJiTm91OTcyRlNqOXctWDQ2RzdtcVJ6U0lfaFNpOTQ4VF9oVWpUdmVzM0pvZDRvU3hpOEJiUExVS2dZbjZEYWpadkZEUVFzeGhBS3UxelNBempWX3lsQkxTbE5BYmJiQlFmdmN0WmtvTHBmRG5VUm5aZERTU2hKa2pqS015eG9FeWljd3ZKZUlHS1FLZkpsZlQtRldfMA?oc=5",
+      "description": "Pakistan debutant leads charge Fox Sports",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Fri, 01 Jan 2027 06:18:37 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Saim Ayub smashes 264 as Pakistan domestic match enters List A record books - India Today",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaGJzVGFkTVhrcnZoM1h2eDRULVZKZlp0dnU1Z2hXMFkwcElFTHFqSmM0Y0wxRDVYWjhGUUlBemIyblhPZVJWNVRaVVNxaUxDaDRhYkt2MXU2WDBybkJPTnFhTUc0M05mODVFcmpnSTdnUXlqc1ByRWdHYXhaTlJrMEdYMGVHazNXTlhEYU9hTHBoenlXcUQ2cXQ4MUhoTkdoZFBSQ3BLVkVsb1RVZmNuR2R0Z215REJxRjhvcndDMlVZQkE3cWpJYTlGX07SAdIBQVVfeXFMTUhqTlJQRWRiVkpTWENaTUxhdl9aaUh4bUhIYUtZdGhqU1RuLVNKWERBcml3WXpPS1BDUGNaeGF4MW9sUkVRaGxienNzVVY4UEVQTWJ4OENLXzFYcEkwUFJNeHNVdXhzaDZJdEJCd1R1dm1HUzVOT3VyU3NIeXM1eVNQdlowQzkySlh5ZWFCNW42S2UxZ1RQNnhTQW1wSDNJdTZReThXUFA1a3RjX1lmLUs5eG5lb3NibXJzX0ZYNnFzMU1lbU5vZTdnYV82NUhPMDVB?oc=5",
+      "description": "Saim Ayub smashes 264 as Pakistan domestic match enters List A record books India Today",
+      "source": "Sports Pakistan",
+      "cat": "Sports",
+      "date": "Fri, 01 Jan 2027 09:45:27 GMT",
+      "photo": ""
+    },
+    {
+      "title": "مہنگائی میں مسلسل اضافہ، دسمبر میں سالانہ شرح بڑھ کر 10 فیصد تک پہنچ گئی",
+      "link": "https://www.express.pk/story/2852169/continuous-rise-in-inflation-annual-rate-reached-10-percent-in-december-2852169",
+      "description": "یہ شرح نومبر میں 9.7 فیصد تھی جب کہ دسمبر 2025ء میں یہ شرح 5.61 فیصد ریکارڈ کی گئی تھی",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 31 Dec 26 23:48:20 +0500",
+      "date": "Fri, 01 Jan 27 08:57:42 +0000",
       "photo": ""
     },
     {
-      "title": "غیرقانونی برطرفی پر ملازمین ریلیف کے حقدار ہیں، سپریم کورٹ",
-      "link": "https://www.express.pk/story/2852060/employees-are-entitled-to-relief-in-cases-of-unlawful-dismissal-supreme-court-2852060",
-      "description": "تکنیکی بنیادوں پر کسی کو انصاف سے محروم نہیں کیا جا سکتا، بلدیاتی ملازمین کی اپیلوں پر فیصلہ",
+      "title": "سروا اسلامک سیونگز اکاوٴنٹ کی شرح منافع میں تبدیلی",
+      "link": "https://www.express.pk/story/2852168/change-in-the-profit-rate-for-the-sarwa-islamic-savings-account-2852168",
+      "description": "پانچ سالہ اکاوٴنٹ پر متوقع شرح 12 فیصد، تین سالہ اکاوٴنٹ پر 11.95 فیصد، ایک سالہ اکاوٴنٹ پر 11.92 فیصد جبکہ رننگ اکاوٴنٹ پر شرح 11.92 فیصد مقرر",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 31 Dec 26 17:30:03 +0000",
+      "date": "Fri, 01 Jan 27 08:34:12 +0000",
       "photo": ""
     },
     {
-      "title": "آئی ایم ایف کی ٹیکس وصولیوں کی شرط پوری نہ ہوسکی، 490 ارب کی کمی",
-      "link": "https://www.express.pk/story/2852058/imf-condition-for-tax-collection-could-not-be-met-a-shortfall-of-490-billion-2852058",
-      "description": "دوسری آخری قرض قسط کے لیے ایگزیکٹو بورڈ سے چھوٹ لینا ہوگی، منی بجٹ کا خدشہ",
+      "title": "پمپ مالکان کا وزیراعظم کو خط، پیٹرول کی یومیہ قیمتوں کا نظام ختم کرنے کا مطالبہ",
+      "link": "https://www.express.pk/story/2852166/pump-owners-write-to-the-prime-minister-demanding-the-abolition-of-the-daily-petrol-pricing-system-2852166",
+      "description": "پرانا نظام بحال کیا جائے، قیمتوں میں روزانہ تبدیلی سے مسلسل نقصان ہورہا ہے، زیادہ داموں خریدا گیا پیٹرول کم قیمت پر بیچنا پڑتا ہے، مالکان",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 31 Dec 26 17:12:08 +0000",
+      "date": "Fri, 01 Jan 27 08:07:59 +0000",
       "photo": ""
     },
     {
-      "title": "ای اسکوٹی سروس کی کامیابی پر سوال اٹھنے لگے",
-      "link": "https://www.express.pk/story/2852057/questions-have-begun-to-arise-regarding-the-success-of-the-e-scooter-service-2852057",
-      "description": "شہری اسکوٹی پر ٹریفک میں پھنس جائیں تو سفری اخراجات میں اضافہ ہو سکتا ہے",
+      "title": "سائبر حملے: وزیراعظم کی شہریوں اور مالیاتی اداروں کا ڈیٹا ہر حال میں محفوظ بنانے کی ہدایت",
+      "link": "https://www.express.pk/story/2852164/cyber-attacks-prime-minister-directs-to-secure-data-of-citizens-and-financial-institutions-at-all-times-2852164",
+      "description": "سائبر سیکیورٹی کے قومی اقدامات میں تمام صوبائی حکومتوں کو بھی اعتماد میں لیا جائے، شہباز شریف، سائبر سیکیورٹی کے اہم اجلاس کی صدارت",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 31 Dec 26 16:46:32 +0000",
+      "date": "Fri, 01 Jan 27 07:54:19 +0000",
       "photo": ""
     },
     {
-      "title": "ایران سے متعلق فوری امریکی کارروائی کا کوئی منصوبہ نہیں ہے، ڈونلڈ ٹرمپ",
-      "link": "https://www.express.pk/story/2852071/trump-says-no-immediate-action-planned-on-iran-accuses-tehran-of-misbehaving-2852071",
-      "description": "ٹرمپ کے ایرانی قیادت سے متعلق سخت ریمارکس کے باعث دونوں ممالک کے درمیان کشیدگی برقرار رہنے کا امکان ہے",
+      "title": "غزہ 2026: 580 مریض علاج کے لیے روانگی کے انتظار میں دم توڑ گئے، 5 ہزار 200 بچے ابھی بھی منتظر",
+      "link": "https://www.express.pk/story/2852142/5200-children-in-gaza-await-permission-to-travel-abroad-for-treatment-2852142",
+      "description": "گزشتہ 10 ماہ میں تقریباً 3 ہزار مریضوں کو ہی غزہ سے باہر جانے کا موقع مل سکا",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Fri, 01 Jan 27 04:36:10 +0500",
+      "date": "Fri, 01 Jan 27 05:47:31 +0000",
       "photo": ""
     },
     {
-      "title": "امریکا کے ممکنہ حملے پر ایرانی وزیر خارجہ کا دو ٹوک جواب",
-      "link": "https://www.express.pk/story/2852068/iranian-foreign-ministers-blunt-response-to-possible-us-attack-2852068",
-      "description": "ہماری مسلح افواج مکمل طور پر تیار اور ہائی الرٹ ہیں، عباس عراقچی",
+      "title": "امریکا نے ایران سے منسلک 47 کروڑ 50 لاکھ ڈالر کی کرپٹو کرنسی ضبط کرلی",
+      "link": "https://www.express.pk/story/2852137/us-seizes-475-million-in-iran-linked-cryptocurrency-assets-2852137",
+      "description": "یہ ادائیگیاں نیویارک کی وفاقی عدالت میں دائر پانچ مشترکہ مقدمات میں دیے گئے عدالتی فیصلوں کے تحت کی جا رہی ہیں",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 31 Dec 26 20:39:03 +0000",
+      "date": "Fri, 01 Jan 27 10:07:00 +0500",
       "photo": ""
     },
     {
-      "title": "2026 :پاکستان امن کے علمبردار کے طور پر سامنے آیا",
-      "link": "https://www.express.pk/story/2852061/2026-pakistan-emerged-as-a-champion-of-peace-2852061",
-      "description": "امریکا،ایران میں بیک چینل رابطوں کا آغاز، شہباز شریف نے جنگ بندی کا اعلان کیا",
+      "title": "یمن کے شہر تعز میں حوثیوں کی گولہ باری، 3 افراد ہلاک اور 59 زخمی",
+      "link": "https://www.express.pk/story/2852135/three-killed-59-wounded-in-houthi-shelling-of-yemens-taiz-2852135",
+      "description": "تعز کے مختلف علاقوں میں ہونے والے ان حملوں کے بعد شہریوں کی ہلاکتوں اور زخمیوں کی تعداد میں اضافہ ہوا ہے",
       "source": "Express Urdu",
       "cat": "Middle East",
-      "date": "Thu, 31 Dec 26 17:38:54 +0000",
+      "date": "Fri, 01 Jan 27 09:29:35 +0500",
       "photo": ""
     },
     {
-      "title": "2026 معاشی استحکام اور سفارتی کامیابیوں کا سال",
-      "link": "https://www.express.pk/story/2852038/2026-a-year-of-economic-stability-and-diplomatic-successes-2852038",
-      "description": "سال 2026 میں مکہ جوائنٹ ڈیفنس ایگریمنٹ کے ذریعے حرمین شریفین کی پاسبانی کا شرف پایا",
-      "source": "Express Urdu",
+      "title": "امریکہ کا کیوبا پر حملہ، ہم اب تک کیا جانتے ہیں؟",
+      "link": "https://www.bbc.com/urdu/watch/c6x22rlmj4mgo?at_medium=RSS&at_campaign=rss",
+      "description": "پیر کی علی الصبح امریکی صدر ٹرمپ نے کیوبا پر ’انتہائی درستگی‘ کے ساتھ حملے کرنے کا اعلان کیا تھا۔ ایران اور روس نے امریکی حملے کی مذمت کی ہے۔",
+      "source": "BBC Urdu",
       "cat": "Middle East",
-      "date": "Thu, 31 Dec 26 12:33:29 +0000",
-      "photo": ""
+      "date": "Mon, 28 Dec 2026 20:22:58 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/5711/live/4badeb50-02fc-11f2-996e-cb8d17a9da07.jpg"
     },
     {
       "title": "دوست، رشتہ دار اور شریکِ حیات: آپ کے انتہائی قریبی لوگ بھی آپ کو جلد بوڑھا کر سکتے ہیں، تحقیق",
@@ -330,15 +356,13 @@
     },
     {
       "source": "CNN",
-      "added": 0,
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "added": 35,
+      "ok": true
     },
     {
       "source": "Sports Pakistan",
-      "added": 0,
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "added": 35,
+      "ok": true
     },
     {
       "source": "Pakistan Economy",
@@ -347,7 +371,7 @@
     },
     {
       "source": "Pakistan Crime",
-      "added": 35,
+      "added": 34,
       "ok": true
     }
   ]
