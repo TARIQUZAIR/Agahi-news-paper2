@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T21:11:01.507185+00:00",
-  "count": 35,
+  "generated_at": "2027-01-01T05:11:01.123053+00:00",
+  "count": 31,
   "target": 40,
   "quotas": {
     "National": 10,
@@ -11,8 +11,74 @@
     "Middle East": 4,
     "Strange": 2
   },
-  "shortages": {},
+  "shortages": {
+    "Sports": 3,
+    "Strange": 1
+  },
   "items": [
+    {
+      "title": "مریم نواز نے 2027 کو پنجاب میں اے آئی کا سال قرار دے دیا",
+      "link": "https://www.express.pk/story/2852073/maryam-nawaz-new-year-message-2027-2852073",
+      "description": "وزیراعلیٰ پنجاب کا نئے سال پر پیغام، 2027 میں ترقی اور عوامی خدمت کے نئے ریکارڈ قائم کرنے کے عزم کا اظہار",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Fri, 01 Jan 27 04:43:32 +0500",
+      "photo": ""
+    },
+    {
+      "title": "لاہور ہائیکورٹ نے سال 2026 کی کارکردگی رپورٹ جاری کردی",
+      "link": "https://www.express.pk/story/2852072/lahore-high-court-performance-report-2026-2852072",
+      "description": "چیف جسٹس عالیہ نیلم کی قیادت میں 2026 کے دوران ایک لاکھ 81 ہزار سے زائد مقدمات نمٹائے گئے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 31 Dec 26 23:43:27 +0000",
+      "photo": ""
+    },
+    {
+      "title": "خوش آمدید 2027؛ کراچی، لاہور، اسلام آباد تک نئے سال کا پہلا سورج نئی امیدوں اور دعاؤں کے ساتھ طلوع",
+      "link": "https://www.express.pk/story/2852070/welcome-2027-the-first-sun-of-the-new-year-rises-from-karachi-to-lahore-with-new-hopes-and-prayers-2852070",
+      "description": "مساجد میں ملکی سلامتی، ترقی، خوشحالی اور امن کے لیے خصوصی دعائیں کی گئیں",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 31 Dec 26 21:18:04 +0000",
+      "photo": ""
+    },
+    {
+      "title": "قطب شمالی کی سرد ہواؤں کا پاکستان پر وار، کراچی میں بھی شدید سردی کا امکان",
+      "link": "https://www.express.pk/story/2852065/cold-winds-from-the-north-pole-hit-pakistan-severe-cold-likely-in-karachi-too-2852065",
+      "description": "نیا سلسلہ کراچی سمیت دیہی سندھ میں سرما کی بارشوں کا سبب بن سکتا ہے",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 31 Dec 26 18:38:59 +0000",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، ڈی ایچ اے فیز 8 میں رہائشی عمارت میں لگی آگ پر قابو پا لیا گیا",
+      "link": "https://www.express.pk/story/2852064/a-fire-that-broke-out-in-a-residential-building-in-dha-phase-8-karachi-has-been-brought-under-control-2852064",
+      "description": "رہائشی عمارت خالی تھی، جس کے باعث کوئی جانی نقصان نہیں ہوا، ریسکیو حکام",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 31 Dec 26 23:11:37 +0500",
+      "photo": ""
+    },
+    {
+      "title": "اتحادیوں کا دباؤ، پنجاب کے سیاسی منظر نامے میں دراڑیں واضح",
+      "link": "https://www.express.pk/story/2852059/pressure-from-allies-cracks-in-punjabs-political-landscape-become-clear-2852059",
+      "description": "مریم پر طیارے پر تنقید، بیٹی کو مہنگی مرسڈیز کا تحفہ، حمزہ کی فعال سیاست میں واپسی",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 31 Dec 26 22:17:57 +0500",
+      "photo": ""
+    },
+    {
+      "title": "2026اور2027کے امکانات",
+      "link": "https://www.express.pk/story/2852051/2026-aur-2027-ke-imkanaat-2852051",
+      "description": "جہاں تک پاکستان کی سیکیورٹی اور اس سے جڑی دہشت گردی کے خاتمہ کا تعلق ہے یہ چیلنج اگلے برس بھی ختم نہیں ہوگا",
+      "source": "Express Urdu",
+      "cat": "National",
+      "date": "Thu, 31 Dec 26 20:58:30 +0500",
+      "photo": ""
+    },
     {
       "title": "الوداع 2026: پاکستان نئی امیدوں اور عزم کے ساتھ سال 2027 میں داخل",
       "link": "https://www.express.pk/story/2852042/pakistan-step-forward-and-welcome-new-year-2027-2852042",
@@ -41,93 +107,12 @@
       "photo": ""
     },
     {
-      "title": "پاکستان نے بھارتی تحقیقاتی ادارے کے الزامات کو مسترد کردیا",
-      "link": "https://www.express.pk/story/2852036/pakistan-reject-nni-2026-report-2852036",
-      "description": "پاکستان مخالف بیانیہ بھارتیہ جنتا پارٹی اور آر ایس ایس کے ہندوتوا ایجنڈے کی عکاسی کرتا ہے، ترجمان دفتر خارجہ",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 31 Dec 26 16:17:40 +0500",
-      "photo": ""
-    },
-    {
-      "title": "کراچی میں 2026 کے دوران پیش آنے والے لرزہ خیز واقعات، جنہوں نے شہر کو ہلا کر رکھ دیا",
-      "link": "https://www.express.pk/story/2852033/incidents-that-took-place-in-karachi-during-2026-which-shook-the-city-to-its-core-2852033",
-      "description": "چھ سالہ بچے کو زیادتی کے الزام میں حراست میں لیا گیا، نوجوان کا کٹا ہوا ہاتھ گھر بھیجا گیا",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 31 Dec 26 15:54:41 +0500",
-      "photo": ""
-    },
-    {
-      "title": "سال نو کی تقریب کے دوران پشاور کے ارباب نیاز اسٹیڈیم میں بھگدڑ سے 1 شہری جاں بحق، متعدد زخمی",
-      "link": "https://www.express.pk/story/2852029/a-stampede-occurred-at-peshawars-arbab-niaz-stadium-during-a-new-years-event-leaving-several-people-injured-2852029",
-      "description": "پانچ زخمیوں کو اسپتال منتقل کیے جانے کی تصدیق",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 31 Dec 26 10:20:38 +0000",
-      "photo": ""
-    },
-    {
-      "title": "سال نو کی آمد، کراچی میں ہوائی فائرنگ اور ون ویلنگ پر پابندی",
-      "link": "https://www.express.pk/story/2852024/section-144-impose-in-karachi-2852024",
-      "description": "کمشنر کراچی نے دفعہ 144 کے نفاذ کا نوٹی فکیشن جاری کردیا",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 31 Dec 26 09:58:06 +0000",
-      "photo": ""
-    },
-    {
-      "title": "سندھ کے معروف گلوکار کی گاڑی پر ڈاکوؤں کی فائرنگ",
-      "link": "https://www.express.pk/story/2852019/bandits-open-fire-on-vehicle-of-a-well-known-sindhi-singer-2852019",
-      "description": "گلوکار خانواہن کے نواحی علاقے میں ایک شادی کی تقریب میں شرکت کے بعد واپس جا رہے تھے کہ مسلح افراد نے گھیر لیا",
-      "source": "Express Urdu",
-      "cat": "National",
-      "date": "Thu, 31 Dec 26 14:18:32 +0500",
-      "photo": ""
-    },
-    {
-      "title": "نوشکی میں سرحدی چوکی پر حملے میں سکیورٹی فورسز کے 18 اہلکار ہلاک: آئی ایس پی آر",
-      "link": "https://www.bbc.co.uk/urdu/live/cw5yy0z9l7lzt?at_medium=RSS&at_campaign=rss",
-      "description": "پاکستانی فوج کا کہنا ہے کہ افغان سرحد کے قریب واقع صوبہ بلوچستان کے علاقے نوشکی میں سکیورٹی فورسز کی چوکی پر عسکریت پسندوں کے حملے میں 18 اہلکاروں کی ہلاکت ہوئی ہے۔ فوج کے شعبہ تعلقات عامہ آئی ایس پی آر نے ایک بیان میں بتایا کہ عسکریت پسندوں نے پاکستان اور افغانستان کی سرحد پر نوشکی کے شمال میں واقع عینی کے علاقے میں سکیورٹی فورسز کی ایک چوکی پر حملہ کیا۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "",
-      "photo": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df0e/live/52122ae0-0533-11f2-99bc-6bc8f8b395ce.jpg"
-    },
-    {
-      "title": "’ہمارا صوبہ ایک تجربہ گاہ ہے‘: خیبر پختونخوا میں گورنر راج اور بدامنی کے خوف نے نوجوان خواتین کو کیسے متاثر کیا؟",
-      "link": "https://www.bbc.com/urdu/articles/cqlyy2dxvmnmo?at_medium=RSS&at_campaign=rss",
-      "description": "تعلیم میں رکاوٹیں، بدامنی کا خوف، سیاسی بے یقینی اور ملک چھوڑنے کی خواہش: بی بی سی اُردو کی اس خصوصی رپورٹ میں پڑھیے کہ پشاور، سوات اور لنڈی کوتل کی نوجوان خواتین کیا سوچ رہی ہیں۔",
-      "source": "BBC Urdu",
-      "cat": "National",
-      "date": "Thu, 31 Dec 2026 11:57:09 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dd44/live/24e480f0-050f-11f2-8c99-63d4bb1b0bbe.jpg"
-    },
-    {
       "title": "دفاعِ وطن، قومی یکجہتی اور قومی سلامتی",
       "link": "https://www.express.pk/story/2852047/difa-e-watan-qaumi-yakjehti-aur-qaumi-salamti-2852047",
       "description": "پاکستان ایک طویل عرصے سے دہشت گردی کے خلاف بھاری قیمت ادا کرتا آیا ہے",
       "source": "Express Urdu",
       "cat": "Economy",
       "date": "Thu, 31 Dec 26 20:46:26 +0500",
-      "photo": ""
-    },
-    {
-      "title": "2026 میں پاکستانی روپیہ ڈالر سمیت اہم عالمی کرنسیوں کے مقابلے میں مستحکم رہا",
-      "link": "https://www.express.pk/story/2852028/in-2026-the-pakistani-rupee-remained-stable-against-major-global-currencies-including-the-dollar-2852028",
-      "description": "انٹربینک مارکیٹ میں جمعرات کو بھی روپے کی قدر مستحکم رہی",
-      "source": "Express Urdu",
-      "cat": "Economy",
-      "date": "Thu, 31 Dec 26 10:18:12 +0000",
-      "photo": ""
-    },
-    {
-      "title": "کراچی میں سال بھر آٹے کا مستقل بحران برقرار رہا، فی کلو قیمت 220 روپے ہوگئی",
-      "link": "https://www.express.pk/story/2852020/a-persistent-flour-crisis-continued-in-karachi-throughout-the-year-with-the-price-reaching-220-rupees-per-kilogram-2852020",
-      "description": "گندم کی مصنوعی قلت، بین الصوبائی ترسیل پر پابندی سے منافع خوروں نے بھرپور استفادہ کیا",
-      "source": "Express Urdu",
-      "cat": "Economy",
-      "date": "Thu, 31 Dec 26 14:41:57 +0500",
       "photo": ""
     },
     {
@@ -140,21 +125,66 @@
       "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cddd/live/ce0ef7d0-051b-11f2-8926-5b8e201ee494.jpg"
     },
     {
-      "title": "عمران خان کا دستخط شدہ بیٹ تقریباً 18 کروڑ روپے میں نیلام، کراچی میں شوکت خانم کا افتتاح اور سٹیج پر ’خالی کرسی‘",
-      "link": "https://www.bbc.com/urdu/articles/ckqxx4j4zp3yo?at_medium=RSS&at_campaign=rss",
-      "description": "عمران خان نے اپنی والدہ شوکت خانم کی کینسر سے وفات کے بعد پاکستان میں کینسر کے علاج کے لیے ہسپتال قائم کرنے کا منصوبہ شروع کیا تھا۔ تین دہائیوں سے زیادہ عرصے کے دوران یہ منصوبہ لاہور اور پشاور کے بعد اب کراچی تک پھیل چکا ہے۔",
+      "title": "’اب اچھی خبریں آنا شروع ہو جائیں گی‘: پاکستان اور خلیج تعاون کونسل کے درمیان ’فری ٹریڈ معاہدہ‘ کیوں اہم ہے؟",
+      "link": "https://www.bbc.com/urdu/articles/c6wyygzjkqx3o?at_medium=RSS&at_campaign=rss",
+      "description": "جی سی سی کے ساتھ فری ٹریڈ معاہدے سے کون سی پاکستانی مصنوعات کی برآمد بڑھ سکتی ہے اور پاکستانی ایکسپورٹرز کو کن چیلنجز کا سامنا ہو گا؟",
       "source": "BBC Urdu",
       "cat": "Economy",
-      "date": "Wed, 30 Dec 2026 15:22:38 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/301d/live/4b205b90-0460-11f2-bf77-69cfcc2b6d8b.jpg"
+      "date": "Wed, 30 Dec 2026 07:23:22 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7224/live/dae0a780-041f-11f2-a84e-25f0ef83c790.png"
     },
     {
-      "title": "کراچی میں سال نو کی آمد پر ہوائی فائرنگ سے دو بچوں اور خواتین سمیت 23 شہری زخمی",
-      "link": "https://www.express.pk/story/2852046/20-citizens-including-women-and-two-children-injured-by-aerial-firing-in-karachi-on-the-arrival-of-the-new-year-2852046",
-      "description": "کراچی کے مختلف علاقوں سے 50 سے زائد ملزمان اسلحے سمیت گرفتار",
+      "title": "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSDJ0cmZEcWJzYlRBVUVCNkNpa2tHZFRoN0lwcmpEd1lITUdVYnJ2Q3BTT0IyNWdBQnRTWEIwQ2prZEdrVHpHaEJTWW1Oc3NkSWdTbmpNbTlhYlE1R0hTeE94dVl6dXE0VTZkalZ4SHRDdXhxcC1ORWFSWUQzVmpVWGZHMW1JWmRTdG0wblNJMzB2eE1TVTlwWjZVY3o0Sy11UlhvaTJ0WmRUOWlPM0haa0hGQQ?oc=5",
+      "description": "Pakistan Economy Grows Faster Than Expected as Recovery Builds Bloomberg.com",
+      "source": "Pakistan Economy",
+      "cat": "Economy",
+      "date": "Wed, 30 Dec 2026 10:26:38 GMT",
+      "photo": ""
+    },
+    {
+      "title": "Pakistan Economy 2027 Hope, Risks and Rising Debt Concerns | News Insight with Amir Zia - Aaj TV",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IMElfMUVWZ3FuM21MMWdjd25GWjJyQUtfenktLUhHQllhMngwcXo2dUI1NWRWZEc3QzM1UGtOVXlXNEYxTEd3MlNpRU3SAUxBVV95cUxOSDBJXzFFVmdxbjNtTDFnY3duRloyckFLX3p5LS1IR0JZYTJ4MHF6NnVCNTVkVmRHN0MzNVBrTlV5VzRGMUxHdzJTaUVN?oc=5",
+      "description": "Pakistan Economy 2027 Hope, Risks and Rising Debt Concerns | News Insight with Amir Zia Aaj TV",
+      "source": "Pakistan Economy",
+      "cat": "Economy",
+      "date": "Thu, 31 Dec 2026 17:52:03 GMT",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، شہر کے مختلف علاقوں میں پولیس مقابلے، 2 ملزمان زخمی حالت میں گرفتار",
+      "link": "https://www.express.pk/story/2852069/karachi-police-encounters-in-various-parts-of-the-city-2-suspects-arrested-in-injured-condition-2852069",
+      "description": "زخمی ملزمان کو طبی امداد کے لیے اسپتال منتقل کر دیا گیا",
       "source": "Express Urdu",
       "cat": "Crime",
-      "date": "Thu, 31 Dec 26 20:22:15 +0500",
+      "date": "Fri, 01 Jan 27 01:51:10 +0500",
+      "photo": ""
+    },
+    {
+      "title": "کراچی میں ہوائی فائرنگ سے 13 سالہ بچے کی ہلاکت، ملزم اسلحے سمیت گرفتار",
+      "link": "https://www.express.pk/story/2852067/13-year-old-boy-killed-in-aerial-firing-in-karachi-suspect-arrested-with-weapons-2852067",
+      "description": "ملزم سے ہوائی فائرنگ میں استعمال ہونے والا اسلحہ بھی برآمد کرگیا، پولیس",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Thu, 31 Dec 26 19:07:46 +0000",
+      "photo": ""
+    },
+    {
+      "title": "کراچی، سال نو کے موقع پر ہوائی فائرنگ میں پولیس افسر بھی ملوث نکلا",
+      "link": "https://www.express.pk/story/2852062/karachi-police-officer-found-to-be-involved-in-aerial-firing-on-new-years-eve-2852062",
+      "description": "پولیس افسر کے قبضے سے 30 بور پستول بھی برآمد کرلیا گیا ہے",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Thu, 31 Dec 26 17:55:36 +0000",
+      "photo": ""
+    },
+    {
+      "title": "کراچی میں سال نو کی آمد پر ہوائی فائرنگ سے دو بچے جاں بحق، خواتین سمیت 26 شہری زخمی",
+      "link": "https://www.express.pk/story/2852046/20-citizens-including-women-and-two-children-injured-by-aerial-firing-in-karachi-on-the-arrival-of-the-new-year-2852046",
+      "description": "کراچی کے مختلف علاقوں سے ہوائی فائرنگ کے الزام میں 110 سے زائد ملزمان اسلحے سمیت گرفتار",
+      "source": "Express Urdu",
+      "cat": "Crime",
+      "date": "Thu, 31 Dec 26 15:22:15 +0000",
       "photo": ""
     },
     {
@@ -164,33 +194,6 @@
       "source": "Express Urdu",
       "cat": "Crime",
       "date": "Thu, 31 Dec 26 19:58:25 +0500",
-      "photo": ""
-    },
-    {
-      "title": "کراچی: مختلف ٹریفک حادثات میں 2 افراد جاں بحق، 1 زخمی",
-      "link": "https://www.express.pk/story/2852043/karachi-2-people-killed-1-injured-in-separate-traffic-accidents-2852043",
-      "description": "متعلقہ تھانوں کی پولیس دونوں ٹریفک حادثات کی مزید تحقیقات کر رہی ہے",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Thu, 31 Dec 26 19:17:36 +0500",
-      "photo": ""
-    },
-    {
-      "title": "کوہاٹ پولیس کو قتل کیس میں مطلوب تین اشتہاری یو اے ای سے گرفتار، پاکستان منتقل",
-      "link": "https://www.express.pk/story/2852025/three-proclaimed-offenders-wanted-by-kohat-police-in-a-murder-case-arrested-in-the-uae-and-brought-to-pakistan-2852025",
-      "description": "باجوڑ پولیس کو 2022ء سے مطلوب اشتہاری چارسدہ سے گرفتار",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Thu, 31 Dec 26 10:02:19 +0000",
-      "photo": ""
-    },
-    {
-      "title": "سال 2026 میں اسٹریٹ کرائم اور پرتشدد واقعات میں 27 فیصد کمی ہوئی، سندھ پولیس کی کارکردگی رپورٹ",
-      "link": "https://www.express.pk/story/2852022/sindh-police-performance-report-2026-2852022",
-      "description": "صوبے بھر میں جرائم پیشہ عناصر کے خلاف کارروائیوں کے دوران 27 ہزار 667 ڈکیت گرفتار ، 368 مارے بھی گئے۔",
-      "source": "Express Urdu",
-      "cat": "Crime",
-      "date": "Thu, 31 Dec 26 09:47:10 +0000",
       "photo": ""
     },
     {
@@ -212,66 +215,66 @@
       "photo": ""
     },
     {
-      "title": "Pakistan’s Olympic sports face a systemic crisis - The Express Tribune",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdVJ4ZFZITGNFYzZwcW96MzV2cXlKY0dqNDFJc2R4MXpPVVpxQzM0MWo0OUdsaDgxWGIwbElCR1Z3bHZrT1ljTHliY2s5WDhDT3NnUWkxcGlvaktmT3puWThJcGhKWFZqQVRmcUxBZ1c0U2NMTE1DanVJZjFxaTU1anNWT3dUZEw3YV9tT9IBlAFBVV95cUxOT0RmZEZtQ01QdldFbjA2b3Z0LWZmUVh2MGY0dVB2ZTk3TTM0d0tYdTFKTWc1ZVRfVXlZWXpreXRldHVIUjZab2s1LVoxOC1oenpCdUp5UFlEdXlPWE0yS3NyZ09SRmhDRVRMNWhkMTBiNnlNVWNLZXM2ajdITWh1MzQtYU1IZHRJQ0VORWJCRGZPR1Ni?oc=5",
-      "description": "Pakistan’s Olympic sports face a systemic crisis The Express Tribune",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Thu, 31 Dec 2026 13:27:18 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Pakistan to play eight-team Olympic cricket qualifier in Feb 2028 - Geo News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUp2cDBLNkhhelB1TDR0S2dwNFVLQ3NyYVBKUVV2T3FTSUMtZEhlUUJMcFAyMjZPYVN5aG5LNjFGT01wdlJSTk9iaWdBeEVNMW5BaU9OVFBlc0s5M2pvd2lhTnJwR3NfR1hfTTMwM1U3ZnRvTGZMNm5lVF92c0ctdHJVckVVQ2ZRdGJSZTIxSHprNXJ1YldhYUV4QTctbWM?oc=5",
-      "description": "Pakistan to play eight-team Olympic cricket qualifier in Feb 2028 Geo News",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Thu, 31 Dec 2026 15:18:00 GMT",
-      "photo": ""
-    },
-    {
-      "title": "Harsha Bhogle's Test XI Of 2026: Only One Indian Makes Cut, Pakistan Star Also Selected - NDTV Sports",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQWpmV0FqSmdIVGRvVTJrY0xoYXlWYVZBYUFJYnFMRU04YlNSQlprQktJb1M1SnJoRFhzTnpPbTBGODZJQlpNZG9KUzBoOERMazVkMWJ5M05Sa3N1VVZMZXVyZFNZRTFvOURRLUNrT0NEX0ZyNEwzeDlhTThuMHJXclhhWmRNMHNnbElxUVl3WkNyZW1wVnFXdXA1Z0R6Vl9ZcUlaT2F2bkw3LTNLYUFLTXBULW9DV0V1T1JCTjJiSDB1QW8?oc=5",
-      "description": "Harsha Bhogle's Test XI Of 2026: Only One Indian Makes Cut, Pakistan Star Also Selected NDTV Sports",
-      "source": "Sports Pakistan",
-      "cat": "Sports",
-      "date": "Wed, 30 Dec 2026 02:29:14 GMT",
-      "photo": ""
-    },
-    {
-      "title": "2026 ایک جائزہ",
-      "link": "https://www.express.pk/story/2852052/2026-ek-jaiza-2852052",
-      "description": "2026 میں روس،یوکرین جنگ جاری رہی۔ روس نیٹو افواج کو اپنی سرحدوں سے دور رکھنے کے لیے یوکرین پر حملہ آور ہوا تھا",
+      "title": "پیٹرولیم مصنوعات کی قیمتوں کے تعین کا اعلان، نوٹیفکیشن جاری",
+      "link": "https://www.express.pk/story/2852066/announcement-regarding-the-determination-of-petroleum-product-prices-notification-issued-2852066",
+      "description": "نئی قیمتوں کا اطلاق یکم جنوری 2027 رات 12 بجے تک کے لیے ہوگا",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 31 Dec 26 21:01:02 +0500",
+      "date": "Thu, 31 Dec 26 23:48:20 +0500",
       "photo": ""
     },
     {
-      "title": "نیا سال نیا بھونچال",
-      "link": "https://www.express.pk/story/2852048/naya-saal-naya-bhonchal-2852048",
-      "description": "وطن عزیز میں گزشتہ سال کے واقعات پر نظر ڈالیں تو امن و امان، معاشی اور سیاسی حوالے سے بھی صورتحال ابتر رہی",
+      "title": "غیرقانونی برطرفی پر ملازمین ریلیف کے حقدار ہیں، سپریم کورٹ",
+      "link": "https://www.express.pk/story/2852060/employees-are-entitled-to-relief-in-cases-of-unlawful-dismissal-supreme-court-2852060",
+      "description": "تکنیکی بنیادوں پر کسی کو انصاف سے محروم نہیں کیا جا سکتا، بلدیاتی ملازمین کی اپیلوں پر فیصلہ",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 31 Dec 26 20:58:24 +0500",
+      "date": "Thu, 31 Dec 26 17:30:03 +0000",
       "photo": ""
     },
     {
-      "title": "سال 2027 کا پہلا مقدمہ کس پولیس اسٹیشن میں درج ہوا؟",
-      "link": "https://www.express.pk/story/2852044/in-which-police-station-was-the-first-case-of-the-year-2027-registered-2852044",
-      "description": "جرم کرنے والوں کے ساتھ کوئی رعایت نہیں برتی جائے گی، ڈی آئی جی آپریشنز",
+      "title": "آئی ایم ایف کی ٹیکس وصولیوں کی شرط پوری نہ ہوسکی، 490 ارب کی کمی",
+      "link": "https://www.express.pk/story/2852058/imf-condition-for-tax-collection-could-not-be-met-a-shortfall-of-490-billion-2852058",
+      "description": "دوسری آخری قرض قسط کے لیے ایگزیکٹو بورڈ سے چھوٹ لینا ہوگی، منی بجٹ کا خدشہ",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 31 Dec 26 14:38:15 +0000",
+      "date": "Thu, 31 Dec 26 17:12:08 +0000",
       "photo": ""
     },
     {
-      "title": "ہنگامہ آرائی کے بعد قائداعظم یونیورسٹی میں 3 ہفتے کی تعطیلات کا اعلان",
-      "link": "https://www.express.pk/story/2852037/quaid-e-azam-university-announces-3-week-vacation-after-riots-2852037",
-      "description": "انتظامیہ نے نوٹی فکیشن جاری کردیا، تمام ہاسٹلز خالی کروائے جائیں گے، مشتعل افراد جامعہ میں داخل نہیں ہوسکے، انتظامیہ",
+      "title": "ای اسکوٹی سروس کی کامیابی پر سوال اٹھنے لگے",
+      "link": "https://www.express.pk/story/2852057/questions-have-begun-to-arise-regarding-the-success-of-the-e-scooter-service-2852057",
+      "description": "شہری اسکوٹی پر ٹریفک میں پھنس جائیں تو سفری اخراجات میں اضافہ ہو سکتا ہے",
       "source": "Express Urdu",
       "cat": "World",
-      "date": "Thu, 31 Dec 26 16:41:36 +0500",
+      "date": "Thu, 31 Dec 26 16:46:32 +0000",
+      "photo": ""
+    },
+    {
+      "title": "ایران سے متعلق فوری امریکی کارروائی کا کوئی منصوبہ نہیں ہے، ڈونلڈ ٹرمپ",
+      "link": "https://www.express.pk/story/2852071/trump-says-no-immediate-action-planned-on-iran-accuses-tehran-of-misbehaving-2852071",
+      "description": "ٹرمپ کے ایرانی قیادت سے متعلق سخت ریمارکس کے باعث دونوں ممالک کے درمیان کشیدگی برقرار رہنے کا امکان ہے",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Fri, 01 Jan 27 04:36:10 +0500",
+      "photo": ""
+    },
+    {
+      "title": "امریکا کے ممکنہ حملے پر ایرانی وزیر خارجہ کا دو ٹوک جواب",
+      "link": "https://www.express.pk/story/2852068/iranian-foreign-ministers-blunt-response-to-possible-us-attack-2852068",
+      "description": "ہماری مسلح افواج مکمل طور پر تیار اور ہائی الرٹ ہیں، عباس عراقچی",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Thu, 31 Dec 26 20:39:03 +0000",
+      "photo": ""
+    },
+    {
+      "title": "2026 :پاکستان امن کے علمبردار کے طور پر سامنے آیا",
+      "link": "https://www.express.pk/story/2852061/2026-pakistan-emerged-as-a-champion-of-peace-2852061",
+      "description": "امریکا،ایران میں بیک چینل رابطوں کا آغاز، شہباز شریف نے جنگ بندی کا اعلان کیا",
+      "source": "Express Urdu",
+      "cat": "Middle East",
+      "date": "Thu, 31 Dec 26 17:38:54 +0000",
       "photo": ""
     },
     {
@@ -284,49 +287,13 @@
       "photo": ""
     },
     {
-      "title": "ڈیرہ اسماعیل خان کیلئے 2026ء خونی سال بن گیا، 78 افراد شہید، 157 زخمی",
-      "link": "https://www.express.pk/story/2852017/2026-has-become-a-bloody-year-for-dera-ismail-khan-78-people-martyred-157-injured-2852017",
-      "description": "شہدا میں 28 عام شہری، 21 پولیس اہلکار، 16 سیکیورٹی اہلکار، 3 کسٹمز اہلکار، 2 ریسکیو اہلکار، 4 ایف بی آر اہلکار، 2 ایکسائز اہلکار اور 2 وائلڈ لائف اہلکار شامل",
-      "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Thu, 31 Dec 26 09:17:47 +0000",
-      "photo": ""
-    },
-    {
-      "title": "سعودی کلب کا ڈیاگو سیمیونی کو مہنگا ترین کوچ بنانے کا منصوبہ، 317 ملین ڈالر کی پیشکش تیار",
-      "link": "https://www.express.pk/story/2852013/saudi-club-plans-to-make-diego-simeone-the-most-expensive-coach-317-million-offer-ready-2852013",
-      "description": "پیشکش قبول کرنے کی صورت میں وہ فٹبال کی تاریخ کے سب سے زیادہ معاوضہ لینے والے کوچ بن سکتے ہیں",
-      "source": "Express Urdu",
-      "cat": "Middle East",
-      "date": "Thu, 31 Dec 26 13:33:03 +0500",
-      "photo": ""
-    },
-    {
-      "title": "ہمایوں سعید کے ساتھ ویڈیو: نیتو سنگھ اور دیگر شخصیات کو انڈیا میں ’بائیکاٹ‘ کے مطالبات کا سامنا",
-      "link": "https://www.bbc.com/urdu/articles/cv9885dz4gpko?at_medium=RSS&at_campaign=rss",
-      "description": "اس ایونٹ کی ایک ویڈیو دبئی میں مقیم لکھاری صادق سلیم نے اپنے انسٹاگرام اکاؤنٹ پر بھی شیئر کی، جس میں ہمایوں سعید اور نیتو سنگھ کو دیکھا جا سکتا ہے، جبکہ راحت فتح علی اس وقت سٹیج پر بیٹھے ہوئے پاکستانی ڈرامے ’میرے پاس تم ہو‘ کا گیت گا رہے تھے۔",
+      "title": "دوست، رشتہ دار اور شریکِ حیات: آپ کے انتہائی قریبی لوگ بھی آپ کو جلد بوڑھا کر سکتے ہیں، تحقیق",
+      "link": "https://www.bbc.com/urdu/articles/cq8ee76r2x5go?at_medium=RSS&at_campaign=rss",
+      "description": "کیا آپ کی زندگی میں بھی کوئی ایسا شخص ہے جس سے آپ محبت تو کرتے ہیں، لیکن اُس کی باتیں اور رویہ اکثر آپ کو پریشان بھی کر دیتا ہے۔ ایک نئی تحقیق میں محبت اور تکلیف پر مبنی ایسے رشتے اور ہماری جسمانی عمر کے درمیان ایک حیران کن تعلق سامنے آیا ہے۔ تو ایسے رشتوں سے نمٹنے کا بہتر طریقہ کیا ہے؟",
       "source": "BBC Urdu",
-      "cat": "Middle East",
-      "date": "Thu, 31 Dec 2026 03:19:31 GMT",
-      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9cd1/live/cfc4d3e0-04c8-11f2-85af-d7a9a38d483f.png"
-    },
-    {
-      "title": "ٹائم ٹریول ممکن؟ انوکھی فلائٹ یکم جنوری کو پرواز کرکے 31 دسمبر کو منزل پر پہنچے گی",
-      "link": "https://www.express.pk/story/2852021/time-travel-unique-flight-will-take-off-on-january-1st-and-arrive-on-december-31st-2852021",
-      "description": "مسافر یکم جنوری 2027 کو سفر شروع کرکے مقامی وقت کے مطابق 31 دسمبر 2026 کو اپنی منزل پر اتریں گے",
-      "source": "Express Urdu",
       "cat": "Strange",
-      "date": "Thu, 31 Dec 26 14:45:04 +0500",
-      "photo": ""
-    },
-    {
-      "title": "کورونا وبا کی پیشگوئی کرنے والے شخص کے 2027 کے لیے حیران کن دعوے",
-      "link": "https://www.express.pk/story/2852008/startling-claims-for-2027-by-the-man-who-predicted-the-coronavirus-pandemic-2852008",
-      "description": "نکولس اوجولا کووڈ 19 کی وبا، ڈونلڈ ٹرمپ کی انتخابی کامیابی سمیت کئی واقعات کی پیشگی نشاندہی کرچکے ہیں",
-      "source": "Express Urdu",
-      "cat": "Strange",
-      "date": "Thu, 31 Dec 26 12:57:18 +0500",
-      "photo": ""
+      "date": "Thu, 31 Dec 2026 09:19:49 GMT",
+      "photo": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d9a1/live/0a3e3a90-0364-11f2-91c1-c5fb11a43ad2.jpg"
     }
   ],
   "sources": [
@@ -352,7 +319,7 @@
     },
     {
       "source": "BBC World",
-      "added": 34,
+      "added": 35,
       "ok": true
     },
     {
@@ -363,13 +330,15 @@
     },
     {
       "source": "CNN",
-      "added": 35,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Sports Pakistan",
-      "added": 35,
-      "ok": true
+      "added": 0,
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "source": "Pakistan Economy",
@@ -378,7 +347,7 @@
     },
     {
       "source": "Pakistan Crime",
-      "added": 34,
+      "added": 35,
       "ok": true
     }
   ]
